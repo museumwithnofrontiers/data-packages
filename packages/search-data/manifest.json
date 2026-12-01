@@ -12,38 +12,38 @@
     "he",
     "it",
     "pt",
-    "se",
+    "sv",
     "tr"
   ],
   "counts": {
-    "documents": 9403,
+    "documents": 9405,
     "excluded_no_site": 328,
     "by_type": {
       "detail": 882,
-      "monument": 2063,
-      "object": 6458
+      "monument": 2064,
+      "object": 6459
     },
     "by_language": {
       "ar": 2447,
       "cs": 264,
       "de": 780,
       "el": 50,
-      "en": 9398,
+      "en": 9400,
       "es": 1989,
       "fr": 2459,
       "he": 1,
       "it": 1121,
       "pt": 536,
-      "se": 4,
+      "sv": 4,
       "tr": 146
     },
-    "sites": 88
+    "sites": 89
   },
   "shards": [
     {
       "file": "documents/0.ndjson",
-      "documents": 592,
-      "sha256": "8594d6908ab8270b30c22f323565d7ec2ae3d3f6fcaab5d23161cd03ab0679ef"
+      "documents": 594,
+      "sha256": "5d5123b82f50d24e9379698ff0e1af4e801dbff25f84456f6bd584f282692bea"
     },
     {
       "file": "documents/1.ndjson",
@@ -53,7 +53,7 @@
     {
       "file": "documents/2.ndjson",
       "documents": 568,
-      "sha256": "956bbeda86dbb78d05d7925464079284dba0442015118dc0acaa624ec2ca80a7"
+      "sha256": "32ab6a33a243040c0780832d774648c6676a331ba0a2a38fcfb82b6ccea0c95e"
     },
     {
       "file": "documents/3.ndjson",
@@ -63,7 +63,7 @@
     {
       "file": "documents/4.ndjson",
       "documents": 594,
-      "sha256": "017e2f4faad3ade5af45ab1dd5d35386738b8ee03b1d17eef2e169356a677f7e"
+      "sha256": "013785f21b2a7bda0af90fad84415bcfb88b66d1b1939d0362ca1663e6cec636"
     },
     {
       "file": "documents/5.ndjson",
@@ -83,7 +83,7 @@
     {
       "file": "documents/8.ndjson",
       "documents": 656,
-      "sha256": "5e328b6cc7a179d311e6530674d2069c04d2a55c41f17b541b3ad1454ff57411"
+      "sha256": "4e2ae6f227da8174f25eb8d7d39c7a3f21efc62662e0902fab1ac024b20150a8"
     },
     {
       "file": "documents/9.ndjson",
@@ -98,7 +98,7 @@
     {
       "file": "documents/b.ndjson",
       "documents": 602,
-      "sha256": "44195b30990f9fd147ad2cf7ac0e7f32ac64e31d7dc08f765deeb23b58124cbf"
+      "sha256": "54e86b5a7335e7b8b2d0fedd5a2c2ea7293d450666d28e6c34d02b84be3ad039"
     },
     {
       "file": "documents/c.ndjson",
@@ -113,7 +113,7 @@
     {
       "file": "documents/e.ndjson",
       "documents": 605,
-      "sha256": "ff0cd26c7b5c5ad1fedef91578b64863fe4b955ca3426146356a4956e7aabed5"
+      "sha256": "76a968d5337f3062d12e27b26851978d5461084341c767695f1d816b09316736"
     },
     {
       "file": "documents/f.ndjson",
