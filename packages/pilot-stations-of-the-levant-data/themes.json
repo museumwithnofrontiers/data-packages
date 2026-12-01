@@ -1,0 +1,78 @@
+[
+  {
+    "id": "01a2295b-0ee8-7c18-92f2-4489abb1553b",
+    "internal_name": "exhibition_pilot_stations_of_the_levant",
+    "display_order": 1,
+    "cover_picture_item_id": "01a2295d-3eb8-7b47-8d64-540f2b89c8ac",
+    "pictures": [],
+    "media": [],
+    "sub_themes": []
+  },
+  {
+    "id": "01a2295c-42ec-77ef-b4b1-b0031b620e33",
+    "internal_name": "pilot_theme_1_the_line",
+    "display_order": 2,
+    "cover_picture_item_id": null,
+    "pictures": [
+      {
+        "picture_item_id": "01a2295d-3eb8-7b47-8d64-540f2b89c8ac",
+        "parent_item_id": "01a2295d-3eb8-7b47-8d64-540f2b89c8ac",
+        "parent_in_package": true,
+        "display_order": 1,
+        "image_url": "https://inventory.metanull.eu/pub/37e95b5c-8a79-5243-9fdd-18939d1f507b.jpg",
+        "related": [
+          {
+            "picture_item_id": "041eef68-f7a2-5c98-af3f-f7f9b3d9d976",
+            "descriptions": {},
+            "reciprocal_descriptions": {}
+          }
+        ]
+      },
+      {
+        "picture_item_id": "01a2295d-3ef4-76cc-a16b-8678affa0933",
+        "parent_item_id": "01a2295d-3ef4-76cc-a16b-8678affa0933",
+        "parent_in_package": true,
+        "display_order": 2,
+        "image_url": null,
+        "related": []
+      },
+      {
+        "picture_item_id": "03306ff5-668c-5706-a70c-d5ed5a3886c1",
+        "parent_item_id": "03306ff5-668c-5706-a70c-d5ed5a3886c1",
+        "parent_in_package": true,
+        "display_order": 3,
+        "image_url": "https://inventory.metanull.eu/pub/37e95b5c-8a79-5243-9fdd-18939d1f507b.jpg",
+        "related": []
+      }
+    ],
+    "media": [],
+    "sub_themes": []
+  },
+  {
+    "id": "01a2295d-3e9e-78cc-b85f-dd85bcff4d5d",
+    "internal_name": "pilot_theme_2_travellers",
+    "display_order": 3,
+    "cover_picture_item_id": null,
+    "pictures": [],
+    "media": [],
+    "sub_themes": [
+      {
+        "id": "01a2295d-3ea1-7bbe-8d6c-eedbd3925f89",
+        "internal_name": "pilot_subtheme_2_1_pilgrims",
+        "display_order": 1,
+        "cover_picture_item_id": null,
+        "pictures": [
+          {
+            "picture_item_id": "041eef68-f7a2-5c98-af3f-f7f9b3d9d976",
+            "parent_item_id": "041eef68-f7a2-5c98-af3f-f7f9b3d9d976",
+            "parent_in_package": true,
+            "display_order": 1,
+            "image_url": "https://inventory.metanull.eu/pub/a73a7f30-9396-51f1-8279-6e8bb38f173e.jpg",
+            "related": []
+          }
+        ],
+        "media": []
+      }
+    ]
+  }
+]
