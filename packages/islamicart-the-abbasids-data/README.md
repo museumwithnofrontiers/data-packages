@@ -1,6 +1,6 @@
 # @museumwnf/islamicart-the-abbasids-data
 
-Static data export — projects: ISL, EPM.
+Static data export — The Abbasids.
 
 ## Installation
 

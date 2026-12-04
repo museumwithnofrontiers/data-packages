@@ -1,6 +1,6 @@
 # @museumwnf/islamicart-pilgrimage-data
 
-Static data export — projects: ISL, EPM.
+Static data export — Pilgrimage.
 
 ## Installation
 

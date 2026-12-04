@@ -1,6 +1,6 @@
 # @museumwnf/islamicart-muslim-west-data
 
-Static data export — projects: ISL, EPM.
+Static data export — The Muslim West.
 
 ## Installation
 

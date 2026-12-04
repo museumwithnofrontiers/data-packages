@@ -1,6 +1,6 @@
 # @museumwnf/islamicart-the-umayyads-data
 
-Static data export — projects: ISL, EPM.
+Static data export — The Umayyads.
 
 ## Installation
 

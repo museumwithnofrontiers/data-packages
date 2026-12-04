@@ -1,6 +1,6 @@
 # @museumwnf/islamicart-the-ayyubids-data
 
-Static data export — projects: ISL, EPM.
+Static data export — The Atabegs and Ayyubids.
 
 ## Installation
 

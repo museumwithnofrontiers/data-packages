@@ -1,6 +1,6 @@
 # @museumwnf/islamicart-siculo-norman-data
 
-Static data export — projects: ISL, EPM.
+Static data export — The Normans in Sicily.
 
 ## Installation
 

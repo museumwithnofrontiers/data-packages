@@ -1,6 +1,6 @@
 # @museumwnf/islamicart-women-data
 
-Static data export — projects: ISL, EPM.
+Static data export — Women.
 
 ## Installation
 
