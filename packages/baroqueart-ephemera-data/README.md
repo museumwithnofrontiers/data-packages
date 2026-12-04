@@ -1,6 +1,6 @@
 # @museumwnf/baroqueart-ephemera-data
 
-Static data export — projects: BAR.
+Static data export — Ephemera, Festivals and Theatrical Representation.
 
 ## Installation
 

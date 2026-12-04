@@ -1,6 +1,6 @@
 # @museumwnf/baroqueart-travelling-and-exotism-data
 
-Static data export — projects: BAR.
+Static data export — Travelling and Exoticism.
 
 ## Installation
 

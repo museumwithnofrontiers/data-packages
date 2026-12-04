@@ -1,6 +1,6 @@
 # @museumwnf/baroqueart-devotion-data
 
-Static data export — projects: BAR.
+Static data export — Devotion and Pilgrimage.
 
 ## Installation
 

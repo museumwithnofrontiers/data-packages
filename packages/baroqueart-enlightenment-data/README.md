@@ -1,6 +1,6 @@
 # @museumwnf/baroqueart-enlightenment-data
 
-Static data export — projects: BAR.
+Static data export — The Age of Enlightenment.
 
 ## Installation
 
