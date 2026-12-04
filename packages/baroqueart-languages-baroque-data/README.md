@@ -1,6 +1,6 @@
 # @museumwnf/baroqueart-languages-baroque-data
 
-Static data export — projects: BAR.
+Static data export — Languages of Baroque.
 
 ## Installation
 

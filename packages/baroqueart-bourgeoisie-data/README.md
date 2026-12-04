@@ -1,6 +1,6 @@
 # @museumwnf/baroqueart-bourgeoisie-data
 
-Static data export — projects: BAR.
+Static data export — The Ascension of the Bourgeoisie.
 
 ## Installation
 

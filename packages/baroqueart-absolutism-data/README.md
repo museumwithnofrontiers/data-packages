@@ -1,6 +1,6 @@
 # @museumwnf/baroqueart-absolutism-data
 
-Static data export — projects: BAR.
+Static data export — Absolutism.
 
 ## Installation
 

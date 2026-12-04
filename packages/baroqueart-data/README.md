@@ -1,6 +1,6 @@
 # @museumwnf/baroqueart-data
 
-Static data export — projects: BAR.
+Static data export — Discover Baroque Art.
 
 ## Installation
 

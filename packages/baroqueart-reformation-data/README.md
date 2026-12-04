@@ -1,6 +1,6 @@
 # @museumwnf/baroqueart-reformation-data
 
-Static data export — projects: BAR.
+Static data export — Reformation and Counter-Reformation.
 
 ## Installation
 
