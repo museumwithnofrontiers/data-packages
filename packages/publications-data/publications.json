@@ -827,7 +827,119 @@
       "es",
       "fr",
       "it"
-    ]
+    ],
+    "category_slug": "travel-books",
+    "available_languages": [
+      "en",
+      "es",
+      "fr",
+      "it"
+    ],
+    "default_language": "en",
+    "edition_ids_by_language": {
+      "en": [
+        "92f875c2-cab0-5d34-9cf4-aec4287572ae",
+        "c3f7f4db-f393-54c8-b345-e78d9890b45e",
+        "58882b4a-1ea3-5a7a-953d-d65ef9c59e2a"
+      ],
+      "es": [
+        "cb98f6c2-c9a4-52bf-ae1f-996056dfacc7",
+        "c73e13b9-3ba0-597b-b022-d52ee9814993"
+      ],
+      "fr": [
+        "49081609-1dc9-5ded-b1f4-df3f9dc3726d",
+        "6f415c4f-58c6-5345-965e-5eb6d7969d4e",
+        "ed40c54b-6785-558c-93dd-0a4b5562a0d3"
+      ],
+      "it": [
+        "c6086019-3e21-51b3-8a08-363eaf417148",
+        "1ed71684-a226-5136-9db5-edeb95fb81a4",
+        "4a863f0b-9938-5c90-905b-e03c16547023"
+      ]
+    },
+    "tiles": {
+      "en": {
+        "edition_id": "58882b4a-1ea3-5a7a-953d-d65ef9c59e2a",
+        "cover": "https://inventory.metanull.eu/pub/79383a52-384d-5a09-a4f3-27944b013b83.jpg",
+        "title": "Andalusian Morocco",
+        "subtitle": "A Discovery in living art",
+        "author": "M. Benaboud, N. El-Khatib Boujibar, K. Lakhdar, M. Mezzine, A. Touri",
+        "formats": "Paperback, eBook"
+      },
+      "es": {
+        "edition_id": "c73e13b9-3ba0-597b-b022-d52ee9814993",
+        "cover": "https://inventory.metanull.eu/pub/3f6dca77-ef18-5b27-b3a7-914a61877715.jpg",
+        "title": "El Marruecos Andalusí",
+        "subtitle": "El descubrimiento de un arte de vivir",
+        "author": "M. Benaboud, N. El-Khatib Boujibar, K. Lakhdar, M. Mezzine, A. Touri",
+        "formats": "Paperback"
+      },
+      "fr": {
+        "edition_id": "ed40c54b-6785-558c-93dd-0a4b5562a0d3",
+        "cover": "https://inventory.metanull.eu/pub/65fa0ded-8d71-5ded-96db-bd200a0f9e40.jpg",
+        "title": "Le Maroc Andalou",
+        "subtitle": "À la découverte d'un Art de Vivre",
+        "author": "M. Benaboud, N. El-Khatib Boujibar, K. Lakhdar, M. Mezzine, A. Touri",
+        "formats": "Paperback, eBook"
+      },
+      "it": {
+        "edition_id": "4a863f0b-9938-5c90-905b-e03c16547023",
+        "cover": "https://inventory.metanull.eu/pub/4caaaad2-ddf2-500b-908b-1f60badd5f6e.jpg",
+        "title": "Il Marocco Andaluso",
+        "subtitle": "Alla scoperta di un'arte del vivere",
+        "author": "M. Benaboud, N. El-Khatib Boujibar, K. Lakhdar, M. Mezzine, A. Touri",
+        "formats": "Paperback, eBook"
+      }
+    },
+    "search": {
+      "titles": [
+        "andalusian morocco",
+        "a discovery in living art",
+        "el marruecos andalusi",
+        "el descubrimiento de un arte de vivir",
+        "le maroc andalou",
+        "a la decouverte d'un art de vivre",
+        "il marocco andaluso",
+        "alla scoperta di un'arte del vivere"
+      ],
+      "authors": [
+        "m. benaboud, n. el-khatib boujibar, k. lakhdar, m. mezzine, a. touri"
+      ],
+      "isbns": [
+        "9783902782083",
+        "9783902782090",
+        "9783902782809",
+        "9783902782304",
+        "9783902782311",
+        "9783902782625",
+        "9783902782632"
+      ],
+      "languages": [
+        "en",
+        "es",
+        "fr",
+        "it"
+      ],
+      "formats": [
+        "print",
+        "print-on-demand",
+        "ebook"
+      ],
+      "publishers": [
+        "Museum Ohne Grenzen | Museum With No Frontiers (MWNF)"
+      ],
+      "country": "mar",
+      "subjects": [
+        "017f2d4a-86e8-5496-83d1-c48b1d58e11f",
+        "09e57fa6-f26d-5f43-8c40-86af871a6824",
+        "10c77c37-5571-51c7-9533-1c2f5314ab91",
+        "14a47d9c-cea7-5a27-8e19-17658c04338b",
+        "272c4be5-86e9-54d3-bdf0-98f241cba03b",
+        "401e0161-5e8b-5365-aaa9-2dfa1fee7a0a",
+        "547f3fe7-4836-5044-9996-015a32306b02",
+        "f7f33194-7652-5deb-b4d3-ce38b4d20aa1"
+      ]
+    }
   },
   {
     "id": "3d733e00-ef6b-5dd7-a398-cd917700767b",
@@ -864,7 +976,56 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "category_slug": "other-books",
+    "available_languages": [
+      "en"
+    ],
+    "default_language": "en",
+    "edition_ids_by_language": {
+      "en": [
+        "1eb41979-f084-5e23-948e-80f76d90a7e5"
+      ]
+    },
+    "tiles": {
+      "en": {
+        "edition_id": "1eb41979-f084-5e23-948e-80f76d90a7e5",
+        "cover": "https://inventory.metanull.eu/pub/8bf86c60-2e9f-598d-946f-a47363fdf0af.jpg",
+        "title": "Architectural Guide Tunis",
+        "subtitle": "",
+        "author": "Faouzia Ben Khoud",
+        "formats": ""
+      }
+    },
+    "search": {
+      "titles": [
+        "architectural guide tunis",
+        "guide d’architecture tunis"
+      ],
+      "authors": [
+        "faouzia ben khoud"
+      ],
+      "isbns": [
+        "9783869226767"
+      ],
+      "languages": [
+        "en"
+      ],
+      "formats": [
+        "print"
+      ],
+      "publishers": [
+        "DOM Publishers"
+      ],
+      "country": "tun",
+      "subjects": [
+        "017f2d4a-86e8-5496-83d1-c48b1d58e11f",
+        "09e57fa6-f26d-5f43-8c40-86af871a6824",
+        "14a47d9c-cea7-5a27-8e19-17658c04338b",
+        "272c4be5-86e9-54d3-bdf0-98f241cba03b",
+        "401e0161-5e8b-5365-aaa9-2dfa1fee7a0a"
+      ]
+    }
   },
   {
     "id": "9c8c6f8a-4801-5dc6-b571-a2497dba5158",
@@ -900,7 +1061,58 @@
     "catalogue_item_ids": [],
     "languages": [
       "de"
-    ]
+    ],
+    "category_slug": "travel-books",
+    "available_languages": [
+      "de"
+    ],
+    "default_language": "de",
+    "edition_ids_by_language": {
+      "de": [
+        "220c3b7b-9a98-5b54-ba7c-5c30baabd4a4",
+        "4f97608f-ba83-5f9c-a345-a2ff729fda7f",
+        "f7121b8e-450b-5c27-bdfd-091c7a2a09cf"
+      ]
+    },
+    "tiles": {
+      "de": {
+        "edition_id": "f7121b8e-450b-5c27-bdfd-091c7a2a09cf",
+        "cover": "https://inventory.metanull.eu/pub/d9012946-77c0-5db4-8b0a-483986d4e849.jpg",
+        "title": "Barock & Rokoko | Bayern Süd",
+        "subtitle": "",
+        "author": "L. Tavernier (ed.), J. Hallinger, M. Heim, H-M. Körner, M. Kühlenthal, Y. Langenstein, L. Tavernier",
+        "formats": "Paperback, eBook"
+      }
+    },
+    "search": {
+      "titles": [
+        "barock & rokoko | bayern sud"
+      ],
+      "authors": [
+        "l. tavernier (ed.), j. hallinger, m. heim, h-m. korner, m. kuhlenthal, y. langenstein, l. tavernier"
+      ],
+      "isbns": [
+        "9783902966155",
+        "9783902966162"
+      ],
+      "languages": [
+        "de"
+      ],
+      "formats": [
+        "print",
+        "print-on-demand",
+        "ebook"
+      ],
+      "publishers": [
+        "Museum Ohne Grenzen | Museum With No Frontiers (MWNF)"
+      ],
+      "country": "deu",
+      "subjects": [
+        "09e57fa6-f26d-5f43-8c40-86af871a6824",
+        "17979d87-83e6-5a4e-9f07-277a7ace7988",
+        "272c4be5-86e9-54d3-bdf0-98f241cba03b"
+      ]
+    }
   },
   {
     "id": "31965ac6-be6e-53ca-9e09-7a22a188e603",
@@ -942,7 +1154,79 @@
     "languages": [
       "de",
       "it"
-    ]
+    ],
+    "category_slug": "travel-books",
+    "available_languages": [
+      "de",
+      "it"
+    ],
+    "default_language": "de",
+    "edition_ids_by_language": {
+      "de": [
+        "f295099c-0938-5d60-85fd-4e3ccff9134a",
+        "d7e8816c-46e0-5611-9a84-fa9ee54cbeab",
+        "34b1b8e1-6a66-5a65-aa12-106517492942"
+      ],
+      "it": [
+        "4594aba7-48a3-58d8-bb5b-71c20628006e"
+      ]
+    },
+    "tiles": {
+      "de": {
+        "edition_id": "34b1b8e1-6a66-5a65-aa12-106517492942",
+        "cover": "https://inventory.metanull.eu/pub/2c67dbc6-cc88-535f-8221-3c0ad0bbeaee.jpg",
+        "title": "Barock & Rokoko | Tirol",
+        "subtitle": "Tiroler Ausstellungsstrassen",
+        "author": "L. Tavernier (ed.), H. Arnold-Öttl, F. Caramelle, H. Drexel, E. Gürtler, U. S. Hoppe, G. Neumann, M. Pizzinini, L. Tavernier",
+        "formats": "Paperback, eBook"
+      },
+      "it": {
+        "edition_id": "4594aba7-48a3-58d8-bb5b-71c20628006e",
+        "cover": "https://inventory.metanull.eu/pub/83896d12-2b93-5bac-bc67-50edc4afbf02.jpg",
+        "title": "Barocco & Rococò |Tirolo",
+        "subtitle": "Itinerari Mostra del Tirolo",
+        "author": "L. Tavernier (ed.), H. Arnold-Öttl, F. Caramelle, H. Drexel, E. Gürtler, U. S. Hoppe, G. Neumann, M. Pizzinini, L. Tavernier",
+        "formats": "Libro tascabile"
+      }
+    },
+    "search": {
+      "titles": [
+        "barock & rokoko | tirol",
+        "tiroler ausstellungsstrassen",
+        "barocco & rococo |tirolo",
+        "itinerari mostra del tirolo"
+      ],
+      "authors": [
+        "l. tavernier (ed.), h. arnold-ottl, f. caramelle, h. drexel, e. gurtler, u. s. hoppe, g. neumann, m. pizzinini, l. tavernier",
+        "ludwig tavernier; ludwig herta arnold-ottl; gert ammann; franz caramelle; eleonore gurtler; meinrad pizzinini"
+      ],
+      "isbns": [
+        "3702222604",
+        "9783902966100",
+        "9783902966025",
+        "3702222634"
+      ],
+      "languages": [
+        "de",
+        "it"
+      ],
+      "formats": [
+        "print",
+        "print-on-demand",
+        "ebook"
+      ],
+      "publishers": [
+        "Museum Ohne Grenzen | Museum With No Frontiers (MWNF)"
+      ],
+      "country": "aut",
+      "subjects": [
+        "09e57fa6-f26d-5f43-8c40-86af871a6824",
+        "14a47d9c-cea7-5a27-8e19-17658c04338b",
+        "17979d87-83e6-5a4e-9f07-277a7ace7988",
+        "272c4be5-86e9-54d3-bdf0-98f241cba03b",
+        "f0f10b77-47d3-541c-a7de-25920db76aa8"
+      ]
+    }
   },
   {
     "id": "c71f87aa-3fc6-58b9-8121-e76e0a415663",
@@ -982,7 +1266,79 @@
     "languages": [
       "de",
       "it"
-    ]
+    ],
+    "category_slug": "travel-books",
+    "available_languages": [
+      "de",
+      "it"
+    ],
+    "default_language": "de",
+    "edition_ids_by_language": {
+      "de": [
+        "4f4e0646-7ba6-5373-841d-2e9a6cc0c470",
+        "1f81ed81-012e-55be-9635-ade7f941fab7",
+        "34cec84b-eba1-5051-962d-b624e6dafbbf"
+      ],
+      "it": [
+        "6dab23c5-968d-5a1e-ba28-733ef2936f25"
+      ]
+    },
+    "tiles": {
+      "de": {
+        "edition_id": "34cec84b-eba1-5051-962d-b624e6dafbbf",
+        "cover": "https://inventory.metanull.eu/pub/7e93d368-d8e6-5b31-b5e8-5a53b6c36a02.jpg",
+        "title": "Die Gotik | Tirol",
+        "subtitle": "Tiroler Ausstellungsstrassen",
+        "author": "L. Madersbacher (ed.), H. Arnold-Öttl, F. Caramelle, H. Drexel, H. Gschnitzer, E. Gürtler, L. Madersbacher, M. Pizzinini, K. Schmid",
+        "formats": "Paperback, eBook"
+      },
+      "it": {
+        "edition_id": "6dab23c5-968d-5a1e-ba28-733ef2936f25",
+        "cover": "https://inventory.metanull.eu/pub/b8381a41-cace-5f51-94bd-4346f321f7dd.jpg",
+        "title": "Il Gotico | Tirolo",
+        "subtitle": "Itinerari Mostra del Tirolo",
+        "author": "L. Madersbacher (ed.), H. Arnold-Öttl, F. Caramelle, H. Drexel, H. Gschnitzer, E. Gürtler, L. Madersbacher, M. Pizzinini, K. Schmid",
+        "formats": "Paperback"
+      }
+    },
+    "search": {
+      "titles": [
+        "die gotik | tirol",
+        "tiroler ausstellungsstrassen",
+        "il gotico | tirolo",
+        "itinerari mostra del tirolo"
+      ],
+      "authors": [
+        "l. madersbacher (ed.), h. arnold-ottl, f. caramelle, h. drexel, h. gschnitzer, e. gurtler, l. madersbacher, m. pizzinini, k. schmid",
+        "lukas madersbacher; herta arnold-ottl; gert ammann; franz caramelle; eleonore gurtler; meinrad pizzinini"
+      ],
+      "isbns": [
+        "3702222598",
+        "9783902966094",
+        "9783902966018",
+        "9783702222628"
+      ],
+      "languages": [
+        "de",
+        "it"
+      ],
+      "formats": [
+        "print",
+        "print-on-demand",
+        "ebook"
+      ],
+      "publishers": [
+        "Museum Ohne Grenzen | Museum With No Frontiers (MWNF)"
+      ],
+      "country": "aut",
+      "subjects": [
+        "09e57fa6-f26d-5f43-8c40-86af871a6824",
+        "14a47d9c-cea7-5a27-8e19-17658c04338b",
+        "272c4be5-86e9-54d3-bdf0-98f241cba03b",
+        "4586d29d-8869-5210-9e1a-f004459aefc3",
+        "f0f10b77-47d3-541c-a7de-25920db76aa8"
+      ]
+    }
   },
   {
     "id": "8ee79ad3-e3e2-59da-92fd-9f3e9c596d5c",
@@ -2306,7 +2662,187 @@
       "it",
       "pt",
       "tr"
-    ]
+    ],
+    "category_slug": "virtual-museum-books",
+    "available_languages": [
+      "ar",
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "pt",
+      "tr"
+    ],
+    "default_language": "en",
+    "edition_ids_by_language": {
+      "ar": [
+        "0002f4b5-85e1-59ca-ae6d-5ef92aeead29",
+        "90e93fe6-27fb-51fe-937b-60aa5e9c6fde"
+      ],
+      "de": [
+        "5a43dab1-26d8-5300-83fc-7b5518c9bc0e",
+        "f0014cc8-8004-5a57-ad79-a7e408c9bf63",
+        "9e5b3e01-169e-5193-95c5-9ee8bf45ba24"
+      ],
+      "en": [
+        "44b7a4c3-bf6b-5e2d-b2a9-d2844a0a4a7a",
+        "77ee00c2-f80c-534c-91ac-9c9570f1de71",
+        "99d3cd28-a317-5dfe-bf08-e6b74c0ac86c"
+      ],
+      "es": [
+        "f9ec4c0c-fbe4-5dc5-8b3f-f27767e34421",
+        "4273f443-03ed-5b47-ae90-797d1b3b92c5",
+        "ca3b015b-1a4d-5e84-b83b-0d3278a84b2f"
+      ],
+      "fr": [
+        "31f96ca1-db63-5f54-adfe-782e597a3354",
+        "ea7d0034-2ae6-554a-92f2-d3a5f8f36801",
+        "f1c45bd9-50a0-55ec-9bc7-584664c744dc"
+      ],
+      "it": [
+        "7d3adf41-5a8a-5b02-8b96-581b9e15857c",
+        "5297ba7d-541c-5641-86cf-e82126409292"
+      ],
+      "pt": [
+        "57a26ae0-e066-563f-b8ea-487b9092d513",
+        "33b8700e-5aff-5f92-86a0-f1161cbdd283"
+      ],
+      "tr": [
+        "20b50911-b511-57ef-9ddb-c2c0dd45ca3c",
+        "8b2b6c19-8a37-5ad7-96d7-5465f964c88c"
+      ]
+    },
+    "tiles": {
+      "ar": {
+        "edition_id": "90e93fe6-27fb-51fe-937b-60aa5e9c6fde",
+        "cover": "https://inventory.metanull.eu/pub/4d392e6b-4959-53b3-8db5-15ba1d9c4036.jpg",
+        "title": "إكتشف الفن الإسلامي",
+        "subtitle": "في حوض المتوسط",
+        "author": "MWNF",
+        "formats": "Hardcover, Paperback"
+      },
+      "de": {
+        "edition_id": "9e5b3e01-169e-5193-95c5-9ee8bf45ba24",
+        "cover": "https://inventory.metanull.eu/pub/43d12f02-1a7c-5dfa-85d0-caabd9e7fda4.jpg",
+        "title": "Islamische Kunst am Mittelmeer",
+        "subtitle": "Faszinierende Entdeckungen",
+        "author": "MWNF",
+        "formats": "Hardcover, Paperback, eBook"
+      },
+      "en": {
+        "edition_id": "99d3cd28-a317-5dfe-bf08-e6b74c0ac86c",
+        "cover": "https://inventory.metanull.eu/pub/09b10a4c-8c41-5ddd-8f18-7c3bbd2c9a01.jpg",
+        "title": "Discover Islamic Art",
+        "subtitle": "in the Mediterranean",
+        "author": "MWNF",
+        "formats": "Hardcover, Paperback, eBook"
+      },
+      "es": {
+        "edition_id": "ca3b015b-1a4d-5e84-b83b-0d3278a84b2f",
+        "cover": "https://inventory.metanull.eu/pub/df8a719c-b5cf-5512-9136-ae39fe61cc20.jpg",
+        "title": "Descubrir el arte islámico",
+        "subtitle": "en el Mediterráneo",
+        "author": "MWNF",
+        "formats": "Hardcover, Paperback, eBook"
+      },
+      "fr": {
+        "edition_id": "f1c45bd9-50a0-55ec-9bc7-584664c744dc",
+        "cover": "https://inventory.metanull.eu/pub/b09a1c14-7abe-5569-9678-53a03a377597.jpg",
+        "title": "Découvrir l’art islamique",
+        "subtitle": "en Méditerranée",
+        "author": "MWNF",
+        "formats": "Hardcover, Paperback, eBook"
+      },
+      "it": {
+        "edition_id": "5297ba7d-541c-5641-86cf-e82126409292",
+        "cover": "https://inventory.metanull.eu/pub/2103bd48-e89b-58cd-9859-311a760f55a2.jpg",
+        "title": "Alla scoperta dell’arte islamica",
+        "subtitle": "nel Mediterraneo",
+        "author": "MWNF",
+        "formats": "Hardcover, Paperback"
+      },
+      "pt": {
+        "edition_id": "33b8700e-5aff-5f92-86a0-f1161cbdd283",
+        "cover": "https://inventory.metanull.eu/pub/919a4d91-c329-5b1d-983f-f7343e2259f7.jpg",
+        "title": "À descoberta da arte islâmica",
+        "subtitle": "no Mediterrâneo",
+        "author": "MWNF",
+        "formats": "Hardcover, Paperback"
+      },
+      "tr": {
+        "edition_id": "8b2b6c19-8a37-5ad7-96d7-5465f964c88c",
+        "cover": "https://inventory.metanull.eu/pub/b91da75f-d2aa-5b1d-b56d-c3c16fca470c.jpg",
+        "title": "Akdeniz’de İslam Sanatını Keşfedin",
+        "subtitle": "",
+        "author": "MWNF",
+        "formats": "Hardcover, Paperback"
+      }
+    },
+    "search": {
+      "titles": [
+        "إكتشف الفن الإسلامي",
+        "في حوض المتوسط",
+        "islamische kunst am mittelmeer",
+        "faszinierende entdeckungen",
+        "discover islamic art",
+        "in the mediterranean",
+        "descubrir el arte islamico",
+        "en el mediterraneo",
+        "decouvrir l'art islamique",
+        "en mediterranee",
+        "alla scoperta dell’arte islamica",
+        "nel mediterraneo",
+        "a descoberta da arte islamica",
+        "no mediterraneo",
+        "akdeniz’de islam sanatını kesfedin",
+        "decouvrir l’art islamique"
+      ],
+      "authors": [
+        "mwnf"
+      ],
+      "isbns": [
+        "9783902966230",
+        "9783902966193",
+        "9783902966278",
+        "9783902966179",
+        "9783902966254",
+        "9783902966223",
+        "9783902966285",
+        "9783902966186",
+        "9783902966261",
+        "9783902966216",
+        "9783902966209",
+        "9783902966247"
+      ],
+      "languages": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt",
+        "tr"
+      ],
+      "formats": [
+        "print",
+        "print-on-demand",
+        "ebook"
+      ],
+      "publishers": [
+        "Museum Ohne Grenzen | Museum With No Frontiers (MWNF)"
+      ],
+      "country": null,
+      "subjects": [
+        "10c77c37-5571-51c7-9533-1c2f5314ab91",
+        "272c4be5-86e9-54d3-bdf0-98f241cba03b",
+        "401e0161-5e8b-5365-aaa9-2dfa1fee7a0a",
+        "547f3fe7-4836-5044-9996-015a32306b02",
+        "c98b6aff-d99e-5fb6-aa8f-f4ea141d68f6",
+        "f7f33194-7652-5deb-b4d3-ce38b4d20aa1"
+      ]
+    }
   },
   {
     "id": "aa73308b-ed69-574e-966b-bcbb299c1a6a",
@@ -4242,7 +4778,141 @@
       "fr",
       "it",
       "tr"
-    ]
+    ],
+    "category_slug": "travel-books",
+    "available_languages": [
+      "en",
+      "es",
+      "fr",
+      "it",
+      "tr"
+    ],
+    "default_language": "en",
+    "edition_ids_by_language": {
+      "en": [
+        "ee555c3a-771e-52b5-892f-d85fb1a8f355",
+        "710fd4e7-70a0-50d3-90bf-dfa2892a28e5",
+        "f0ddde77-20a0-500b-b043-9b1b94cfaa38"
+      ],
+      "es": [
+        "d853d2c9-d011-5fca-801b-a73c723faf20",
+        "14b3e666-30c3-54d4-ad8d-c9974ebdd821",
+        "64789ff3-e6f2-5e85-b9ba-16e5306986d1"
+      ],
+      "fr": [
+        "eeea1aaa-9014-531c-ad57-6c4defc04fc1",
+        "ee43c284-da92-5d79-839e-64a968558cc1",
+        "f619e0a1-e394-5c18-824e-7ca44aa3e784"
+      ],
+      "it": [
+        "c2cda48f-1954-55b1-9868-719919c1f2d7",
+        "113aa0e9-996a-535b-aaa1-5f010a78f908",
+        "414d43f5-37b6-5e83-a3f0-abad3a2d1076"
+      ],
+      "tr": [
+        "729c8b10-6564-5196-adf5-732ad1135f00",
+        "d9a39403-d831-55cb-a1b5-8af2ca3a6802"
+      ]
+    },
+    "tiles": {
+      "en": {
+        "edition_id": "f0ddde77-20a0-500b-b043-9b1b94cfaa38",
+        "cover": "https://inventory.metanull.eu/pub/faab109f-64bf-5c63-9127-0bfb308541ef.jpg",
+        "title": "Early Ottoman Art",
+        "subtitle": "Legacy of the Emirates",
+        "author": "G. Öney (ed.), R. H. Ünal (ed.), A. Demir, İ. Kuyulu, L. Bulut, Y. Demiralp, Ş. Çakmak, E. Daş",
+        "formats": "Paperback, eBook"
+      },
+      "es": {
+        "edition_id": "64789ff3-e6f2-5e85-b9ba-16e5306986d1",
+        "cover": "https://inventory.metanull.eu/pub/104415fa-9fd0-5980-9eba-fea876676c61.jpg",
+        "title": "Los Inicios del Arte Otomano",
+        "subtitle": "La herencia de los emiratos",
+        "author": "G. Öney (ed.), R. H. Ünal (ed.), A. Demir, İ. Kuyulu, L. Bulut, Y. Demiralp, Ş. Çakmak, E. Daş",
+        "formats": "Paperback, eBook"
+      },
+      "fr": {
+        "edition_id": "f619e0a1-e394-5c18-824e-7ca44aa3e784",
+        "cover": "https://inventory.metanull.eu/pub/d23dcb05-4a76-5e1f-ae6b-2a316dcfb05e.jpg",
+        "title": "Genèse de l'Art Ottoman",
+        "subtitle": "L'Héritage des Émirs",
+        "author": "G. Öney (ed.), R. H. Ünal (ed.), A. Demir, İ. Kuyulu, L. Bulut, Y. Demiralp, Ş. Çakmak, E. Daş",
+        "formats": "Paperback, eBook"
+      },
+      "it": {
+        "edition_id": "414d43f5-37b6-5e83-a3f0-abad3a2d1076",
+        "cover": "https://inventory.metanull.eu/pub/624e1a23-aa06-5af5-a0d8-04330ae345dd.jpg",
+        "title": "La Nascita dell'Arte Ottomana",
+        "subtitle": "L'eredità degli emirati",
+        "author": "G. Öney (ed.), R. H. Ünal (ed.), A. Demir, İ. Kuyulu, L. Bulut, Y. Demiralp, Ş. Çakmak, E. Daş",
+        "formats": "Paperback, eBook"
+      },
+      "tr": {
+        "edition_id": "d9a39403-d831-55cb-a1b5-8af2ca3a6802",
+        "cover": "https://inventory.metanull.eu/pub/3f557348-630e-5ad3-b569-cfeadcf42858.jpg",
+        "title": "Erken Osmanlı Sanatı",
+        "subtitle": "Beyliklerin Mirası",
+        "author": "G. Öney (ed.), R. H. Ünal (ed.), A. Demir, İ. Kuyulu, L. Bulut, Y. Demiralp, Ş. Çakmak, E. Daş",
+        "formats": "Paperback, eBook"
+      }
+    },
+    "search": {
+      "titles": [
+        "early ottoman art",
+        "legacy of the emirates",
+        "los inicios del arte otomano",
+        "la herencia de los emiratos",
+        "genese de l'art ottoman",
+        "l'heritage des emirs",
+        "la nascita dell'arte ottomana",
+        "l'eredita degli emirati",
+        "erken osmanlı sanatı",
+        "beyliklerin mirası"
+      ],
+      "authors": [
+        "g. oney (ed.), r. h. unal (ed.), a. demir, i. kuyulu, l. bulut, y. demiralp, s. cakmak, e. das"
+      ],
+      "isbns": [
+        "9783902782205",
+        "9783902782212",
+        "8481562793",
+        "9783902782908",
+        "9783902782915",
+        "2744901776",
+        "9783902782427",
+        "9783902782434",
+        "9783902782724",
+        "9783902782731",
+        "9756899476",
+        "9783902782519"
+      ],
+      "languages": [
+        "en",
+        "es",
+        "fr",
+        "it",
+        "tr"
+      ],
+      "formats": [
+        "print",
+        "print-on-demand",
+        "ebook"
+      ],
+      "publishers": [
+        "Museum Ohne Grenzen | Museum With No Frontiers (MWNF)"
+      ],
+      "country": "tur",
+      "subjects": [
+        "017f2d4a-86e8-5496-83d1-c48b1d58e11f",
+        "09e57fa6-f26d-5f43-8c40-86af871a6824",
+        "10c77c37-5571-51c7-9533-1c2f5314ab91",
+        "14a47d9c-cea7-5a27-8e19-17658c04338b",
+        "272c4be5-86e9-54d3-bdf0-98f241cba03b",
+        "401e0161-5e8b-5365-aaa9-2dfa1fee7a0a",
+        "547f3fe7-4836-5044-9996-015a32306b02",
+        "f7f33194-7652-5deb-b4d3-ce38b4d20aa1"
+      ]
+    }
   },
   {
     "id": "7738e90a-b880-51dd-9e23-786196af2021",
@@ -4279,7 +4949,60 @@
     "catalogue_item_ids": [],
     "languages": [
       "it"
-    ]
+    ],
+    "category_slug": "travel-books",
+    "available_languages": [
+      "it"
+    ],
+    "default_language": "it",
+    "edition_ids_by_language": {
+      "it": [
+        "e9e8c4ad-d48f-5795-adb7-c00a203c7e06",
+        "aea4fa23-7c9c-5537-932b-3e12abd3d1d7",
+        "d902b9dd-a9db-5535-be6a-9aaea192da8c"
+      ]
+    },
+    "tiles": {
+      "it": {
+        "edition_id": "d902b9dd-a9db-5535-be6a-9aaea192da8c",
+        "cover": "https://inventory.metanull.eu/pub/31a2fee6-6e7b-5b7c-9c05-76ec188cbfe2.jpg",
+        "title": "I Principi della Chiesa",
+        "subtitle": "Tra Rinascimento e Barocco nel territorio di Roma",
+        "author": "S. Andretta, G. Baiocchi, L. Indrio, O. R. Pinelli, A. M. Tantillo",
+        "formats": "Paperback, eBook"
+      }
+    },
+    "search": {
+      "titles": [
+        "i principi della chiesa",
+        "tra rinascimento e barocco nel territorio di roma"
+      ],
+      "authors": [
+        "s. andretta, g. baiocchi, l. indrio, o. r. pinelli, a. m. tantillo"
+      ],
+      "isbns": [
+        "3902966122",
+        "9783902966049"
+      ],
+      "languages": [
+        "it"
+      ],
+      "formats": [
+        "print",
+        "print-on-demand",
+        "ebook"
+      ],
+      "publishers": [
+        "Museum Ohne Grenzen | Museum With No Frontiers (MWNF)"
+      ],
+      "country": "ita",
+      "subjects": [
+        "09e57fa6-f26d-5f43-8c40-86af871a6824",
+        "14a47d9c-cea7-5a27-8e19-17658c04338b",
+        "17979d87-83e6-5a4e-9f07-277a7ace7988",
+        "272c4be5-86e9-54d3-bdf0-98f241cba03b"
+      ]
+    }
   },
   {
     "id": "8b0505ac-5eae-5bf3-88cd-7b7f014c9650",
@@ -6110,7 +6833,141 @@
       "es",
       "fr",
       "it"
-    ]
+    ],
+    "category_slug": "travel-books",
+    "available_languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it"
+    ],
+    "default_language": "en",
+    "edition_ids_by_language": {
+      "de": [
+        "fb06d550-47ae-533f-a26e-c46b522a22a1",
+        "c5a8c4d1-cc29-5e9f-8244-101187ecb04c",
+        "1574a2c2-9d6d-5d2a-9d73-6c2e80c6ea59"
+      ],
+      "en": [
+        "37a53b7a-1247-5d9c-8f6e-d3f2d28d0b17",
+        "1b586efb-4213-56bf-a590-b7789e0ed1ef",
+        "c6763fb8-b332-53c2-bece-1c9abbda61f5"
+      ],
+      "es": [
+        "b6d7de51-424d-55ff-826a-3379539e567b",
+        "56896047-359f-5568-bd6d-768e13e6f74f",
+        "a47e17da-f6c1-5841-962e-5297ffb1d21a"
+      ],
+      "fr": [
+        "c1dc3b27-ecfa-5151-ac69-2bfd9dcbb0f4",
+        "d98911e1-6c6d-530b-a282-bd630d8cc7e1",
+        "39cd07b4-47e6-57d9-b561-805681fcf02a"
+      ],
+      "it": [
+        "584bddbd-fc29-5fa5-9de3-3117456272c2",
+        "76d031fc-cb6f-5f98-a986-110bdf2d166d",
+        "637173e0-43c1-51a8-800d-960b3ec7325c"
+      ]
+    },
+    "tiles": {
+      "de": {
+        "edition_id": "1574a2c2-9d6d-5d2a-9d73-6c2e80c6ea59",
+        "cover": "https://inventory.metanull.eu/pub/e6a9b770-2a9c-5564-bdac-5b38050ba20a.jpg",
+        "title": "Ifriqiya",
+        "subtitle": "13 Jahrhunderte Kunst und Architektur in Tunesien",
+        "author": "J. Binous, N. Baklouti, A. Ben Tanfous, K. Bouteraa, M. Rammah, A. Zouari, M. Chapoutot-Remadi",
+        "formats": "Paperback, eBook"
+      },
+      "en": {
+        "edition_id": "c6763fb8-b332-53c2-bece-1c9abbda61f5",
+        "cover": "https://inventory.metanull.eu/pub/300eca69-6f9d-5dbf-bda7-36a68a05e3c9.jpg",
+        "title": "Ifriqiya",
+        "subtitle": "Thirteen Centuries of Art and Architecture in Tunisia",
+        "author": "J. Binous, N. Baklouti, A. Ben Tanfous, K. Bouteraa, M. Rammah, A. Zouari, M. Chapoutot-Remadi",
+        "formats": "Paperback, eBook"
+      },
+      "es": {
+        "edition_id": "a47e17da-f6c1-5841-962e-5297ffb1d21a",
+        "cover": "https://inventory.metanull.eu/pub/428ff356-a489-5fa6-8e63-e1754f9919a2.jpg",
+        "title": "Ifriqiya",
+        "subtitle": "Trece siglos de arte y arquitectura en Túnez",
+        "author": "J. Binous, N. Baklouti, A. Ben Tanfous, K. Bouteraa, M. Rammah, A. Zouari, M. Chapoutot-Remadi",
+        "formats": "Paperback, eBook"
+      },
+      "fr": {
+        "edition_id": "39cd07b4-47e6-57d9-b561-805681fcf02a",
+        "cover": "https://inventory.metanull.eu/pub/c42afffe-f66f-5679-853e-952207c9a2dd.jpg",
+        "title": "Ifriqiya",
+        "subtitle": "Treize Siècles d'Art et d'Architecture en Tunisie",
+        "author": "J. Binous, N. Baklouti, A. Ben Tanfous, K. Bouteraa, M. Rammah, A. Zouari, M. Chapoutot-Remadi",
+        "formats": "Paperback, eBook"
+      },
+      "it": {
+        "edition_id": "637173e0-43c1-51a8-800d-960b3ec7325c",
+        "cover": "https://inventory.metanull.eu/pub/8adbe608-2881-5bfe-b761-a6bed6d75130.jpg",
+        "title": "Ifriqiya",
+        "subtitle": "Tredici secoli d'arte e d'architettura in Tunisia",
+        "author": "J. Binous, N. Baklouti, A. Ben Tanfous, K. Bouteraa, M. Rammah, A. Zouari, M. Chapoutot-Remadi",
+        "formats": "Paperback, eBook"
+      }
+    },
+    "search": {
+      "titles": [
+        "ifriqiya",
+        "13 jahrhunderte kunst und architektur in tunesien",
+        "thirteen centuries of art and architecture in tunisia",
+        "treize siecles d'art et d'architecture en tunisie",
+        "tredici secoli d'arte e d'architettura in tunisia",
+        "trece siglos de arte y arquitectura en tunez"
+      ],
+      "authors": [
+        "j. binous, n. baklouti, a. ben tanfous, k. bouteraa, m. rammah, a. zouari, m. chapoutot-remadi"
+      ],
+      "isbns": [
+        "9783803041036",
+        "9783902782533",
+        "9783902782526",
+        "9781874044444",
+        "9783902782182",
+        "9783902782199",
+        "9788481562910",
+        "9783902782885",
+        "9783902782892",
+        "9782744901669",
+        "9783902782403",
+        "9783902782410",
+        "9788843574124",
+        "9783902782700",
+        "9783902782717"
+      ],
+      "languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it"
+      ],
+      "formats": [
+        "print",
+        "print-on-demand",
+        "ebook"
+      ],
+      "publishers": [
+        "Museum Ohne Grenzen | Museum With No Frontiers (MWNF)"
+      ],
+      "country": "tun",
+      "subjects": [
+        "017f2d4a-86e8-5496-83d1-c48b1d58e11f",
+        "09e57fa6-f26d-5f43-8c40-86af871a6824",
+        "10c77c37-5571-51c7-9533-1c2f5314ab91",
+        "14a47d9c-cea7-5a27-8e19-17658c04338b",
+        "272c4be5-86e9-54d3-bdf0-98f241cba03b",
+        "401e0161-5e8b-5365-aaa9-2dfa1fee7a0a",
+        "547f3fe7-4836-5044-9996-015a32306b02",
+        "f7f33194-7652-5deb-b4d3-ce38b4d20aa1"
+      ]
+    }
   },
   {
     "id": "0103b649-941d-51fb-a611-462f19b5de5a",
@@ -7966,7 +8823,141 @@
       "fr",
       "it",
       "pt"
-    ]
+    ],
+    "category_slug": "travel-books",
+    "available_languages": [
+      "en",
+      "es",
+      "fr",
+      "it",
+      "pt"
+    ],
+    "default_language": "en",
+    "edition_ids_by_language": {
+      "en": [
+        "02fd005f-87f8-5dde-95b8-8fba045d51cb",
+        "909b8fcf-c3c2-550e-9845-208a096958c9",
+        "1a4e5505-a546-57db-a38f-8f2ee18b47a7"
+      ],
+      "es": [
+        "49b599d6-124b-54b1-971c-7d4c0466ac8c",
+        "5b7fb907-b1c3-5728-92d0-239250eb5539",
+        "c6f41559-5e4b-52ea-aabc-72e1a46d016d"
+      ],
+      "fr": [
+        "81d2571d-d79e-510f-a4ef-a2fa7b990363",
+        "6d482f16-eff2-560e-bf53-7582a5c186a1",
+        "3a35960b-94c4-53e6-8d0f-226419a77cc2"
+      ],
+      "it": [
+        "a493c92e-ccd0-5915-86bc-6394882cc5a6",
+        "fa299664-69d8-5678-acd2-b2e8c05bd5ee"
+      ],
+      "pt": [
+        "59f56ab4-64f3-5788-874e-fe6c1328fb58",
+        "750efee0-6b91-56c2-8ee5-1febc378a411"
+      ]
+    },
+    "tiles": {
+      "en": {
+        "edition_id": "1a4e5505-a546-57db-a38f-8f2ee18b47a7",
+        "cover": "https://inventory.metanull.eu/pub/c544b69f-7688-55bc-b8e0-fab650f5ae71.jpg",
+        "title": "In The Lands Of The Enchanted Moorish Maiden",
+        "subtitle": "Islamic Art in Portugal",
+        "author": "Cláudio Torres, Santiago Macias (among others)",
+        "formats": "Paperback, eBook"
+      },
+      "es": {
+        "edition_id": "c6f41559-5e4b-52ea-aabc-72e1a46d016d",
+        "cover": "https://inventory.metanull.eu/pub/963d0f4d-9709-5710-8753-397b757c5b3c.jpg",
+        "title": "Por Tierras de la Mora Encantada",
+        "subtitle": "El arte islámico en Portugal",
+        "author": "Cláudio Torres, Santiago Macias (among others)",
+        "formats": "Paperback, eBook"
+      },
+      "fr": {
+        "edition_id": "3a35960b-94c4-53e6-8d0f-226419a77cc2",
+        "cover": "https://inventory.metanull.eu/pub/0ff41889-b8c2-596f-a611-08bde42303d9.jpg",
+        "title": "Par les Terres de la Maure Enchantée",
+        "subtitle": "L'art islamique au Portugal",
+        "author": "Cláudio Torres, Santiago Macias (among others)",
+        "formats": "Paperback, eBook"
+      },
+      "it": {
+        "edition_id": "a493c92e-ccd0-5915-86bc-6394882cc5a6",
+        "cover": "https://inventory.metanull.eu/pub/fc0c0f80-daed-50af-8eb6-e790f121726b.jpg",
+        "title": "Nelle Terre della Mora Incantata",
+        "subtitle": "L'arte islamica in Portogallo",
+        "author": "Cláudio Torres, Santiago Macias (among others)",
+        "formats": "Paperback, eBook"
+      },
+      "pt": {
+        "edition_id": "750efee0-6b91-56c2-8ee5-1febc378a411",
+        "cover": "https://inventory.metanull.eu/pub/eb983754-c433-5ecc-b284-0b306f775993.jpg",
+        "title": "Terras da Moura Encantada",
+        "subtitle": "Arte islâmica em Portugal",
+        "author": "Cláudio Torres, Santiago Macias (among others)",
+        "formats": "Paperback, eBook"
+      }
+    },
+    "search": {
+      "titles": [
+        "in the lands of the enchanted moorish maiden",
+        "islamic art in portugal",
+        "por tierras de la mora encantada",
+        "el arte islamico en portugal",
+        "par les terres de la maure enchantee",
+        "l'art islamique au portugal",
+        "nelle terre della mora incantata",
+        "l'arte islamica in portogallo",
+        "terras da moura encantada",
+        "arte islamica em portugal"
+      ],
+      "authors": [
+        "claudio torres, santiago macias (among others)",
+        "claudio torres, santiago macias"
+      ],
+      "isbns": [
+        "9783902782120",
+        "9783902782137",
+        "8481562866",
+        "9783902782847",
+        "9783902782854",
+        "2744901768",
+        "9783902782342",
+        "9783902782359",
+        "9783902782663",
+        "9783902782670",
+        "9783902782557"
+      ],
+      "languages": [
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt"
+      ],
+      "formats": [
+        "print",
+        "print-on-demand",
+        "ebook"
+      ],
+      "publishers": [
+        "Museum Ohne Grenzen | Museum With No Frontiers (MWNF)"
+      ],
+      "country": "prt",
+      "subjects": [
+        "017f2d4a-86e8-5496-83d1-c48b1d58e11f",
+        "09e57fa6-f26d-5f43-8c40-86af871a6824",
+        "10c77c37-5571-51c7-9533-1c2f5314ab91",
+        "14a47d9c-cea7-5a27-8e19-17658c04338b",
+        "272c4be5-86e9-54d3-bdf0-98f241cba03b",
+        "401e0161-5e8b-5365-aaa9-2dfa1fee7a0a",
+        "547f3fe7-4836-5044-9996-015a32306b02",
+        "f5b6588f-96e1-5109-91ab-71280fa43f80",
+        "f7f33194-7652-5deb-b4d3-ce38b4d20aa1"
+      ]
+    }
   },
   {
     "id": "bd501345-b0f6-5546-96d7-7a2dc97bff27",
@@ -8072,7 +9063,54 @@
     "catalogue_item_ids": [],
     "languages": [
       "en"
-    ]
+    ],
+    "category_slug": "other-books",
+    "available_languages": [
+      "en"
+    ],
+    "default_language": "en",
+    "edition_ids_by_language": {
+      "en": [
+        "7ef57ac7-eb68-5e98-9d47-429a5b483d1c"
+      ]
+    },
+    "tiles": {
+      "en": {
+        "edition_id": "7ef57ac7-eb68-5e98-9d47-429a5b483d1c",
+        "cover": "https://inventory.metanull.eu/pub/1ed77703-a6b1-5eaf-94c2-1978e3588ead.jpg",
+        "title": "Islamic Art",
+        "subtitle": "",
+        "author": "Barbara Brend",
+        "formats": "Paperback"
+      }
+    },
+    "search": {
+      "titles": [
+        "islamic art"
+      ],
+      "authors": [
+        "barbara brend"
+      ],
+      "isbns": [
+        "9780714114439"
+      ],
+      "languages": [
+        "en"
+      ],
+      "formats": [
+        "print"
+      ],
+      "publishers": [
+        "The British Museum Press"
+      ],
+      "country": null,
+      "subjects": [
+        "017f2d4a-86e8-5496-83d1-c48b1d58e11f",
+        "272c4be5-86e9-54d3-bdf0-98f241cba03b",
+        "ddcea95b-a1d5-5dca-a1a5-98c76bc3785a",
+        "f7f33194-7652-5deb-b4d3-ce38b4d20aa1"
+      ]
+    }
   },
   {
     "id": "f4c3cc68-fe45-5307-82b3-3daaae771582",
@@ -8178,7 +9216,54 @@
     "catalogue_item_ids": [],
     "languages": [
       "en"
-    ]
+    ],
+    "category_slug": "other-books",
+    "available_languages": [
+      "en"
+    ],
+    "default_language": "en",
+    "edition_ids_by_language": {
+      "en": [
+        "6aecb0c7-735d-5a2b-82a5-576ff8309147"
+      ]
+    },
+    "tiles": {
+      "en": {
+        "edition_id": "6aecb0c7-735d-5a2b-82a5-576ff8309147",
+        "cover": "https://inventory.metanull.eu/pub/be2c4318-f29c-5239-9e9e-9609579d95e9.jpg",
+        "title": "Islamic Art in Detail",
+        "subtitle": "",
+        "author": "Sheila Canby",
+        "formats": "Paperback"
+      }
+    },
+    "search": {
+      "titles": [
+        "islamic art in detail"
+      ],
+      "authors": [
+        "sheila canby"
+      ],
+      "isbns": [
+        "9780714124285"
+      ],
+      "languages": [
+        "en"
+      ],
+      "formats": [
+        "print"
+      ],
+      "publishers": [
+        "The British Museum Press"
+      ],
+      "country": null,
+      "subjects": [
+        "017f2d4a-86e8-5496-83d1-c48b1d58e11f",
+        "272c4be5-86e9-54d3-bdf0-98f241cba03b",
+        "ddcea95b-a1d5-5dca-a1a5-98c76bc3785a",
+        "f7f33194-7652-5deb-b4d3-ce38b4d20aa1"
+      ]
+    }
   },
   {
     "id": "3b86a0e9-508c-5b87-964e-0386f070e9ce",
@@ -8284,7 +9369,54 @@
     "catalogue_item_ids": [],
     "languages": [
       "en"
-    ]
+    ],
+    "category_slug": "other-books",
+    "available_languages": [
+      "en"
+    ],
+    "default_language": "en",
+    "edition_ids_by_language": {
+      "en": [
+        "ddc7e6b1-023b-5b32-8d37-5d8385461008"
+      ]
+    },
+    "tiles": {
+      "en": {
+        "edition_id": "ddc7e6b1-023b-5b32-8d37-5d8385461008",
+        "cover": "https://inventory.metanull.eu/pub/785ace34-3687-5994-8b43-9cf4aeebc1db.jpg",
+        "title": "Islamic Designs",
+        "subtitle": "",
+        "author": "Eva Wilson",
+        "formats": "Paperback"
+      }
+    },
+    "search": {
+      "titles": [
+        "islamic designs"
+      ],
+      "authors": [
+        "eva wilson"
+      ],
+      "isbns": [
+        "9780714180663"
+      ],
+      "languages": [
+        "en"
+      ],
+      "formats": [
+        "print"
+      ],
+      "publishers": [
+        "The British Museum Press"
+      ],
+      "country": null,
+      "subjects": [
+        "017f2d4a-86e8-5496-83d1-c48b1d58e11f",
+        "272c4be5-86e9-54d3-bdf0-98f241cba03b",
+        "ddcea95b-a1d5-5dca-a1a5-98c76bc3785a",
+        "f7f33194-7652-5deb-b4d3-ce38b4d20aa1"
+      ]
+    }
   },
   {
     "id": "645af302-e783-5de8-8867-c85b762ac99a",
@@ -8390,7 +9522,54 @@
     "catalogue_item_ids": [],
     "languages": [
       "en"
-    ]
+    ],
+    "category_slug": "other-books",
+    "available_languages": [
+      "en"
+    ],
+    "default_language": "en",
+    "edition_ids_by_language": {
+      "en": [
+        "30e95946-82c3-5900-89a2-9a8d64ac87be"
+      ]
+    },
+    "tiles": {
+      "en": {
+        "edition_id": "30e95946-82c3-5900-89a2-9a8d64ac87be",
+        "cover": "https://inventory.metanull.eu/pub/9eaf29ab-d404-5487-928f-c0d94c669b89.jpg",
+        "title": "Islamic Tiles",
+        "subtitle": "",
+        "author": "Venetia Porter",
+        "formats": "Paperback"
+      }
+    },
+    "search": {
+      "titles": [
+        "islamic tiles"
+      ],
+      "authors": [
+        "venetia porter"
+      ],
+      "isbns": [
+        "9780714114569"
+      ],
+      "languages": [
+        "en"
+      ],
+      "formats": [
+        "print"
+      ],
+      "publishers": [
+        "The British Museum Press"
+      ],
+      "country": null,
+      "subjects": [
+        "017f2d4a-86e8-5496-83d1-c48b1d58e11f",
+        "272c4be5-86e9-54d3-bdf0-98f241cba03b",
+        "ddcea95b-a1d5-5dca-a1a5-98c76bc3785a",
+        "f7f33194-7652-5deb-b4d3-ce38b4d20aa1"
+      ]
+    }
   },
   {
     "id": "58507226-597f-521b-8121-1fbaa176f61e",
@@ -9307,7 +10486,139 @@
       "es",
       "fr",
       "it"
-    ]
+    ],
+    "category_slug": "travel-books",
+    "available_languages": [
+      "ar",
+      "en",
+      "es",
+      "fr",
+      "it"
+    ],
+    "default_language": "en",
+    "edition_ids_by_language": {
+      "ar": [
+        "abdebd92-018e-5afc-9336-a68733eebecd"
+      ],
+      "en": [
+        "078660fc-bb05-5642-85b4-961fba1b691b",
+        "a585e049-0d76-5bc7-8e41-efc4569ff7b9",
+        "b1de156c-99fc-55e7-891e-10b14d482d76"
+      ],
+      "es": [
+        "5734796d-0632-5000-9751-eb55936d977b",
+        "b09604da-e669-5b46-ac6d-7f1e67d27384",
+        "464008ff-bd98-599a-ace5-a05e7ea2d701"
+      ],
+      "fr": [
+        "ffd0f17c-1d37-5097-973f-d30bd0966bfa",
+        "ac9ef5b8-7fbf-5bee-b771-71444330ca57",
+        "27e49bf6-492e-55ca-ac8b-0282400d16d0"
+      ],
+      "it": [
+        "dca6c185-bb29-5f47-8bdc-338c53a2eb1d",
+        "d25e6020-7546-5c0c-9c7c-82d7783f473b",
+        "deb9a2be-b383-5a52-922f-ee817d757e2a"
+      ]
+    },
+    "tiles": {
+      "ar": {
+        "edition_id": "abdebd92-018e-5afc-9336-a68733eebecd",
+        "cover": "https://inventory.metanull.eu/pub/86adea6e-3702-571e-940f-7c5bbfae6f04.jpg",
+        "title": "الفن المملوكي",
+        "subtitle": "عظمة وسحر السلاطين",
+        "author": "A. A. Hamdi El-Attar, M. Hossam El-Din, S. El-Bahnasi, M. Abd El-Aziz, A. Abdel Hamid Ghoneim, M. El-Manabbawi, A. Ateya, T. Torky, G. Gad El-Rab",
+        "formats": "Paperback"
+      },
+      "en": {
+        "edition_id": "b1de156c-99fc-55e7-891e-10b14d482d76",
+        "cover": "https://inventory.metanull.eu/pub/a3b0a1c6-8c8a-5db3-b1b9-73fedc1cbfb2.jpg",
+        "title": "Mamluk Art",
+        "subtitle": "Splendour and Magic of the Sultans",
+        "author": "A. A. Hamdi El-Attar, M. Hossam El-Din, S. El-Bahnasi, M. Abd El-Aziz, A. Abdel Hamid Ghoneim, M. El-Manabbawi, A. Ateya, T. Torky, G. Gad El-Rab",
+        "formats": "Paperback, eBook"
+      },
+      "es": {
+        "edition_id": "464008ff-bd98-599a-ace5-a05e7ea2d701",
+        "cover": "https://inventory.metanull.eu/pub/40b2cb99-d8f4-5165-9436-c0d32473a0e0.jpg",
+        "title": "El Arte Mameluco",
+        "subtitle": "Esplendor y Magia de los Sultanes",
+        "author": "A. A. Hamdi El-Attar, M. Hossam El-Din, S. El-Bahnasi, M. Abd El-Aziz, A. Abdel Hamid Ghoneim, M. El-Manabbawi, A. Ateya, T. Torky, G. Gad El-Rab",
+        "formats": "Paperback, eBook"
+      },
+      "fr": {
+        "edition_id": "27e49bf6-492e-55ca-ac8b-0282400d16d0",
+        "cover": "https://inventory.metanull.eu/pub/ab6f4491-046d-59cf-930a-648661ec4c53.jpg",
+        "title": "L'Art Mamelouk",
+        "subtitle": "Splendeur et Magie des Sultans",
+        "author": "A. A. Hamdi El-Attar, M. Hossam El-Din, S. El-Bahnasi, M. Abd El-Aziz, A. Abdel Hamid Ghoneim, M. El-Manabbawi, A. Ateya, T. Torky, G. Gad El-Rab",
+        "formats": "Paperback, eBook"
+      },
+      "it": {
+        "edition_id": "deb9a2be-b383-5a52-922f-ee817d757e2a",
+        "cover": "https://inventory.metanull.eu/pub/c9c5dc88-b34b-5afb-81eb-19c2121a6b30.jpg",
+        "title": "L'Arte Mamelucca",
+        "subtitle": "Splendore e Magia del Regno dei Sultani",
+        "author": "A. A. Hamdi El-Attar, M. Hossam El-Din, S. El-Bahnasi, M. Abd El-Aziz, A. Abdel Hamid Ghoneim, M. El-Manabbawi, A. Ateya, T. Torky, G. Gad El-Rab",
+        "formats": "Paperback, eBook"
+      }
+    },
+    "search": {
+      "titles": [
+        "الفن المملوكي",
+        "عظمة وسحر السلاطين",
+        "mamluk art",
+        "splendour and magic of the sultans",
+        "el arte mameluco",
+        "esplendor y magia de los sultanes",
+        "l'art mamelouk",
+        "splendeur et magie des sultans",
+        "l'arte mamelucca",
+        "splendore e magia del regno dei sultani"
+      ],
+      "authors": [
+        "a. a. hamdi el-attar, m. hossam el-din, s. el-bahnasi, m. abd el-aziz, a. abdel hamid ghoneim, m. el-manabbawi, a. ateya, t. torky, g. gad el-rab"
+      ],
+      "isbns": [
+        "9772706679",
+        "9783902782021",
+        "9783902782038",
+        "8481562815",
+        "9783902782748",
+        "9783902782755",
+        "9783902782243",
+        "9783902782250",
+        "8843575260",
+        "9783902782564",
+        "9783902782571"
+      ],
+      "languages": [
+        "ar",
+        "en",
+        "es",
+        "fr",
+        "it"
+      ],
+      "formats": [
+        "print",
+        "print-on-demand",
+        "ebook"
+      ],
+      "publishers": [
+        "Museum Ohne Grenzen | Museum With No Frontiers (MWNF)"
+      ],
+      "country": "egy",
+      "subjects": [
+        "017f2d4a-86e8-5496-83d1-c48b1d58e11f",
+        "09e57fa6-f26d-5f43-8c40-86af871a6824",
+        "10c77c37-5571-51c7-9533-1c2f5314ab91",
+        "14a47d9c-cea7-5a27-8e19-17658c04338b",
+        "272c4be5-86e9-54d3-bdf0-98f241cba03b",
+        "401e0161-5e8b-5365-aaa9-2dfa1fee7a0a",
+        "547f3fe7-4836-5044-9996-015a32306b02",
+        "f7f33194-7652-5deb-b4d3-ce38b4d20aa1"
+      ]
+    }
   },
   {
     "id": "f064a5e7-407e-5b4a-90b0-ade5438abc03",
@@ -9347,7 +10658,63 @@
     "catalogue_item_ids": [],
     "languages": [
       "de"
-    ]
+    ],
+    "category_slug": "travel-books",
+    "available_languages": [
+      "de"
+    ],
+    "default_language": "de",
+    "edition_ids_by_language": {
+      "de": [
+        "89294a5a-f2a9-5ec1-b139-fa1c94416bda",
+        "1b2a0eea-c02c-53bb-b032-1d634062ff05",
+        "d9d8613e-5e97-51ef-adbe-0ed415e19f6a"
+      ]
+    },
+    "tiles": {
+      "de": {
+        "edition_id": "d9d8613e-5e97-51ef-adbe-0ed415e19f6a",
+        "cover": "https://inventory.metanull.eu/pub/0c6a3c16-47ac-5655-9991-db5795532c5f.jpg",
+        "title": "Maximilian I | Tirol",
+        "subtitle": "Tiroler Ausstellungsstrassen",
+        "author": "A. Kohler (ed.), G. Ammann, H. Arnold-Öttl, A. Auer, F. Caramelle, L. Dal Prà, E. Gürtler, A. Kohler, L. Madersbacher, G. Neumann, M. Pizzinini, C. Sporer-Heis, M. Rettenwander, V. Sandbichler, H. Stampfer, J. Streif",
+        "formats": "Paperback, eBook"
+      }
+    },
+    "search": {
+      "titles": [
+        "maximilian i | tirol",
+        "tiroler ausstellungsstrassen"
+      ],
+      "authors": [
+        "a. kohler (ed.), g. ammann, h. arnold-ottl, a. auer, f. caramelle, l. dal pra, e. gurtler, a. kohler, l. madersbacher, g. neumann, m. pizzinini, c. sporer-heis, m. rettenwander, v. sandbichler, h. stampfer, j. streif",
+        "alfred kohler; herta arnold-ottl; gert ammann; franz caramelle; eleonore gurtler; meinrad pizzinini"
+      ],
+      "isbns": [
+        "9783702222611",
+        "9783902966117",
+        "9783902966032"
+      ],
+      "languages": [
+        "de"
+      ],
+      "formats": [
+        "print",
+        "print-on-demand",
+        "ebook"
+      ],
+      "publishers": [
+        "Museum Ohne Grenzen | Museum With No Frontiers (MWNF)"
+      ],
+      "country": "aut",
+      "subjects": [
+        "09e57fa6-f26d-5f43-8c40-86af871a6824",
+        "14a47d9c-cea7-5a27-8e19-17658c04338b",
+        "272c4be5-86e9-54d3-bdf0-98f241cba03b",
+        "d79b558f-32f9-5a06-87d1-1498891ca1c2",
+        "f0f10b77-47d3-541c-a7de-25920db76aa8"
+      ]
+    }
   },
   {
     "id": "c55c768c-9d1e-5f3b-8214-19bae2265df5",
@@ -10556,7 +11923,158 @@
       "fr",
       "it",
       "pt"
-    ]
+    ],
+    "category_slug": "travel-books",
+    "available_languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "pt"
+    ],
+    "default_language": "en",
+    "edition_ids_by_language": {
+      "de": [
+        "fdb844af-9a1c-5709-9450-a263e3088971",
+        "34f39620-be8d-59a1-9664-90f1a1b7709f",
+        "a1d8a5ed-5458-5698-b432-a6fe99ad6e78"
+      ],
+      "en": [
+        "c7bf3894-0bf3-5951-9a0c-21fe8d6bb585",
+        "e28e37b2-1b5c-55e2-8f46-24b933528f2c"
+      ],
+      "es": [
+        "b13634b0-de9d-5235-932b-80167a1047b8"
+      ],
+      "fr": [
+        "2f8c1e33-71b8-5e05-89ec-d6b34bca17c7",
+        "9f20d99e-fcc0-51c7-bf60-245b6fbbbb03",
+        "e9f8abc0-6461-5f37-9254-af7174e347da"
+      ],
+      "it": [
+        "1e531cb3-0e89-57e6-b599-6e931e0a9088",
+        "4103ce9f-5e94-57b1-8af1-425e81304d67",
+        "91883016-221c-54d9-b5b2-0afe8070ebf5"
+      ],
+      "pt": [
+        "3e2d6039-1224-552c-a557-bad89fe5fe8b",
+        "2dad3098-dfd3-562f-9ac4-38d98c9340ae",
+        "f98ad345-9d40-5163-8f64-1fc0fc8edc21"
+      ]
+    },
+    "tiles": {
+      "de": {
+        "edition_id": "a1d8a5ed-5458-5698-b432-a6fe99ad6e78",
+        "cover": "https://inventory.metanull.eu/pub/6ed84772-bf6d-5feb-9df5-f5d0b8f59e83.jpg",
+        "title": "Die Mudejar-Kunst",
+        "subtitle": "Islamische Ästhetik in christlicher Kunst",
+        "author": "G.M.Borrás Gualís, P.Lavado Paradinas, R.López Guzmán, Ma P.Mogollón Cano-Cortés, A.M.Martínez, Ma T.Pérez Higuera",
+        "formats": "Paperback, eBook"
+      },
+      "en": {
+        "edition_id": "c7bf3894-0bf3-5951-9a0c-21fe8d6bb585",
+        "cover": "https://inventory.metanull.eu/pub/adb08ef1-7c9f-5d49-a721-5b1e6894416c.jpg",
+        "title": "Mudejar Art",
+        "subtitle": "Islamic Aesthetics in Christian Art",
+        "author": "G.M.Borrás Gualís, P.Lavado Paradinas, R.López Guzmán, Ma P.Mogollón Cano-Cortés, A.M.Martínez, Ma T.Pérez Higuera",
+        "formats": "Paperback, ebook"
+      },
+      "es": {
+        "edition_id": "b13634b0-de9d-5235-932b-80167a1047b8",
+        "cover": "https://inventory.metanull.eu/pub/47f213d6-6d46-5371-88e1-04810179258a.jpg",
+        "title": "El Arte Mudéjar",
+        "subtitle": "La Estética Islámica en el Arte Cristiano",
+        "author": "G.M.Borrás Gualís, P.Lavado Paradinas, R.López Guzmán, Ma P.Mogollón Cano-Cortés, A.M.Martínez, Ma T.Pérez Higuera",
+        "formats": "Paperback"
+      },
+      "fr": {
+        "edition_id": "e9f8abc0-6461-5f37-9254-af7174e347da",
+        "cover": "https://inventory.metanull.eu/pub/82559466-35d7-5990-9440-9a9690f825b3.jpg",
+        "title": "L'Art Mudéjar",
+        "subtitle": "L'esthétique islamique dans l'art chrétien",
+        "author": "G.M.Borrás Gualís, P.Lavado Paradinas, R.López Guzmán, Ma P.Mogollón Cano-Cortés, A.M.Martínez, Ma T.Pérez Higuera",
+        "formats": "Paperback, eBook"
+      },
+      "it": {
+        "edition_id": "91883016-221c-54d9-b5b2-0afe8070ebf5",
+        "cover": "https://inventory.metanull.eu/pub/ac02b987-0bf7-58a9-8511-901a700b911f.jpg",
+        "title": "L'Arte Mudejar",
+        "subtitle": "L'estetica islamica nell'arte cristiana",
+        "author": "G.M.Borrás Gualís, P.Lavado Paradinas, R.López Guzmán, Ma P.Mogollón Cano-Cortés, A.M.Martínez, Ma T.Pérez Higuera",
+        "formats": "Paperback, eBook"
+      },
+      "pt": {
+        "edition_id": "f98ad345-9d40-5163-8f64-1fc0fc8edc21",
+        "cover": "https://inventory.metanull.eu/pub/90fcd56e-2282-586a-b3f9-2176c5dfae9b.jpg",
+        "title": "A Arte Mudéjar",
+        "subtitle": "A estética Islâmica na arte Cristã",
+        "author": "G.M.Borrás Gualís, P.Lavado Paradinas, R.López Guzmán, Ma P.Mogollón Cano-Cortés, A.M.Martínez, Ma T.Pérez Higuera",
+        "formats": "Paperback, eBook"
+      }
+    },
+    "search": {
+      "titles": [
+        "mudejar art",
+        "islamische asthetik in christlicher kunst",
+        "islamic aesthetics in christian art",
+        "el arte mudejar",
+        "la estetica islamica en el arte cristiano",
+        "l'art mudejar",
+        "l'esthetique islamique dans l'art chretien",
+        "l'arte mudejar",
+        "l'estetica islamica nell'arte cristiana",
+        "a arte mudejar",
+        "a estetica islamica na arte crista",
+        "die mudejar-kunst"
+      ],
+      "authors": [
+        "g.m.borras gualis, p.lavado paradinas, r.lopez guzman, ma p.mogollon cano-cortes, a.m.martinez, ma t.perez higuera",
+        "g.m. borras gualis, p. lavado paradinas, r. lopez guzman, ma p. mogollon cano-cortes, a. m. martinez, ma t. perez higuera",
+        "g.m.borras gualis, p.lavado paradinas, r.lopez guzman, ma p.mogollon cano-corte"
+      ],
+      "isbns": [
+        "9783803041005",
+        "9783902782380",
+        "9783902782144",
+        "9783902782151",
+        "2744901725",
+        "9783902782366",
+        "9783902782373",
+        "884357518x",
+        "9783902782694",
+        "9783902966070",
+        "9783902966087"
+      ],
+      "languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt"
+      ],
+      "formats": [
+        "print",
+        "print-on-demand",
+        "ebook"
+      ],
+      "publishers": [
+        "Museum Ohne Grenzen | Museum With No Frontiers (MWNF)"
+      ],
+      "country": "esp",
+      "subjects": [
+        "017f2d4a-86e8-5496-83d1-c48b1d58e11f",
+        "09e57fa6-f26d-5f43-8c40-86af871a6824",
+        "10c77c37-5571-51c7-9533-1c2f5314ab91",
+        "14a47d9c-cea7-5a27-8e19-17658c04338b",
+        "272c4be5-86e9-54d3-bdf0-98f241cba03b",
+        "401e0161-5e8b-5365-aaa9-2dfa1fee7a0a",
+        "547f3fe7-4836-5044-9996-015a32306b02",
+        "ddcea95b-a1d5-5dca-a1a5-98c76bc3785a",
+        "f7f33194-7652-5deb-b4d3-ce38b4d20aa1"
+      ]
+    }
   },
   {
     "id": "cb040c61-0d43-5bb1-b7c2-1c108ad6c50c",
@@ -10590,7 +12108,51 @@
     "catalogue_item_ids": [],
     "languages": [
       "en"
-    ]
+    ],
+    "category_slug": "educational-books",
+    "available_languages": [
+      "en"
+    ],
+    "default_language": "en",
+    "edition_ids_by_language": {
+      "en": [
+        "ed7879ec-219c-5aba-9f00-c979954dafcf"
+      ]
+    },
+    "tiles": {
+      "en": {
+        "edition_id": "ed7879ec-219c-5aba-9f00-c979954dafcf",
+        "cover": "https://inventory.metanull.eu/pub/226a6947-d596-5461-98f0-f1932d58a2d1.jpg",
+        "title": "Muslim-Christian Interactions in the Mediterranean Basin",
+        "subtitle": "",
+        "author": "Shiro Burnette",
+        "formats": "eBook"
+      }
+    },
+    "search": {
+      "titles": [
+        "muslim-christian interactions in the mediterranean basin"
+      ],
+      "authors": [
+        "shiro burnette"
+      ],
+      "isbns": [],
+      "languages": [
+        "en"
+      ],
+      "formats": [
+        "ebook"
+      ],
+      "publishers": [
+        "Museum Ohne Grenzen | Museum With No Frontiers (MWNF)"
+      ],
+      "country": null,
+      "subjects": [
+        "aa3334b0-0a88-5c45-9484-d81601521e83",
+        "c98b6aff-d99e-5fb6-aa8f-f4ea141d68f6",
+        "e398b4cf-08ff-50ae-9463-6ddc2c35aac8"
+      ]
+    }
   },
   {
     "id": "5196b9b1-2ca8-54a0-a009-d028ecf01add",
@@ -10624,7 +12186,54 @@
     "catalogue_item_ids": [],
     "languages": [
       "ar"
-    ]
+    ],
+    "category_slug": "educational-books",
+    "available_languages": [
+      "ar"
+    ],
+    "default_language": "ar",
+    "edition_ids_by_language": {
+      "ar": [
+        "d0c72fa8-f66e-51f9-835e-3deabbe3a272"
+      ]
+    },
+    "tiles": {
+      "ar": {
+        "edition_id": "d0c72fa8-f66e-51f9-835e-3deabbe3a272",
+        "cover": "https://inventory.metanull.eu/pub/01753ff2-173e-5bbb-938b-a04d10914d4d.jpg",
+        "title": "MWNF Educational Guide",
+        "subtitle": "Discover Islamic Art",
+        "author": "Aymen Azzam (co-ordinator), Abdulla Ben Saud Al-Saud, Mostafa Al-Halwayg, Samir Kafas, Salim Al-Skaiti, Mohammed Al-Jdou,  Falah Zaid Al-Mutari",
+        "formats": "Paperback"
+      }
+    },
+    "search": {
+      "titles": [
+        "mwnf educational guide",
+        "discover islamic art"
+      ],
+      "authors": [
+        "aymen azzam (co-ordinator), abdulla ben saud al-saud, mostafa al-halwayg, samir kafas, salim al-skaiti, mohammed al-jdou,  falah zaid al-mutari"
+      ],
+      "isbns": [
+        "9783902782977"
+      ],
+      "languages": [
+        "ar"
+      ],
+      "formats": [
+        "print-on-demand"
+      ],
+      "publishers": [
+        "Museum Ohne Grenzen | Museum With No Frontiers (MWNF)"
+      ],
+      "country": null,
+      "subjects": [
+        "aa3334b0-0a88-5c45-9484-d81601521e83",
+        "e398b4cf-08ff-50ae-9463-6ddc2c35aac8",
+        "f7f33194-7652-5deb-b4d3-ce38b4d20aa1"
+      ]
+    }
   },
   {
     "id": "c5c5c32e-2ef3-58db-aeeb-3532b3136f00",
@@ -10660,7 +12269,57 @@
     "catalogue_item_ids": [],
     "languages": [
       "en"
-    ]
+    ],
+    "category_slug": "other-books",
+    "available_languages": [
+      "en"
+    ],
+    "default_language": "en",
+    "edition_ids_by_language": {
+      "en": [
+        "6ea9ce86-a2a6-50ac-a183-be1861fda99e"
+      ]
+    },
+    "tiles": {
+      "en": {
+        "edition_id": "6ea9ce86-a2a6-50ac-a183-be1861fda99e",
+        "cover": "https://inventory.metanull.eu/pub/f3c96407-64b4-54e7-b4fa-3dde1db0af8b.jpg",
+        "title": "New Isights into the Iron Age Archaeology of Edom, Southern Jordan, Volume 1",
+        "subtitle": "Surveys, Excavations, and Research from the University of California, San Diego-Department of Antiquities of Jordan. Edom Lowlands Regional Archaeology Project (ELRAP)",
+        "author": "Thomas Levy, Mohammad Najjar, Erez Ben-Yosef",
+        "formats": "Hard cover"
+      }
+    },
+    "search": {
+      "titles": [
+        "new isights into the iron age archaeology of edom, southern jordan, volume 2",
+        "surveys, excavations, and research from the university of california, san diego-department of antiquities of jordan. edom lowlands regional archaeology project (elrap)",
+        "new isights into the iron age archaeology of edom, southern jordan, volume 1"
+      ],
+      "authors": [
+        "thomas levy, mohammad najjar, erez ben-yosef"
+      ],
+      "isbns": [
+        "9781931745994"
+      ],
+      "languages": [
+        "en"
+      ],
+      "formats": [
+        "print"
+      ],
+      "publishers": [
+        "UCLA Cotsen Institute of Archaeology Press"
+      ],
+      "country": null,
+      "subjects": [
+        "401e0161-5e8b-5365-aaa9-2dfa1fee7a0a",
+        "547f3fe7-4836-5044-9996-015a32306b02",
+        "e214dfa9-73a8-5096-b3f1-5b1cff05eb08",
+        "f5b6588f-96e1-5109-91ab-71280fa43f80",
+        "f7f33194-7652-5deb-b4d3-ce38b4d20aa1"
+      ]
+    }
   },
   {
     "id": "976e6b2e-c9d1-5f5e-b8f0-714d65e41f47",
@@ -10696,7 +12355,56 @@
     "catalogue_item_ids": [],
     "languages": [
       "en"
-    ]
+    ],
+    "category_slug": "other-books",
+    "available_languages": [
+      "en"
+    ],
+    "default_language": "en",
+    "edition_ids_by_language": {
+      "en": [
+        "ce954ba3-09cf-55ab-9a69-55688b5f5d80"
+      ]
+    },
+    "tiles": {
+      "en": {
+        "edition_id": "ce954ba3-09cf-55ab-9a69-55688b5f5d80",
+        "cover": "https://inventory.metanull.eu/pub/cc5e527c-58af-57b5-a634-85f4e9f117bd.jpg",
+        "title": "New Isights into the Iron Age Archaeology of Edom, Southern Jordan, Volume 2",
+        "subtitle": "Surveys, Excavations, and Research from the University of California, San Diego-Department of Antiquities of Jordan. Edom Lowlands Regional Archaeology Project (ELRAP)",
+        "author": "Thomas Levy, Mohammad Najjar, Erez Ben-Yosef",
+        "formats": "Hard cover"
+      }
+    },
+    "search": {
+      "titles": [
+        "new isights into the iron age archaeology of edom, southern jordan, volume 2",
+        "surveys, excavations, and research from the university of california, san diego-department of antiquities of jordan. edom lowlands regional archaeology project (elrap)"
+      ],
+      "authors": [
+        "thomas levy, mohammad najjar, erez ben-yosef"
+      ],
+      "isbns": [
+        "9781931745994"
+      ],
+      "languages": [
+        "en"
+      ],
+      "formats": [
+        "print"
+      ],
+      "publishers": [
+        "UCLA Cotsen Institute of Archaeology Press"
+      ],
+      "country": null,
+      "subjects": [
+        "401e0161-5e8b-5365-aaa9-2dfa1fee7a0a",
+        "547f3fe7-4836-5044-9996-015a32306b02",
+        "e214dfa9-73a8-5096-b3f1-5b1cff05eb08",
+        "f5b6588f-96e1-5109-91ab-71280fa43f80",
+        "f7f33194-7652-5deb-b4d3-ce38b4d20aa1"
+      ]
+    }
   },
   {
     "id": "3ad9761d-667a-5ffd-8201-96fdbeadc1aa",
@@ -12739,7 +14447,156 @@
       "es",
       "fr",
       "it"
-    ]
+    ],
+    "category_slug": "travel-books",
+    "available_languages": [
+      "ar",
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it"
+    ],
+    "default_language": "en",
+    "edition_ids_by_language": {
+      "ar": [
+        "1599288c-619c-50c7-977d-5014ec61b48e"
+      ],
+      "de": [
+        "c7c783ed-dddb-5490-85ed-f4411664be12",
+        "b6e02009-5856-5571-9e96-88678c1a166b",
+        "9edf264b-c800-5108-b819-703d4aeb45e8"
+      ],
+      "en": [
+        "d8a30932-253c-58db-98a5-e8e2c97ed4a0",
+        "b40e485f-72a5-541a-a0e1-81c1d9b3eb14",
+        "5ef54cf1-63d2-52ff-b149-1c4c31a95994"
+      ],
+      "es": [
+        "642f23eb-9da1-5757-ab3c-38a584048f3b",
+        "c6e71bd5-25cf-5dfd-9326-c3f4803b41ec"
+      ],
+      "fr": [
+        "48acdc40-5783-5005-baa6-3c50b65305e6",
+        "eaa92bc6-22df-5f6b-bb77-9dd7375033f0",
+        "1e736f57-606f-51f9-a63c-357e00ee9669"
+      ],
+      "it": [
+        "9fb7fa37-2370-5697-bab3-eb40b8bb81a9",
+        "497df09e-b8ca-5d9f-b60b-16d3e76a00ef",
+        "83a68ae0-8321-54f4-ae54-5ac1c9be1eb3"
+      ]
+    },
+    "tiles": {
+      "ar": {
+        "edition_id": "1599288c-619c-50c7-977d-5014ec61b48e",
+        "cover": "https://inventory.metanull.eu/pub/3ce7f531-8404-56d8-9244-ab91f37f9677.jpg",
+        "title": "الحج، العلم والصوفية",
+        "subtitle": "الفن الإسلامي في الضفة الغربية وغزة",
+        "author": "M. Hawari, Y. Natsheh, N. Al-Ju`beh, M. Abu Khalaf, M. Sadeq",
+        "formats": "Paperback"
+      },
+      "de": {
+        "edition_id": "9edf264b-c800-5108-b819-703d4aeb45e8",
+        "cover": "https://inventory.metanull.eu/pub/ed985c6d-e0f2-5c53-90c1-a2b4fa5faeb2.jpg",
+        "title": "Pilger, Sufis und Gelehrte",
+        "subtitle": "Islamische Kunst im Westjordanland und Gazastreifen",
+        "author": "M. Hawari, Y. Natsheh, N. Al-Ju`beh, M. Abu Khalaf, M. Sadeq",
+        "formats": "Paperback, eBook"
+      },
+      "en": {
+        "edition_id": "5ef54cf1-63d2-52ff-b149-1c4c31a95994",
+        "cover": "https://inventory.metanull.eu/pub/3b1cd8e5-9fbd-5192-a5bf-a3ce5aa18228.jpg",
+        "title": "Pilgrimage, Sciences and Sufism",
+        "subtitle": "Islamic Art in the West Bank and Gaza",
+        "author": "M. Hawari, Y. Natsheh, N. Al-Ju`beh, M. Abu Khalaf, M. Sadeq",
+        "formats": "Paperback, eBook"
+      },
+      "es": {
+        "edition_id": "642f23eb-9da1-5757-ab3c-38a584048f3b",
+        "cover": "https://inventory.metanull.eu/pub/62ed4710-2594-5ff8-a742-ca3b30b125ac.jpg",
+        "title": "Peregrinación, Ciencias y Sufismo",
+        "subtitle": "El arte islámico en Cisjordania y Gaza",
+        "author": "M. Hawari, Y. Natsheh, N. Al-Ju`beh, M. Abu Khalaf, M. Sadeq",
+        "formats": "Paperback, eBook"
+      },
+      "fr": {
+        "edition_id": "1e736f57-606f-51f9-a63c-357e00ee9669",
+        "cover": "https://inventory.metanull.eu/pub/b5b1fcba-5c09-59aa-8ae1-a1de4d8a7296.jpg",
+        "title": "Pèlerinage, Sciences et Soufisme",
+        "subtitle": "L'art islamique en Cisjordanie et à Gaza",
+        "author": "M. Hawari, Y. Natsheh, N. Al-Ju`beh, M. Abu Khalaf, M. Sadeq",
+        "formats": "Paperback, eBook"
+      },
+      "it": {
+        "edition_id": "83a68ae0-8321-54f4-ae54-5ac1c9be1eb3",
+        "cover": "https://inventory.metanull.eu/pub/fa3e0e59-568d-5b4a-b1e5-a538efed9f04.jpg",
+        "title": "Pellegrinaggi, Scienza e Sufismo",
+        "subtitle": "L’arte islamica in Cisgiordania e a Gaza",
+        "author": "M. Hawari, Y. Natsheh, N. Al-Ju`beh, M. Abu Khalaf, M. Sadeq",
+        "formats": "Paperback, eBook"
+      }
+    },
+    "search": {
+      "titles": [
+        "الحج، العلم والصوفية",
+        "الفن الإسلامي في الضفة الغربية وغزة",
+        "pilger, sufis und gelehrte",
+        "islamische kunst im westjordanland und gazastreifen",
+        "pilgrimage, sciences and sufism",
+        "islamic art in the west bank and gaza",
+        "peregrinacion, ciencias y sufismo",
+        "el arte islamico en cisjordania y gaza",
+        "pelerinage, sciences et soufisme",
+        "l'art islamique en cisjordanie et a gaza",
+        "pellegrinaggi, scienza e sufismo",
+        "l’arte islamica in cisgiordania e a gaza"
+      ],
+      "authors": [
+        "m. hawari, y. natsheh, n. al-ju`beh, m. abu khalaf, m. sadeq"
+      ],
+      "isbns": [
+        "9789953360642",
+        "9783803041012",
+        "9783902782502",
+        "9783902782496",
+        "9783902782106",
+        "9783902782113",
+        "9783902782823",
+        "9783902782830",
+        "9783902782328",
+        "9783902782335",
+        "9783902782649",
+        "9783902782656"
+      ],
+      "languages": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it"
+      ],
+      "formats": [
+        "print",
+        "print-on-demand",
+        "ebook"
+      ],
+      "publishers": [
+        "Museum Ohne Grenzen | Museum With No Frontiers (MWNF)"
+      ],
+      "country": "pse",
+      "subjects": [
+        "017f2d4a-86e8-5496-83d1-c48b1d58e11f",
+        "09e57fa6-f26d-5f43-8c40-86af871a6824",
+        "10c77c37-5571-51c7-9533-1c2f5314ab91",
+        "14a47d9c-cea7-5a27-8e19-17658c04338b",
+        "272c4be5-86e9-54d3-bdf0-98f241cba03b",
+        "401e0161-5e8b-5365-aaa9-2dfa1fee7a0a",
+        "547f3fe7-4836-5044-9996-015a32306b02",
+        "f7f33194-7652-5deb-b4d3-ce38b4d20aa1"
+      ]
+    }
   },
   {
     "id": "d316bad6-4024-5ec8-82da-fc27fc987b42",
@@ -12779,7 +14636,62 @@
     "catalogue_item_ids": [],
     "languages": [
       "it"
-    ]
+    ],
+    "category_slug": "travel-books",
+    "available_languages": [
+      "it"
+    ],
+    "default_language": "it",
+    "edition_ids_by_language": {
+      "it": [
+        "e89d0ef5-01c1-5e18-abbb-cd3e41aec27d",
+        "892c548e-3ff8-5d82-9188-60733718920b",
+        "611bf67b-df33-5bdf-b6f4-4669f914c029",
+        "46e7698f-1ffd-52d2-b66d-a5855c449a0b",
+        "75152222-8b08-513e-ba47-35f710bcd06a",
+        "c097115c-ea4d-5a95-9aa7-0bd4b76d356a"
+      ]
+    },
+    "tiles": {
+      "it": {
+        "edition_id": "75152222-8b08-513e-ba47-35f710bcd06a",
+        "cover": "https://inventory.metanull.eu/pub/3384392c-96d0-502f-ab61-4e1b62ef8b39.jpg",
+        "title": "Portoferraio",
+        "subtitle": "Isola d’Elba",
+        "author": "Mario Ettore Bacci, Giuseppe Massimo Battaglini, Marino Garfagnoli, Mauro Parigi, Gloria Peria, Gianpiero Vaccaro, Lucia Zingoni; Fiona Buttigieg (photos), Andrea Tozzi (maps)",
+        "formats": "Paperback, ebook, eBook"
+      }
+    },
+    "search": {
+      "titles": [
+        "portoferraio",
+        "isola d’elba"
+      ],
+      "authors": [
+        "mario ettore bacci, giuseppe massimo battaglini, marino garfagnoli, mauro parigi, gloria peria, gianpiero vaccaro, lucia zingoni; fiona buttigieg (photos), andrea tozzi (maps)"
+      ],
+      "isbns": [
+        "9783902782991",
+        "9783902966063"
+      ],
+      "languages": [
+        "it"
+      ],
+      "formats": [
+        "print-on-demand",
+        "ebook"
+      ],
+      "publishers": [
+        "Museum Ohne Grenzen | Museum With No Frontiers (MWNF)"
+      ],
+      "country": "ita",
+      "subjects": [
+        "11c7b971-54cd-585d-b260-74c7348864e8",
+        "14a47d9c-cea7-5a27-8e19-17658c04338b",
+        "272c4be5-86e9-54d3-bdf0-98f241cba03b",
+        "401e0161-5e8b-5365-aaa9-2dfa1fee7a0a"
+      ]
+    }
   },
   {
     "id": "08dd67c0-f440-51a8-ab43-9a4a7591bacb",
@@ -13892,7 +15804,146 @@
       "es",
       "fr",
       "it"
-    ]
+    ],
+    "category_slug": "travel-books",
+    "available_languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it"
+    ],
+    "default_language": "en",
+    "edition_ids_by_language": {
+      "de": [
+        "2573e970-84b1-5fdd-9b43-06548d109525",
+        "288f511e-85b0-54c9-8b61-61a4a4a31b05",
+        "ef73be14-b89a-574a-bc1c-88cd3e52c8ce"
+      ],
+      "en": [
+        "b3b5ee43-7313-54a3-920f-925493e19706",
+        "b435e35b-bf9e-5c78-a1ae-76accc8032b9",
+        "77870f1f-d1f6-5963-8fcb-47528323df0f"
+      ],
+      "es": [
+        "452dd018-9c15-5ba6-86ed-cd4d6be15291",
+        "0920bbe5-d833-5495-aabf-d8937e832406",
+        "62356da5-0064-56d3-a966-9d66b20f1e4f"
+      ],
+      "fr": [
+        "750a05d6-07d1-5210-95ad-b35e9addb3f3",
+        "1ce85e05-6c60-562c-a631-1856d62abd96",
+        "51acef83-fd4a-56f1-a84e-d38a780d9501"
+      ],
+      "it": [
+        "1f39f921-0741-5c17-9306-a4129f0d8be4",
+        "ba1d9c31-be95-5245-97af-63f45a733ca3",
+        "c69535d1-07ac-549b-a6d6-722a3f41156f"
+      ]
+    },
+    "tiles": {
+      "de": {
+        "edition_id": "ef73be14-b89a-574a-bc1c-88cd3e52c8ce",
+        "cover": "https://inventory.metanull.eu/pub/e19a5386-a13c-5b9e-a16c-7fa537903b75.jpg",
+        "title": "Arabisch-Normannische Kunst",
+        "subtitle": "Siziliens Kultur im Mittelalter",
+        "author": "N. G. Leone, E. Mauro, C. Quartarone, E. Sessa",
+        "formats": "Paperback, eBook"
+      },
+      "en": {
+        "edition_id": "77870f1f-d1f6-5963-8fcb-47528323df0f",
+        "cover": "https://inventory.metanull.eu/pub/7e07bbea-68d5-545a-a58f-afc9488e50f4.jpg",
+        "title": "Siculo-Norman Art",
+        "subtitle": "Islamic Culture in Medieval Sicily",
+        "author": "N. G. Leone, E. Mauro, C. Quartarone, E. Sessa",
+        "formats": "Paperback, ebook"
+      },
+      "es": {
+        "edition_id": "62356da5-0064-56d3-a966-9d66b20f1e4f",
+        "cover": "https://inventory.metanull.eu/pub/42acd91f-fe3d-5a26-be61-92c2d9468f35.jpg",
+        "title": "El Arte Sículo-Normando",
+        "subtitle": "La cultura islámica en la Sicilia medieval",
+        "author": "N. G. Leone, E. Mauro, C. Quartarone, E. Sessa",
+        "formats": "Paperback, eBook"
+      },
+      "fr": {
+        "edition_id": "51acef83-fd4a-56f1-a84e-d38a780d9501",
+        "cover": "https://inventory.metanull.eu/pub/f03aae1a-3e22-512a-b293-96b3902f7f0e.jpg",
+        "title": "L'Art Arabo-Normand",
+        "subtitle": "La Culture Islamique dans la Sicile Médiévale",
+        "author": "N. G. Leone, E. Mauro, C. Quartarone, E. Sessa",
+        "formats": "Paperback, eBook"
+      },
+      "it": {
+        "edition_id": "c69535d1-07ac-549b-a6d6-722a3f41156f",
+        "cover": "https://inventory.metanull.eu/pub/a1a4076c-3a84-5d95-ba1f-eb890c6fdafc.jpg",
+        "title": "L'Arte Siculo-Normanna",
+        "subtitle": "La cultura islamica nella Sicilia medievale",
+        "author": "N. G. Leone, E. Mauro, C. Quartarone, E. Sessa",
+        "formats": "Paperback, eBook"
+      }
+    },
+    "search": {
+      "titles": [
+        "arabisch-normannische kunst",
+        "siziliens kultur im mittelalter",
+        "siculo-norman art",
+        "islamic culture in medieval sicily",
+        "el arte siculo-normando",
+        "la cultura islamica en la sicilia medieval",
+        "l'art arabo-normand",
+        "la culture islamique dans la sicile medievale",
+        "l'arte siculo-normanna",
+        "la cultura islamica nella sicilia medievale"
+      ],
+      "authors": [
+        "n. g. leone, e. mauro, c. quartarone, e. sessa"
+      ],
+      "isbns": [
+        "9783803041029",
+        "9783902782465",
+        "9783902782472",
+        "1874044406",
+        "9783902782045",
+        "9783902782052",
+        "8481563501",
+        "9783902782762",
+        "9783902782779",
+        "2744901741",
+        "9783902782267",
+        "9783902782274",
+        "8889224255",
+        "9783902782588",
+        "9783902782595"
+      ],
+      "languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it"
+      ],
+      "formats": [
+        "print",
+        "print-on-demand",
+        "ebook"
+      ],
+      "publishers": [
+        "Museum Ohne Grenzen | Museum With No Frontiers (MWNF)"
+      ],
+      "country": "ita",
+      "subjects": [
+        "017f2d4a-86e8-5496-83d1-c48b1d58e11f",
+        "09e57fa6-f26d-5f43-8c40-86af871a6824",
+        "10c77c37-5571-51c7-9533-1c2f5314ab91",
+        "14a47d9c-cea7-5a27-8e19-17658c04338b",
+        "272c4be5-86e9-54d3-bdf0-98f241cba03b",
+        "401e0161-5e8b-5365-aaa9-2dfa1fee7a0a",
+        "547f3fe7-4836-5044-9996-015a32306b02",
+        "f5b6588f-96e1-5109-91ab-71280fa43f80",
+        "f7f33194-7652-5deb-b4d3-ce38b4d20aa1"
+      ]
+    }
   },
   {
     "id": "512973c2-c391-5759-98c5-eba5e93fdfea",
@@ -13934,7 +15985,62 @@
     "catalogue_item_ids": [],
     "languages": [
       "en"
-    ]
+    ],
+    "category_slug": "travel-books",
+    "available_languages": [
+      "en"
+    ],
+    "default_language": "en",
+    "edition_ids_by_language": {
+      "en": [
+        "4d1df579-e856-5426-8bf2-fe749ec66746",
+        "21ec47ae-cd69-56aa-9624-5ae8460a7f98"
+      ]
+    },
+    "tiles": {
+      "en": {
+        "edition_id": "4d1df579-e856-5426-8bf2-fe749ec66746",
+        "cover": "https://inventory.metanull.eu/pub/45fa0b59-d3e8-5c6f-b07a-bf29352b0b96.jpg",
+        "title": "The Ayyubid Era",
+        "subtitle": "Art and Architecture in Medieval Syria",
+        "author": "Verena Daiber, Wa’al Hafian, Abd al-Razzaq Moaz, Yasser Tabbaa, Zena Takkiedine (among others)",
+        "formats": "Paperback, ebook"
+      }
+    },
+    "search": {
+      "titles": [
+        "the ayyubid era",
+        "art and architecture in medieval syria"
+      ],
+      "authors": [
+        "verena daiber, wa’al hafian, abd al-razzaq moaz, yasser tabbaa, zena takkiedine (among others)"
+      ],
+      "isbns": [
+        "9783902782168",
+        "9783902782175"
+      ],
+      "languages": [
+        "en"
+      ],
+      "formats": [
+        "print-on-demand",
+        "ebook"
+      ],
+      "publishers": [
+        "Museum Ohne Grenzen | Museum With No Frontiers (MWNF)"
+      ],
+      "country": "syr",
+      "subjects": [
+        "017f2d4a-86e8-5496-83d1-c48b1d58e11f",
+        "09e57fa6-f26d-5f43-8c40-86af871a6824",
+        "10c77c37-5571-51c7-9533-1c2f5314ab91",
+        "14a47d9c-cea7-5a27-8e19-17658c04338b",
+        "272c4be5-86e9-54d3-bdf0-98f241cba03b",
+        "401e0161-5e8b-5365-aaa9-2dfa1fee7a0a",
+        "547f3fe7-4836-5044-9996-015a32306b02",
+        "f7f33194-7652-5deb-b4d3-ce38b4d20aa1"
+      ]
+    }
   },
   {
     "id": "995debd8-4ebb-5fcd-856e-e889a1335bf5",
@@ -13984,7 +16090,123 @@
       "es",
       "fr",
       "pt"
-    ]
+    ],
+    "category_slug": "travel-books",
+    "available_languages": [
+      "en",
+      "es",
+      "fr",
+      "pt"
+    ],
+    "default_language": "en",
+    "edition_ids_by_language": {
+      "en": [
+        "498d2340-1d4f-52fd-aa45-358cdf5b8288",
+        "d3e590db-80ed-5fae-8982-9a859cef720c",
+        "d71030f0-0f1f-519b-aa46-42e4c9645625"
+      ],
+      "es": [
+        "28cc4149-0771-549a-9609-1ebe7ddf75bb",
+        "6e100923-975a-5862-a06e-7cd1bb2e46b6",
+        "05f77fbb-132a-5ebc-84c4-c96c5002baa1"
+      ],
+      "fr": [
+        "2c9833ae-d3f3-520a-b612-b4292ea95e96",
+        "982f6db5-5d1e-5715-b57e-973e504e5a15",
+        "66e29a64-effe-534f-b300-69809de68377"
+      ],
+      "pt": [
+        "8bec6714-d5dd-501e-b431-90b1a3608fa5",
+        "58a6bcb0-b5b2-594f-8fed-2b62ecde2121",
+        "926c8873-b0d3-57ee-892f-8ea555131268"
+      ]
+    },
+    "tiles": {
+      "en": {
+        "edition_id": "d71030f0-0f1f-519b-aa46-42e4c9645625",
+        "cover": "https://inventory.metanull.eu/pub/2dec0e07-4424-506d-afae-32edba0dfded.jpg",
+        "title": "The Manueline",
+        "subtitle": "Portuguese art during the Great Discoveries",
+        "author": "P. Dias, D. Rodrigues, F. Grilo, N. Vassallo e Silva",
+        "formats": "Paperback, ebook"
+      },
+      "es": {
+        "edition_id": "05f77fbb-132a-5ebc-84c4-c96c5002baa1",
+        "cover": "https://inventory.metanull.eu/pub/315cb73e-900c-5409-88c8-c5a6cf945fa0.jpg",
+        "title": "El Manuelino",
+        "subtitle": "El arte portugués en la época de los descubrimientos",
+        "author": "P. Dias, D. Rodrigues, F. Grilo, N. Vassallo e Silva",
+        "formats": "Paperback, ebook"
+      },
+      "fr": {
+        "edition_id": "66e29a64-effe-534f-b300-69809de68377",
+        "cover": "https://inventory.metanull.eu/pub/8e4a6a7b-0cc6-5838-8190-b5dea2e982fe.jpg",
+        "title": "Le Manuélin",
+        "subtitle": "L'Art Portugais à l'Époque des Grandes Découvertes",
+        "author": "P. Dias, D. Rodrigues, F. Grilo, N. Vassallo e Silva",
+        "formats": "Paperback, eBook"
+      },
+      "pt": {
+        "edition_id": "926c8873-b0d3-57ee-892f-8ea555131268",
+        "cover": "https://inventory.metanull.eu/pub/535ba638-a59d-572f-8025-6dbcdae8fdb2.jpg",
+        "title": "Manuelino",
+        "subtitle": "A Descoberta da arte do tempo de D. Manuel I",
+        "author": "P. Dias, D. Rodrigues, F. Grilo, N. Vassallo e Silva",
+        "formats": "Paperback, eBook"
+      }
+    },
+    "search": {
+      "titles": [
+        "the manueline",
+        "portuguese art during the great discoveries",
+        "el manuelino",
+        "el arte portugues en la epoca de los descubrimientos",
+        "le manuelin",
+        "l'art portugais a l'epoque des grandes decouvertes",
+        "o manuelino",
+        "a descoberta da arte do tempo de d. manuel i",
+        "l‘art portugais a l‘epoque des grandes decouvertes",
+        "manuelino"
+      ],
+      "authors": [
+        "p. dias, d. rodrigues, f. grilo, n. vassallo e silva"
+      ],
+      "isbns": [
+        "9783902782984",
+        "99783902782960",
+        "8481563390",
+        "9783902782007",
+        "9783902782922",
+        "2744904007",
+        "9783902782014",
+        "9783902782458",
+        "187404452x",
+        "9783902782441",
+        "9783902782489"
+      ],
+      "languages": [
+        "en",
+        "es",
+        "fr",
+        "pt"
+      ],
+      "formats": [
+        "print",
+        "print-on-demand",
+        "ebook"
+      ],
+      "publishers": [
+        "Museum Ohne Grenzen | Museum With No Frontiers (MWNF)"
+      ],
+      "country": "prt",
+      "subjects": [
+        "09e57fa6-f26d-5f43-8c40-86af871a6824",
+        "272c4be5-86e9-54d3-bdf0-98f241cba03b",
+        "401e0161-5e8b-5365-aaa9-2dfa1fee7a0a",
+        "547f3fe7-4836-5044-9996-015a32306b02",
+        "d79b558f-32f9-5a06-87d1-1498891ca1c2"
+      ]
+    }
   },
   {
     "id": "2fef9685-a9d3-5763-8fe4-b387e98fdb7a",
@@ -14963,7 +17185,154 @@
       "fa",
       "fr",
       "it"
-    ]
+    ],
+    "category_slug": "travel-books",
+    "available_languages": [
+      "ar",
+      "en",
+      "es",
+      "fa",
+      "fr",
+      "it"
+    ],
+    "default_language": "en",
+    "edition_ids_by_language": {
+      "ar": [
+        "30d30c97-603d-5a63-967b-afadcf97527b"
+      ],
+      "en": [
+        "9429f428-8124-5185-adf9-04bd372c06fa",
+        "a9e05458-7f84-5cd8-aea8-339a32b0e8e5",
+        "7ff6538f-abe8-5720-879a-5035a6eb7d21"
+      ],
+      "es": [
+        "963be40e-2772-501e-a562-4019088e5557",
+        "c72d33d6-4085-509c-8b0a-af35067551cb",
+        "56bb0390-eac0-5f0e-a627-7be9a98bce90"
+      ],
+      "fa": [
+        "4a43a32b-716f-5b10-bf13-bbf4711cf35d"
+      ],
+      "fr": [
+        "9ee5edcb-e27e-5ba0-991e-8526c7f86dfc",
+        "f3ca3a22-d83c-57c5-832d-2110f02cdb91",
+        "234789ca-b4d2-5abc-b400-b07be531770c"
+      ],
+      "it": [
+        "1b052c6e-b828-5b25-8aa7-1973998e962e",
+        "df2ee3d6-9dea-5a23-b868-32874518bffa",
+        "112fd38c-d7fd-53c3-ac20-c212845fd4b5"
+      ]
+    },
+    "tiles": {
+      "ar": {
+        "edition_id": "30d30c97-603d-5a63-967b-afadcf97527b",
+        "cover": "https://inventory.metanull.eu/pub/831c218b-e1a4-5d28-b7ef-ccec45f62ef8.jpg",
+        "title": "الأمويون",
+        "subtitle": "نشأة الفن الإسلامي",
+        "author": "G. Bisheh, F. Zayadine, M. al-Asad, I. Kehrberg, L. Tohme",
+        "formats": "Paperback"
+      },
+      "en": {
+        "edition_id": "7ff6538f-abe8-5720-879a-5035a6eb7d21",
+        "cover": "https://inventory.metanull.eu/pub/0f44da9b-7761-59d2-add1-122954885747.jpg",
+        "title": "The Umayyads",
+        "subtitle": "The Rise of Islamic Art",
+        "author": "G. Bisheh, F. Zayadine, M. al-Asad, I. Kehrberg, L. Tohme",
+        "formats": "Paperback, eBook"
+      },
+      "es": {
+        "edition_id": "56bb0390-eac0-5f0e-a627-7be9a98bce90",
+        "cover": "https://inventory.metanull.eu/pub/bba7a0fd-a55a-5982-8155-f7f23d079c74.jpg",
+        "title": "Los Omeyas",
+        "subtitle": "Los inicios del Arte Islámico",
+        "author": "G. Bisheh, F. Zayadine, M. al-Asad, I. Kehrberg, L. Tohme",
+        "formats": "Paperback, eBook"
+      },
+      "fa": {
+        "edition_id": "4a43a32b-716f-5b10-bf13-bbf4711cf35d",
+        "cover": "https://inventory.metanull.eu/pub/a5cd5f63-c1e7-5b40-a8ae-3384195e2a40.jpg",
+        "title": "ظهور هنر اسلامی در منطقه شامات",
+        "subtitle": "",
+        "author": "G. Bisheh, F. Zayadine, M. al-Asad, I. Kehrberg, L. Tohme",
+        "formats": "Hardcover"
+      },
+      "fr": {
+        "edition_id": "234789ca-b4d2-5abc-b400-b07be531770c",
+        "cover": "https://inventory.metanull.eu/pub/30e33e9b-1c2c-5b71-990a-9ad79449ea7b.jpg",
+        "title": "Les Omeyyades",
+        "subtitle": "Naissance de l'Art Islamique",
+        "author": "G. Bisheh, F. Zayadine, M. al-Asad, I. Kehrberg, L. Tohme",
+        "formats": "Paperback, eBook"
+      },
+      "it": {
+        "edition_id": "112fd38c-d7fd-53c3-ac20-c212845fd4b5",
+        "cover": "https://inventory.metanull.eu/pub/a2bd5af1-affc-51d9-8315-8092fd575586.jpg",
+        "title": "Gli Omayyadi",
+        "subtitle": "La Nascita dell'Arte Islamica",
+        "author": "G. Bisheh, F. Zayadine, M. al-Asad, I. Kehrberg, L. Tohme",
+        "formats": "Paperback, eBook"
+      }
+    },
+    "search": {
+      "titles": [
+        "الأمويون",
+        "نشأة الفن الإسلامي",
+        "the umayyads",
+        "the rise of islamic art",
+        "los omeyas",
+        "los inicios del arte islamico",
+        "ظهور هنر اسلامی در منطقه شامات",
+        "les omeyyades",
+        "naissance de l'art islamique",
+        "gli omayyadi",
+        "la nascita dell'arte islamica"
+      ],
+      "authors": [
+        "g. bisheh, f. zayadine, m. al-asad, i. kehrberg, l. tohme"
+      ],
+      "isbns": [
+        "249692000",
+        "9783902782069",
+        "9783902782076",
+        "9783902782786",
+        "9783902782793",
+        "9789641209249",
+        "9783902782281",
+        "9783902782298",
+        "9783902782601",
+        "9783902782618"
+      ],
+      "languages": [
+        "ar",
+        "en",
+        "es",
+        "fa",
+        "fr",
+        "it"
+      ],
+      "formats": [
+        "print",
+        "print-on-demand",
+        "ebook"
+      ],
+      "publishers": [
+        "Museum Ohne Grenzen | Museum With No Frontiers (MWNF)",
+        "Soroush Publications"
+      ],
+      "country": "jor",
+      "subjects": [
+        "017f2d4a-86e8-5496-83d1-c48b1d58e11f",
+        "09e57fa6-f26d-5f43-8c40-86af871a6824",
+        "10c77c37-5571-51c7-9533-1c2f5314ab91",
+        "14a47d9c-cea7-5a27-8e19-17658c04338b",
+        "272c4be5-86e9-54d3-bdf0-98f241cba03b",
+        "401e0161-5e8b-5365-aaa9-2dfa1fee7a0a",
+        "547f3fe7-4836-5044-9996-015a32306b02",
+        "f5b6588f-96e1-5109-91ab-71280fa43f80",
+        "f7f33194-7652-5deb-b4d3-ce38b4d20aa1"
+      ]
+    }
   },
   {
     "id": "94d3b603-7e48-5f7f-8136-58c5b112a37d",
@@ -15008,6 +17377,79 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "category_slug": "travel-books",
+    "available_languages": [
+      "en",
+      "fr"
+    ],
+    "default_language": "en",
+    "edition_ids_by_language": {
+      "en": [
+        "a38b5ecb-32a6-51fd-9933-c15c4716f0b9",
+        "98af70ef-5974-50d1-af18-926bdc283e48"
+      ],
+      "fr": [
+        "5a877052-b8a4-5351-ab91-34dc87063aa5",
+        "8d76637b-14f9-554f-93bf-7e524cdd845d"
+      ]
+    },
+    "tiles": {
+      "en": {
+        "edition_id": "a38b5ecb-32a6-51fd-9933-c15c4716f0b9",
+        "cover": "https://inventory.metanull.eu/pub/5ee29fd5-6d1f-5b59-b6f0-7fee91ce30fd.jpg",
+        "title": "An Architecture of Light",
+        "subtitle": "Islamic Art in Algeria",
+        "author": "Farida Benouis, Houria Chérid, Lakhdar Drias, Boussad Ouadi, Amine Semar",
+        "formats": "Paperback, ebook"
+      },
+      "fr": {
+        "edition_id": "5a877052-b8a4-5351-ab91-34dc87063aa5",
+        "cover": "https://inventory.metanull.eu/pub/b7fa3544-1eee-562f-bc5c-2a11e3cde801.jpg",
+        "title": "Une architecture de lumière",
+        "subtitle": "Les arts de l'Islam en Algérie",
+        "author": "Farida Benouis, Houria Chérid, Lakhdar Drias, Boussad Ouadi, Amine Semar",
+        "formats": "Paperback, ebook"
+      }
+    },
+    "search": {
+      "titles": [
+        "an architecture of light",
+        "islamic art in algeria",
+        "une architecture de lumiere",
+        "les arts de l'islam en algerie"
+      ],
+      "authors": [
+        "farida benouis, houria cherid, lakhdar drias, boussad ouadi, amine semar"
+      ],
+      "isbns": [
+        "9783902966131",
+        "9783902966148",
+        "9783902782229",
+        "9783902782236"
+      ],
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "formats": [
+        "print-on-demand",
+        "ebook"
+      ],
+      "publishers": [
+        "Museum Ohne Grenzen | Museum With No Frontiers (MWNF)"
+      ],
+      "country": "dza",
+      "subjects": [
+        "017f2d4a-86e8-5496-83d1-c48b1d58e11f",
+        "09e57fa6-f26d-5f43-8c40-86af871a6824",
+        "10c77c37-5571-51c7-9533-1c2f5314ab91",
+        "14a47d9c-cea7-5a27-8e19-17658c04338b",
+        "272c4be5-86e9-54d3-bdf0-98f241cba03b",
+        "401e0161-5e8b-5365-aaa9-2dfa1fee7a0a",
+        "547f3fe7-4836-5044-9996-015a32306b02",
+        "f7f33194-7652-5deb-b4d3-ce38b4d20aa1"
+      ]
+    }
   }
 ]

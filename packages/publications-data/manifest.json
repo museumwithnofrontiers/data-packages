@@ -56,8 +56,256 @@
         "label": "Türkçe"
       }
     ],
-    "names": {},
-    "origin": "https://museumwithnofrontiers.github.io/publications"
+    "names": {
+      "en": "MWNF Books"
+    },
+    "origin": "https://museumwithnofrontiers.github.io/publications",
+    "categories": [
+      {
+        "slug": "new",
+        "category": null,
+        "publication_ids": []
+      },
+      {
+        "slug": "virtual-museum-books",
+        "category": "virtual-museum",
+        "publication_ids": [
+          "8ee79ad3-e3e2-59da-92fd-9f3e9c596d5c"
+        ]
+      },
+      {
+        "slug": "travel-books",
+        "category": "exhibition-trail",
+        "publication_ids": [
+          "94d3b603-7e48-5f7f-8136-58c5b112a37d",
+          "31965ac6-be6e-53ca-9e09-7a22a188e603",
+          "c71f87aa-3fc6-58b9-8121-e76e0a415663",
+          "f064a5e7-407e-5b4a-90b0-ade5438abc03",
+          "58507226-597f-521b-8121-1fbaa176f61e",
+          "9c8c6f8a-4801-5dc6-b571-a2497dba5158",
+          "7738e90a-b880-51dd-9e23-786196af2021",
+          "d316bad6-4024-5ec8-82da-fc27fc987b42",
+          "08dd67c0-f440-51a8-ab43-9a4a7591bacb",
+          "2fef9685-a9d3-5763-8fe4-b387e98fdb7a",
+          "4a74f98f-eeaf-53ea-9c47-c31ebc1c8cfb",
+          "3ad9761d-667a-5ffd-8201-96fdbeadc1aa",
+          "0103b649-941d-51fb-a611-462f19b5de5a",
+          "995debd8-4ebb-5fcd-856e-e889a1335bf5",
+          "c55c768c-9d1e-5f3b-8214-19bae2265df5",
+          "512973c2-c391-5759-98c5-eba5e93fdfea",
+          "8b0505ac-5eae-5bf3-88cd-7b7f014c9650",
+          "aa73308b-ed69-574e-966b-bcbb299c1a6a"
+        ]
+      },
+      {
+        "slug": "educational-books",
+        "category": "educational",
+        "publication_ids": [
+          "cb040c61-0d43-5bb1-b7c2-1c108ad6c50c",
+          "5196b9b1-2ca8-54a0-a009-d028ecf01add"
+        ]
+      },
+      {
+        "slug": "other-books",
+        "category": "other",
+        "publication_ids": [
+          "bd501345-b0f6-5546-96d7-7a2dc97bff27",
+          "f4c3cc68-fe45-5307-82b3-3daaae771582",
+          "3b86a0e9-508c-5b87-964e-0386f070e9ce",
+          "645af302-e783-5de8-8867-c85b762ac99a",
+          "c5c5c32e-2ef3-58db-aeeb-3532b3136f00",
+          "976e6b2e-c9d1-5f5e-b8f0-714d65e41f47",
+          "3d733e00-ef6b-5dd7-a398-cd917700767b"
+        ]
+      }
+    ],
+    "search_options": {
+      "language": [
+        {
+          "value": "ar",
+          "label": "Arabic"
+        },
+        {
+          "value": "en",
+          "label": "English"
+        },
+        {
+          "value": "fa",
+          "label": "Farsi"
+        },
+        {
+          "value": "fr",
+          "label": "French"
+        },
+        {
+          "value": "de",
+          "label": "German"
+        },
+        {
+          "value": "it",
+          "label": "Italian"
+        },
+        {
+          "value": "pt",
+          "label": "Portuguese"
+        },
+        {
+          "value": "es",
+          "label": "Spanish"
+        },
+        {
+          "value": "tr",
+          "label": "Turkish"
+        }
+      ],
+      "country": [
+        {
+          "value": "dza",
+          "label": "Algeria"
+        },
+        {
+          "value": "aut",
+          "label": "Austria"
+        },
+        {
+          "value": "egy",
+          "label": "Egypt"
+        },
+        {
+          "value": "deu",
+          "label": "Germany"
+        },
+        {
+          "value": "ita",
+          "label": "Italy"
+        },
+        {
+          "value": "jor",
+          "label": "Jordan"
+        },
+        {
+          "value": "mar",
+          "label": "Morocco"
+        },
+        {
+          "value": "pse",
+          "label": "Palestine"
+        },
+        {
+          "value": "prt",
+          "label": "Portugal"
+        },
+        {
+          "value": "esp",
+          "label": "Spain"
+        },
+        {
+          "value": "syr",
+          "label": "Syria"
+        },
+        {
+          "value": "tun",
+          "label": "Tunisia"
+        },
+        {
+          "value": "tur",
+          "label": "Türkiye"
+        }
+      ],
+      "subject": [
+        {
+          "value": "f5b6588f-96e1-5109-91ab-71280fa43f80",
+          "label": "ARCHAEOLOGY"
+        },
+        {
+          "value": "09e57fa6-f26d-5f43-8c40-86af871a6824",
+          "label": "ARCHITECTURE"
+        },
+        {
+          "value": "401e0161-5e8b-5365-aaa9-2dfa1fee7a0a",
+          "label": "ART"
+        },
+        {
+          "value": "f7f33194-7652-5deb-b4d3-ce38b4d20aa1",
+          "label": "ART / Islamic Art"
+        },
+        {
+          "value": "10c77c37-5571-51c7-9533-1c2f5314ab91",
+          "label": "ART / Islamic Art in the Mediterranean"
+        },
+        {
+          "value": "f0f10b77-47d3-541c-a7de-25920db76aa8",
+          "label": "ART / Tyrolean Exhibition Trails"
+        },
+        {
+          "value": "ddcea95b-a1d5-5dca-a1a5-98c76bc3785a",
+          "label": "DESIGN"
+        },
+        {
+          "value": "547f3fe7-4836-5044-9996-015a32306b02",
+          "label": "HISTORY"
+        },
+        {
+          "value": "e398b4cf-08ff-50ae-9463-6ddc2c35aac8",
+          "label": "LEARNING"
+        },
+        {
+          "value": "11c7b971-54cd-585d-b260-74c7348864e8",
+          "label": "NATURE"
+        },
+        {
+          "value": "14a47d9c-cea7-5a27-8e19-17658c04338b",
+          "label": "TRAVEL / Special Interest"
+        }
+      ],
+      "type": [
+        {
+          "value": "print",
+          "key": "print"
+        },
+        {
+          "value": "print-on-demand",
+          "key": "printOnDemand"
+        },
+        {
+          "value": "ebook",
+          "key": "ebook"
+        }
+      ],
+      "publisher": [
+        {
+          "value": "DOM Publishers",
+          "label": "DOM Publishers"
+        },
+        {
+          "value": "Museum Ohne Grenzen | Museum With No Frontiers (MWNF)",
+          "label": "Museum Ohne Grenzen | Museum With No Frontiers (MWNF)"
+        },
+        {
+          "value": "Soroush Publications",
+          "label": "Soroush Publications"
+        },
+        {
+          "value": "The British Museum Press",
+          "label": "The British Museum Press"
+        },
+        {
+          "value": "UCLA Cotsen Institute of Archaeology Press",
+          "label": "UCLA Cotsen Institute of Archaeology Press"
+        }
+      ]
+    },
+    "language_names": {
+      "ar": "العربية",
+      "de": "Deutsch",
+      "en": "English",
+      "es": "Español",
+      "fa": "فارسی",
+      "fr": "Français",
+      "it": "Italiano",
+      "pt": "Português",
+      "tr": "Türkçe"
+    }
   },
   "languages": [
     "ar",
