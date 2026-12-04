@@ -103,5 +103,1098 @@
       "artistic_introduction_url": null,
       "home_site": null
     }
+  },
+  "travels": {
+    "themes": [
+      {
+        "id": "5e1440b4-2988-5fb5-baf2-e86093d5360f",
+        "slug": "islamic-art-in-the-mediterranean",
+        "style": "yellow",
+        "names": {
+          "de": "Islamische Kunst im Mittelmeerraum",
+          "en": "Islamic Art in the Mediterranean",
+          "es": "El Arte Islámico en el Mediterráneo",
+          "fr": "L'Art Islamique en Méditerranée",
+          "it": "L'Arte Islamica nel Mediterraneo",
+          "pt": "A Arte Islâmica no Mediterrâneo",
+          "tr": "Akdeniz’de İslam Sanatı"
+        },
+        "trail_ids": [
+          "06c4a15f-0473-5ab8-a5ce-e85562d75351",
+          "26dc56f8-32cd-5a92-9bc3-15c0dd0b68fd",
+          "fdb96f8f-0b92-50d8-b7b8-ed63628d2603",
+          "bbeaef50-b9c8-57ca-9134-f535980b97b6",
+          "791355c4-fcf4-5aa8-a682-775f2991dc8e",
+          "10e09543-65bb-5550-9a26-49db8e091519",
+          "ea9aaab1-985a-5060-b012-4ad738af5dbc",
+          "d83da0ff-e268-5afe-b5d0-987ffd4b564a",
+          "ad163251-b1b3-508e-9c00-18e551a3d7ec",
+          "b440ec6d-fb3d-5bc6-b085-c72423d5b40a",
+          "cf15435c-028f-55f7-91d5-cc30fe7005ca"
+        ]
+      }
+    ],
+    "countries": {
+      "de": [
+        {
+          "id": "egy",
+          "name": "Ägypten",
+          "trail_ids": [
+            "26dc56f8-32cd-5a92-9bc3-15c0dd0b68fd"
+          ]
+        },
+        {
+          "id": "dza",
+          "name": "Algerien",
+          "trail_ids": [
+            "06c4a15f-0473-5ab8-a5ce-e85562d75351"
+          ]
+        },
+        {
+          "id": "ita",
+          "name": "Italien",
+          "trail_ids": [
+            "bbeaef50-b9c8-57ca-9134-f535980b97b6"
+          ]
+        },
+        {
+          "id": "jor",
+          "name": "Jordanien",
+          "trail_ids": [
+            "791355c4-fcf4-5aa8-a682-775f2991dc8e"
+          ]
+        },
+        {
+          "id": "mar",
+          "name": "Marokko",
+          "trail_ids": [
+            "10e09543-65bb-5550-9a26-49db8e091519"
+          ]
+        },
+        {
+          "id": "pse",
+          "name": "Palästina",
+          "trail_ids": [
+            "ea9aaab1-985a-5060-b012-4ad738af5dbc"
+          ]
+        },
+        {
+          "id": "prt",
+          "name": "Portugal",
+          "trail_ids": [
+            "d83da0ff-e268-5afe-b5d0-987ffd4b564a"
+          ]
+        },
+        {
+          "id": "esp",
+          "name": "Spanien",
+          "trail_ids": [
+            "fdb96f8f-0b92-50d8-b7b8-ed63628d2603"
+          ]
+        },
+        {
+          "id": "syr",
+          "name": "Syrien",
+          "trail_ids": [
+            "ad163251-b1b3-508e-9c00-18e551a3d7ec"
+          ]
+        },
+        {
+          "id": "tun",
+          "name": "Tunesien",
+          "trail_ids": [
+            "b440ec6d-fb3d-5bc6-b085-c72423d5b40a"
+          ]
+        },
+        {
+          "id": "tur",
+          "name": "Türkei",
+          "trail_ids": [
+            "cf15435c-028f-55f7-91d5-cc30fe7005ca"
+          ]
+        }
+      ],
+      "en": [
+        {
+          "id": "dza",
+          "name": "Algeria",
+          "trail_ids": [
+            "06c4a15f-0473-5ab8-a5ce-e85562d75351"
+          ]
+        },
+        {
+          "id": "egy",
+          "name": "Egypt",
+          "trail_ids": [
+            "26dc56f8-32cd-5a92-9bc3-15c0dd0b68fd"
+          ]
+        },
+        {
+          "id": "ita",
+          "name": "Italy",
+          "trail_ids": [
+            "bbeaef50-b9c8-57ca-9134-f535980b97b6"
+          ]
+        },
+        {
+          "id": "jor",
+          "name": "Jordan",
+          "trail_ids": [
+            "791355c4-fcf4-5aa8-a682-775f2991dc8e"
+          ]
+        },
+        {
+          "id": "mar",
+          "name": "Morocco",
+          "trail_ids": [
+            "10e09543-65bb-5550-9a26-49db8e091519"
+          ]
+        },
+        {
+          "id": "pse",
+          "name": "Palestine",
+          "trail_ids": [
+            "ea9aaab1-985a-5060-b012-4ad738af5dbc"
+          ]
+        },
+        {
+          "id": "prt",
+          "name": "Portugal",
+          "trail_ids": [
+            "d83da0ff-e268-5afe-b5d0-987ffd4b564a"
+          ]
+        },
+        {
+          "id": "esp",
+          "name": "Spain",
+          "trail_ids": [
+            "fdb96f8f-0b92-50d8-b7b8-ed63628d2603"
+          ]
+        },
+        {
+          "id": "syr",
+          "name": "Syria",
+          "trail_ids": [
+            "ad163251-b1b3-508e-9c00-18e551a3d7ec"
+          ]
+        },
+        {
+          "id": "tun",
+          "name": "Tunisia",
+          "trail_ids": [
+            "b440ec6d-fb3d-5bc6-b085-c72423d5b40a"
+          ]
+        },
+        {
+          "id": "tur",
+          "name": "Türkiye",
+          "trail_ids": [
+            "cf15435c-028f-55f7-91d5-cc30fe7005ca"
+          ]
+        }
+      ],
+      "es": [
+        {
+          "id": "dza",
+          "name": "Argelia",
+          "trail_ids": [
+            "06c4a15f-0473-5ab8-a5ce-e85562d75351"
+          ]
+        },
+        {
+          "id": "egy",
+          "name": "Egipto",
+          "trail_ids": [
+            "26dc56f8-32cd-5a92-9bc3-15c0dd0b68fd"
+          ]
+        },
+        {
+          "id": "esp",
+          "name": "España",
+          "trail_ids": [
+            "fdb96f8f-0b92-50d8-b7b8-ed63628d2603"
+          ]
+        },
+        {
+          "id": "ita",
+          "name": "Italia",
+          "trail_ids": [
+            "bbeaef50-b9c8-57ca-9134-f535980b97b6"
+          ]
+        },
+        {
+          "id": "jor",
+          "name": "Jordania",
+          "trail_ids": [
+            "791355c4-fcf4-5aa8-a682-775f2991dc8e"
+          ]
+        },
+        {
+          "id": "mar",
+          "name": "Marruecos",
+          "trail_ids": [
+            "10e09543-65bb-5550-9a26-49db8e091519"
+          ]
+        },
+        {
+          "id": "pse",
+          "name": "Palestina",
+          "trail_ids": [
+            "ea9aaab1-985a-5060-b012-4ad738af5dbc"
+          ]
+        },
+        {
+          "id": "prt",
+          "name": "Portugal",
+          "trail_ids": [
+            "d83da0ff-e268-5afe-b5d0-987ffd4b564a"
+          ]
+        },
+        {
+          "id": "syr",
+          "name": "Siria",
+          "trail_ids": [
+            "ad163251-b1b3-508e-9c00-18e551a3d7ec"
+          ]
+        },
+        {
+          "id": "tun",
+          "name": "Túnez",
+          "trail_ids": [
+            "b440ec6d-fb3d-5bc6-b085-c72423d5b40a"
+          ]
+        },
+        {
+          "id": "tur",
+          "name": "Turquía",
+          "trail_ids": [
+            "cf15435c-028f-55f7-91d5-cc30fe7005ca"
+          ]
+        }
+      ],
+      "fr": [
+        {
+          "id": "dza",
+          "name": "Algérie",
+          "trail_ids": [
+            "06c4a15f-0473-5ab8-a5ce-e85562d75351"
+          ]
+        },
+        {
+          "id": "egy",
+          "name": "Egypte",
+          "trail_ids": [
+            "26dc56f8-32cd-5a92-9bc3-15c0dd0b68fd"
+          ]
+        },
+        {
+          "id": "esp",
+          "name": "Espagne",
+          "trail_ids": [
+            "fdb96f8f-0b92-50d8-b7b8-ed63628d2603"
+          ]
+        },
+        {
+          "id": "ita",
+          "name": "Italie",
+          "trail_ids": [
+            "bbeaef50-b9c8-57ca-9134-f535980b97b6"
+          ]
+        },
+        {
+          "id": "jor",
+          "name": "Jordanie",
+          "trail_ids": [
+            "791355c4-fcf4-5aa8-a682-775f2991dc8e"
+          ]
+        },
+        {
+          "id": "mar",
+          "name": "Maroc",
+          "trail_ids": [
+            "10e09543-65bb-5550-9a26-49db8e091519"
+          ]
+        },
+        {
+          "id": "pse",
+          "name": "Palestine",
+          "trail_ids": [
+            "ea9aaab1-985a-5060-b012-4ad738af5dbc"
+          ]
+        },
+        {
+          "id": "prt",
+          "name": "Portugal",
+          "trail_ids": [
+            "d83da0ff-e268-5afe-b5d0-987ffd4b564a"
+          ]
+        },
+        {
+          "id": "syr",
+          "name": "Syrie",
+          "trail_ids": [
+            "ad163251-b1b3-508e-9c00-18e551a3d7ec"
+          ]
+        },
+        {
+          "id": "tun",
+          "name": "Tunisie",
+          "trail_ids": [
+            "b440ec6d-fb3d-5bc6-b085-c72423d5b40a"
+          ]
+        },
+        {
+          "id": "tur",
+          "name": "Turquie",
+          "trail_ids": [
+            "cf15435c-028f-55f7-91d5-cc30fe7005ca"
+          ]
+        }
+      ],
+      "it": [
+        {
+          "id": "dza",
+          "name": "Algeria",
+          "trail_ids": [
+            "06c4a15f-0473-5ab8-a5ce-e85562d75351"
+          ]
+        },
+        {
+          "id": "egy",
+          "name": "Egitto",
+          "trail_ids": [
+            "26dc56f8-32cd-5a92-9bc3-15c0dd0b68fd"
+          ]
+        },
+        {
+          "id": "jor",
+          "name": "Giordania",
+          "trail_ids": [
+            "791355c4-fcf4-5aa8-a682-775f2991dc8e"
+          ]
+        },
+        {
+          "id": "ita",
+          "name": "Italia",
+          "trail_ids": [
+            "bbeaef50-b9c8-57ca-9134-f535980b97b6"
+          ]
+        },
+        {
+          "id": "mar",
+          "name": "Marocco",
+          "trail_ids": [
+            "10e09543-65bb-5550-9a26-49db8e091519"
+          ]
+        },
+        {
+          "id": "pse",
+          "name": "Palestina",
+          "trail_ids": [
+            "ea9aaab1-985a-5060-b012-4ad738af5dbc"
+          ]
+        },
+        {
+          "id": "prt",
+          "name": "Portogallo",
+          "trail_ids": [
+            "d83da0ff-e268-5afe-b5d0-987ffd4b564a"
+          ]
+        },
+        {
+          "id": "syr",
+          "name": "Siria",
+          "trail_ids": [
+            "ad163251-b1b3-508e-9c00-18e551a3d7ec"
+          ]
+        },
+        {
+          "id": "esp",
+          "name": "Spagna",
+          "trail_ids": [
+            "fdb96f8f-0b92-50d8-b7b8-ed63628d2603"
+          ]
+        },
+        {
+          "id": "tun",
+          "name": "Tunisia",
+          "trail_ids": [
+            "b440ec6d-fb3d-5bc6-b085-c72423d5b40a"
+          ]
+        },
+        {
+          "id": "tur",
+          "name": "Turchia",
+          "trail_ids": [
+            "cf15435c-028f-55f7-91d5-cc30fe7005ca"
+          ]
+        }
+      ],
+      "pt": [
+        {
+          "id": "dza",
+          "name": "Argélia",
+          "trail_ids": [
+            "06c4a15f-0473-5ab8-a5ce-e85562d75351"
+          ]
+        },
+        {
+          "id": "egy",
+          "name": "Egipto",
+          "trail_ids": [
+            "26dc56f8-32cd-5a92-9bc3-15c0dd0b68fd"
+          ]
+        },
+        {
+          "id": "esp",
+          "name": "Espanha",
+          "trail_ids": [
+            "fdb96f8f-0b92-50d8-b7b8-ed63628d2603"
+          ]
+        },
+        {
+          "id": "ita",
+          "name": "Itália",
+          "trail_ids": [
+            "bbeaef50-b9c8-57ca-9134-f535980b97b6"
+          ]
+        },
+        {
+          "id": "jor",
+          "name": "Jordânia",
+          "trail_ids": [
+            "791355c4-fcf4-5aa8-a682-775f2991dc8e"
+          ]
+        },
+        {
+          "id": "mar",
+          "name": "Marrocos",
+          "trail_ids": [
+            "10e09543-65bb-5550-9a26-49db8e091519"
+          ]
+        },
+        {
+          "id": "pse",
+          "name": "Palestina",
+          "trail_ids": [
+            "ea9aaab1-985a-5060-b012-4ad738af5dbc"
+          ]
+        },
+        {
+          "id": "prt",
+          "name": "Portugal",
+          "trail_ids": [
+            "d83da0ff-e268-5afe-b5d0-987ffd4b564a"
+          ]
+        },
+        {
+          "id": "syr",
+          "name": "Síria",
+          "trail_ids": [
+            "ad163251-b1b3-508e-9c00-18e551a3d7ec"
+          ]
+        },
+        {
+          "id": "tun",
+          "name": "Tunísia",
+          "trail_ids": [
+            "b440ec6d-fb3d-5bc6-b085-c72423d5b40a"
+          ]
+        },
+        {
+          "id": "tur",
+          "name": "Turquia",
+          "trail_ids": [
+            "cf15435c-028f-55f7-91d5-cc30fe7005ca"
+          ]
+        }
+      ],
+      "tr": [
+        {
+          "id": "dza",
+          "name": "Cezayir",
+          "trail_ids": [
+            "06c4a15f-0473-5ab8-a5ce-e85562d75351"
+          ]
+        },
+        {
+          "id": "mar",
+          "name": "Fas",
+          "trail_ids": [
+            "10e09543-65bb-5550-9a26-49db8e091519"
+          ]
+        },
+        {
+          "id": "pse",
+          "name": "Filistin",
+          "trail_ids": [
+            "ea9aaab1-985a-5060-b012-4ad738af5dbc"
+          ]
+        },
+        {
+          "id": "esp",
+          "name": "İspanya",
+          "trail_ids": [
+            "fdb96f8f-0b92-50d8-b7b8-ed63628d2603"
+          ]
+        },
+        {
+          "id": "ita",
+          "name": "İtalya",
+          "trail_ids": [
+            "bbeaef50-b9c8-57ca-9134-f535980b97b6"
+          ]
+        },
+        {
+          "id": "egy",
+          "name": "Mısır",
+          "trail_ids": [
+            "26dc56f8-32cd-5a92-9bc3-15c0dd0b68fd"
+          ]
+        },
+        {
+          "id": "prt",
+          "name": "Portekiz",
+          "trail_ids": [
+            "d83da0ff-e268-5afe-b5d0-987ffd4b564a"
+          ]
+        },
+        {
+          "id": "syr",
+          "name": "Suriye",
+          "trail_ids": [
+            "ad163251-b1b3-508e-9c00-18e551a3d7ec"
+          ]
+        },
+        {
+          "id": "tun",
+          "name": "Tunus",
+          "trail_ids": [
+            "b440ec6d-fb3d-5bc6-b085-c72423d5b40a"
+          ]
+        },
+        {
+          "id": "tur",
+          "name": "Türkiye",
+          "trail_ids": [
+            "cf15435c-028f-55f7-91d5-cc30fe7005ca"
+          ]
+        },
+        {
+          "id": "jor",
+          "name": "Ürdün",
+          "trail_ids": [
+            "791355c4-fcf4-5aa8-a682-775f2991dc8e"
+          ]
+        }
+      ]
+    },
+    "menu_countries": {
+      "de": [
+        {
+          "id": "egy",
+          "name": "Ägypten",
+          "trail_ids": [
+            "26dc56f8-32cd-5a92-9bc3-15c0dd0b68fd"
+          ]
+        },
+        {
+          "id": "ita",
+          "name": "Italien",
+          "trail_ids": [
+            "bbeaef50-b9c8-57ca-9134-f535980b97b6"
+          ]
+        },
+        {
+          "id": "jor",
+          "name": "Jordanien",
+          "trail_ids": [
+            "791355c4-fcf4-5aa8-a682-775f2991dc8e"
+          ]
+        },
+        {
+          "id": "mar",
+          "name": "Marokko",
+          "trail_ids": [
+            "10e09543-65bb-5550-9a26-49db8e091519"
+          ]
+        },
+        {
+          "id": "pse",
+          "name": "Palästina",
+          "trail_ids": [
+            "ea9aaab1-985a-5060-b012-4ad738af5dbc"
+          ]
+        },
+        {
+          "id": "prt",
+          "name": "Portugal",
+          "trail_ids": [
+            "d83da0ff-e268-5afe-b5d0-987ffd4b564a"
+          ]
+        },
+        {
+          "id": "esp",
+          "name": "Spanien",
+          "trail_ids": [
+            "fdb96f8f-0b92-50d8-b7b8-ed63628d2603"
+          ]
+        },
+        {
+          "id": "syr",
+          "name": "Syrien",
+          "trail_ids": [
+            "ad163251-b1b3-508e-9c00-18e551a3d7ec"
+          ]
+        },
+        {
+          "id": "tun",
+          "name": "Tunesien",
+          "trail_ids": [
+            "b440ec6d-fb3d-5bc6-b085-c72423d5b40a"
+          ]
+        },
+        {
+          "id": "tur",
+          "name": "Türkei",
+          "trail_ids": [
+            "cf15435c-028f-55f7-91d5-cc30fe7005ca"
+          ]
+        }
+      ],
+      "en": [
+        {
+          "id": "egy",
+          "name": "Egypt",
+          "trail_ids": [
+            "26dc56f8-32cd-5a92-9bc3-15c0dd0b68fd"
+          ]
+        },
+        {
+          "id": "ita",
+          "name": "Italy",
+          "trail_ids": [
+            "bbeaef50-b9c8-57ca-9134-f535980b97b6"
+          ]
+        },
+        {
+          "id": "jor",
+          "name": "Jordan",
+          "trail_ids": [
+            "791355c4-fcf4-5aa8-a682-775f2991dc8e"
+          ]
+        },
+        {
+          "id": "mar",
+          "name": "Morocco",
+          "trail_ids": [
+            "10e09543-65bb-5550-9a26-49db8e091519"
+          ]
+        },
+        {
+          "id": "pse",
+          "name": "Palestine",
+          "trail_ids": [
+            "ea9aaab1-985a-5060-b012-4ad738af5dbc"
+          ]
+        },
+        {
+          "id": "prt",
+          "name": "Portugal",
+          "trail_ids": [
+            "d83da0ff-e268-5afe-b5d0-987ffd4b564a"
+          ]
+        },
+        {
+          "id": "esp",
+          "name": "Spain",
+          "trail_ids": [
+            "fdb96f8f-0b92-50d8-b7b8-ed63628d2603"
+          ]
+        },
+        {
+          "id": "syr",
+          "name": "Syria",
+          "trail_ids": [
+            "ad163251-b1b3-508e-9c00-18e551a3d7ec"
+          ]
+        },
+        {
+          "id": "tun",
+          "name": "Tunisia",
+          "trail_ids": [
+            "b440ec6d-fb3d-5bc6-b085-c72423d5b40a"
+          ]
+        },
+        {
+          "id": "tur",
+          "name": "Türkiye",
+          "trail_ids": [
+            "cf15435c-028f-55f7-91d5-cc30fe7005ca"
+          ]
+        }
+      ],
+      "es": [
+        {
+          "id": "egy",
+          "name": "Egipto",
+          "trail_ids": [
+            "26dc56f8-32cd-5a92-9bc3-15c0dd0b68fd"
+          ]
+        },
+        {
+          "id": "esp",
+          "name": "España",
+          "trail_ids": [
+            "fdb96f8f-0b92-50d8-b7b8-ed63628d2603"
+          ]
+        },
+        {
+          "id": "ita",
+          "name": "Italia",
+          "trail_ids": [
+            "bbeaef50-b9c8-57ca-9134-f535980b97b6"
+          ]
+        },
+        {
+          "id": "jor",
+          "name": "Jordania",
+          "trail_ids": [
+            "791355c4-fcf4-5aa8-a682-775f2991dc8e"
+          ]
+        },
+        {
+          "id": "mar",
+          "name": "Marruecos",
+          "trail_ids": [
+            "10e09543-65bb-5550-9a26-49db8e091519"
+          ]
+        },
+        {
+          "id": "pse",
+          "name": "Palestina",
+          "trail_ids": [
+            "ea9aaab1-985a-5060-b012-4ad738af5dbc"
+          ]
+        },
+        {
+          "id": "prt",
+          "name": "Portugal",
+          "trail_ids": [
+            "d83da0ff-e268-5afe-b5d0-987ffd4b564a"
+          ]
+        },
+        {
+          "id": "syr",
+          "name": "Siria",
+          "trail_ids": [
+            "ad163251-b1b3-508e-9c00-18e551a3d7ec"
+          ]
+        },
+        {
+          "id": "tun",
+          "name": "Túnez",
+          "trail_ids": [
+            "b440ec6d-fb3d-5bc6-b085-c72423d5b40a"
+          ]
+        },
+        {
+          "id": "tur",
+          "name": "Turquía",
+          "trail_ids": [
+            "cf15435c-028f-55f7-91d5-cc30fe7005ca"
+          ]
+        }
+      ],
+      "fr": [
+        {
+          "id": "egy",
+          "name": "Egypte",
+          "trail_ids": [
+            "26dc56f8-32cd-5a92-9bc3-15c0dd0b68fd"
+          ]
+        },
+        {
+          "id": "esp",
+          "name": "Espagne",
+          "trail_ids": [
+            "fdb96f8f-0b92-50d8-b7b8-ed63628d2603"
+          ]
+        },
+        {
+          "id": "ita",
+          "name": "Italie",
+          "trail_ids": [
+            "bbeaef50-b9c8-57ca-9134-f535980b97b6"
+          ]
+        },
+        {
+          "id": "jor",
+          "name": "Jordanie",
+          "trail_ids": [
+            "791355c4-fcf4-5aa8-a682-775f2991dc8e"
+          ]
+        },
+        {
+          "id": "mar",
+          "name": "Maroc",
+          "trail_ids": [
+            "10e09543-65bb-5550-9a26-49db8e091519"
+          ]
+        },
+        {
+          "id": "pse",
+          "name": "Palestine",
+          "trail_ids": [
+            "ea9aaab1-985a-5060-b012-4ad738af5dbc"
+          ]
+        },
+        {
+          "id": "prt",
+          "name": "Portugal",
+          "trail_ids": [
+            "d83da0ff-e268-5afe-b5d0-987ffd4b564a"
+          ]
+        },
+        {
+          "id": "syr",
+          "name": "Syrie",
+          "trail_ids": [
+            "ad163251-b1b3-508e-9c00-18e551a3d7ec"
+          ]
+        },
+        {
+          "id": "tun",
+          "name": "Tunisie",
+          "trail_ids": [
+            "b440ec6d-fb3d-5bc6-b085-c72423d5b40a"
+          ]
+        },
+        {
+          "id": "tur",
+          "name": "Turquie",
+          "trail_ids": [
+            "cf15435c-028f-55f7-91d5-cc30fe7005ca"
+          ]
+        }
+      ],
+      "it": [
+        {
+          "id": "egy",
+          "name": "Egitto",
+          "trail_ids": [
+            "26dc56f8-32cd-5a92-9bc3-15c0dd0b68fd"
+          ]
+        },
+        {
+          "id": "jor",
+          "name": "Giordania",
+          "trail_ids": [
+            "791355c4-fcf4-5aa8-a682-775f2991dc8e"
+          ]
+        },
+        {
+          "id": "ita",
+          "name": "Italia",
+          "trail_ids": [
+            "bbeaef50-b9c8-57ca-9134-f535980b97b6"
+          ]
+        },
+        {
+          "id": "mar",
+          "name": "Marocco",
+          "trail_ids": [
+            "10e09543-65bb-5550-9a26-49db8e091519"
+          ]
+        },
+        {
+          "id": "pse",
+          "name": "Palestina",
+          "trail_ids": [
+            "ea9aaab1-985a-5060-b012-4ad738af5dbc"
+          ]
+        },
+        {
+          "id": "prt",
+          "name": "Portogallo",
+          "trail_ids": [
+            "d83da0ff-e268-5afe-b5d0-987ffd4b564a"
+          ]
+        },
+        {
+          "id": "syr",
+          "name": "Siria",
+          "trail_ids": [
+            "ad163251-b1b3-508e-9c00-18e551a3d7ec"
+          ]
+        },
+        {
+          "id": "esp",
+          "name": "Spagna",
+          "trail_ids": [
+            "fdb96f8f-0b92-50d8-b7b8-ed63628d2603"
+          ]
+        },
+        {
+          "id": "tun",
+          "name": "Tunisia",
+          "trail_ids": [
+            "b440ec6d-fb3d-5bc6-b085-c72423d5b40a"
+          ]
+        },
+        {
+          "id": "tur",
+          "name": "Turchia",
+          "trail_ids": [
+            "cf15435c-028f-55f7-91d5-cc30fe7005ca"
+          ]
+        }
+      ],
+      "pt": [
+        {
+          "id": "egy",
+          "name": "Egipto",
+          "trail_ids": [
+            "26dc56f8-32cd-5a92-9bc3-15c0dd0b68fd"
+          ]
+        },
+        {
+          "id": "esp",
+          "name": "Espanha",
+          "trail_ids": [
+            "fdb96f8f-0b92-50d8-b7b8-ed63628d2603"
+          ]
+        },
+        {
+          "id": "ita",
+          "name": "Itália",
+          "trail_ids": [
+            "bbeaef50-b9c8-57ca-9134-f535980b97b6"
+          ]
+        },
+        {
+          "id": "jor",
+          "name": "Jordânia",
+          "trail_ids": [
+            "791355c4-fcf4-5aa8-a682-775f2991dc8e"
+          ]
+        },
+        {
+          "id": "mar",
+          "name": "Marrocos",
+          "trail_ids": [
+            "10e09543-65bb-5550-9a26-49db8e091519"
+          ]
+        },
+        {
+          "id": "pse",
+          "name": "Palestina",
+          "trail_ids": [
+            "ea9aaab1-985a-5060-b012-4ad738af5dbc"
+          ]
+        },
+        {
+          "id": "prt",
+          "name": "Portugal",
+          "trail_ids": [
+            "d83da0ff-e268-5afe-b5d0-987ffd4b564a"
+          ]
+        },
+        {
+          "id": "syr",
+          "name": "Síria",
+          "trail_ids": [
+            "ad163251-b1b3-508e-9c00-18e551a3d7ec"
+          ]
+        },
+        {
+          "id": "tun",
+          "name": "Tunísia",
+          "trail_ids": [
+            "b440ec6d-fb3d-5bc6-b085-c72423d5b40a"
+          ]
+        },
+        {
+          "id": "tur",
+          "name": "Turquia",
+          "trail_ids": [
+            "cf15435c-028f-55f7-91d5-cc30fe7005ca"
+          ]
+        }
+      ],
+      "tr": [
+        {
+          "id": "mar",
+          "name": "Fas",
+          "trail_ids": [
+            "10e09543-65bb-5550-9a26-49db8e091519"
+          ]
+        },
+        {
+          "id": "pse",
+          "name": "Filistin",
+          "trail_ids": [
+            "ea9aaab1-985a-5060-b012-4ad738af5dbc"
+          ]
+        },
+        {
+          "id": "esp",
+          "name": "İspanya",
+          "trail_ids": [
+            "fdb96f8f-0b92-50d8-b7b8-ed63628d2603"
+          ]
+        },
+        {
+          "id": "ita",
+          "name": "İtalya",
+          "trail_ids": [
+            "bbeaef50-b9c8-57ca-9134-f535980b97b6"
+          ]
+        },
+        {
+          "id": "egy",
+          "name": "Mısır",
+          "trail_ids": [
+            "26dc56f8-32cd-5a92-9bc3-15c0dd0b68fd"
+          ]
+        },
+        {
+          "id": "prt",
+          "name": "Portekiz",
+          "trail_ids": [
+            "d83da0ff-e268-5afe-b5d0-987ffd4b564a"
+          ]
+        },
+        {
+          "id": "syr",
+          "name": "Suriye",
+          "trail_ids": [
+            "ad163251-b1b3-508e-9c00-18e551a3d7ec"
+          ]
+        },
+        {
+          "id": "tun",
+          "name": "Tunus",
+          "trail_ids": [
+            "b440ec6d-fb3d-5bc6-b085-c72423d5b40a"
+          ]
+        },
+        {
+          "id": "tur",
+          "name": "Türkiye",
+          "trail_ids": [
+            "cf15435c-028f-55f7-91d5-cc30fe7005ca"
+          ]
+        },
+        {
+          "id": "jor",
+          "name": "Ürdün",
+          "trail_ids": [
+            "791355c4-fcf4-5aa8-a682-775f2991dc8e"
+          ]
+        }
+      ]
+    },
+    "books_url": "https://museumwithnofrontiers.github.io/publications/"
   }
 }
