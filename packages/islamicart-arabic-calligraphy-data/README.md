@@ -1,6 +1,6 @@
 # @museumwnf/islamicart-arabic-calligraphy-data
 
-Static data export — projects: ISL, EPM.
+Static data export — Arabic Calligraphy.
 
 ## Installation
 

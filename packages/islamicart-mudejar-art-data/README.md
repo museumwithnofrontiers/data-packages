@@ -1,6 +1,6 @@
 # @museumwnf/islamicart-mudejar-art-data
 
-Static data export — projects: ISL, EPM.
+Static data export — Mudéjar Art.
 
 ## Installation
 

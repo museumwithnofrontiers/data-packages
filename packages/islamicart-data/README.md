@@ -1,6 +1,6 @@
 # @museumwnf/islamicart-data
 
-Static data export — projects: ISL, EPM.
+Static data export — Discover Islamic Art.
 
 ## Installation
 

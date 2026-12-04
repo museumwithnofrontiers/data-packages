@@ -1,6 +1,6 @@
 # @museumwnf/islamicart-western-influence-data
 
-Static data export — projects: ISL, EPM.
+Static data export — Western Influence in Ottoman Lands.
 
 ## Installation
 

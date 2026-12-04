@@ -1,6 +1,6 @@
 # @museumwnf/islamicart-floral-data
 
-Static data export — projects: ISL, EPM.
+Static data export — Echoes of Paradise: the Garden and Flora in Islamic Art.
 
 ## Installation
 

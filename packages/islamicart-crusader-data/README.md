@@ -1,6 +1,6 @@
 # @museumwnf/islamicart-crusader-data
 
-Static data export — projects: ISL, EPM.
+Static data export — Al-Franj: the Crusaders in the Levant.
 
 ## Installation
 

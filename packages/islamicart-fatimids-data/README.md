@@ -1,6 +1,6 @@
 # @museumwnf/islamicart-fatimids-data
 
-Static data export — projects: ISL, EPM.
+Static data export — The Fatimids.
 
 ## Installation
 
