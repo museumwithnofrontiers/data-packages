@@ -144,7 +144,10 @@
       "ar",
       "en"
     ],
-    "details": []
+    "details": [],
+    "sort_key": 0,
+    "notice": true,
+    "source_url": "https://museumwithnofrontiers.github.io/islamicart/#/item/3d81aec6-b59f-5b48-b482-d6cde0cf5bda"
   },
   {
     "id": "f88a365b-0b19-5fa2-8be0-31a30d035b7c",
@@ -344,7 +347,8 @@
         "subtheme": null,
         "legacy_order": [
           50
-        ]
+        ],
+        "order": 1
       },
       {
         "list": "exhibition",
@@ -374,13 +378,17 @@
         },
         "legacy_order": [
           4
-        ]
+        ],
+        "order": 2
       }
     ],
     "languages": [
       "en"
     ],
-    "details": []
+    "details": [],
+    "sort_key": 1,
+    "notice": false,
+    "source_url": "https://museumwithnofrontiers.github.io/baroqueart/#/item/f88a365b-0b19-5fa2-8be0-31a30d035b7c"
   },
   {
     "id": "cfa923e7-7677-5dde-b481-034397401b10",
@@ -479,13 +487,17 @@
         },
         "legacy_order": [
           5
-        ]
+        ],
+        "order": 1
       }
     ],
     "languages": [
       "en"
     ],
-    "details": []
+    "details": [],
+    "sort_key": 15,
+    "notice": false,
+    "source_url": "https://museumwithnofrontiers.github.io/the-table-is-set/#/item/cfa923e7-7677-5dde-b481-034397401b10"
   },
   {
     "id": "fd62bb2a-82f4-581c-9414-fac77a74a469",
@@ -584,13 +596,17 @@
         },
         "legacy_order": [
           5
-        ]
+        ],
+        "order": 1
       }
     ],
     "languages": [
       "en"
     ],
-    "details": []
+    "details": [],
+    "sort_key": 9,
+    "notice": false,
+    "source_url": "https://museumwithnofrontiers.github.io/sharinghistory/#/item/fd62bb2a-82f4-581c-9414-fac77a74a469"
   },
   {
     "id": "33fcf5d8-adfd-5c10-84bb-8756c9079c6e",
@@ -679,33 +695,6 @@
       {
         "list": "exhibition",
         "site": "the-table-is-set",
-        "path": "/theme/3/2/1",
-        "project": null,
-        "exhibition": {
-          "id": "e7ab71b7-4e32-5d7e-88bc-6dbffbaa4bb2",
-          "titles": {
-            "en": "The Table Is Set"
-          }
-        },
-        "theme": {
-          "id": "99437e6b-b376-5f86-9a58-f2f1bbf55c32",
-          "titles": {
-            "en": "Religion"
-          }
-        },
-        "subtheme": {
-          "id": "d8c7a0b9-0782-5614-b08e-7125add26515",
-          "titles": {
-            "en": "Religious Festivals, Preparation and Dishes"
-          }
-        },
-        "legacy_order": [
-          1
-        ]
-      },
-      {
-        "list": "exhibition",
-        "site": "the-table-is-set",
         "path": "/theme/2/1/17",
         "project": null,
         "exhibition": {
@@ -728,13 +717,45 @@
         },
         "legacy_order": [
           17
-        ]
+        ],
+        "order": 1
+      },
+      {
+        "list": "exhibition",
+        "site": "the-table-is-set",
+        "path": "/theme/3/2/1",
+        "project": null,
+        "exhibition": {
+          "id": "e7ab71b7-4e32-5d7e-88bc-6dbffbaa4bb2",
+          "titles": {
+            "en": "The Table Is Set"
+          }
+        },
+        "theme": {
+          "id": "99437e6b-b376-5f86-9a58-f2f1bbf55c32",
+          "titles": {
+            "en": "Religion"
+          }
+        },
+        "subtheme": {
+          "id": "d8c7a0b9-0782-5614-b08e-7125add26515",
+          "titles": {
+            "en": "Religious Festivals, Preparation and Dishes"
+          }
+        },
+        "legacy_order": [
+          1
+        ],
+        "order": 2
       }
     ],
     "languages": [
       "en"
     ],
-    "details": []
+    "details": [],
+    "sort_key": 6,
+    "notice": false,
+    "source_url": "https://museumwithnofrontiers.github.io/the-table-is-set/#/item/33fcf5d8-adfd-5c10-84bb-8756c9079c6e"
   },
   {
     "id": "677db211-c58d-50b1-b232-635d73f3327c",
@@ -806,31 +827,6 @@
     "exhibition_references": [
       {
         "list": "virtual",
-        "site": "baroqueart-travelling-and-exotism",
-        "path": "/exhibition/2/1",
-        "project": {
-          "id": "76eaf6c2-8025-53bc-9e39-106803a3917e",
-          "name": "Discover Baroque Art"
-        },
-        "exhibition": {
-          "id": "fb21ee03-874b-5ba1-95d5-bde929f2762d",
-          "titles": {
-            "en": "Travelling and Exoticism"
-          }
-        },
-        "theme": {
-          "id": "9ce63534-6023-5477-9a09-a9243529f217",
-          "titles": {
-            "en": "Trade and cultural interaction"
-          }
-        },
-        "subtheme": null,
-        "legacy_order": [
-          44
-        ]
-      },
-      {
-        "list": "virtual",
         "site": "baroqueart-absolutism",
         "path": "/exhibition/3/2",
         "project": {
@@ -852,7 +848,8 @@
         "subtheme": null,
         "legacy_order": [
           46
-        ]
+        ],
+        "order": 1
       },
       {
         "list": "virtual",
@@ -877,14 +874,44 @@
         "subtheme": null,
         "legacy_order": [
           50
-        ]
+        ],
+        "order": 2
+      },
+      {
+        "list": "virtual",
+        "site": "baroqueart-travelling-and-exotism",
+        "path": "/exhibition/2/1",
+        "project": {
+          "id": "76eaf6c2-8025-53bc-9e39-106803a3917e",
+          "name": "Discover Baroque Art"
+        },
+        "exhibition": {
+          "id": "fb21ee03-874b-5ba1-95d5-bde929f2762d",
+          "titles": {
+            "en": "Travelling and Exoticism"
+          }
+        },
+        "theme": {
+          "id": "9ce63534-6023-5477-9a09-a9243529f217",
+          "titles": {
+            "en": "Trade and cultural interaction"
+          }
+        },
+        "subtheme": null,
+        "legacy_order": [
+          44
+        ],
+        "order": 3
       }
     ],
     "languages": [
       "en",
       "pt"
     ],
-    "details": []
+    "details": [],
+    "sort_key": 7,
+    "notice": false,
+    "source_url": "https://museumwithnofrontiers.github.io/baroqueart/#/item/677db211-c58d-50b1-b232-635d73f3327c"
   },
   {
     "id": "470d797e-486d-5fa3-a961-b3a1527eec07",
@@ -998,14 +1025,18 @@
         },
         "legacy_order": [
           1
-        ]
+        ],
+        "order": 1
       }
     ],
     "languages": [
       "ar",
       "en"
     ],
-    "details": []
+    "details": [],
+    "sort_key": 5,
+    "notice": true,
+    "source_url": "https://museumwithnofrontiers.github.io/islamicart/#/item/470d797e-486d-5fa3-a961-b3a1527eec07"
   },
   {
     "id": "5e131b15-3042-5b4a-bc07-e72c9fb0b7fb",
@@ -1107,13 +1138,17 @@
           21,
           1,
           125
-        ]
+        ],
+        "order": 1
       }
     ],
     "languages": [
       "en"
     ],
-    "details": []
+    "details": [],
+    "sort_key": 11,
+    "notice": false,
+    "source_url": "https://museumwithnofrontiers.github.io/sharinghistory/#/item/5e131b15-3042-5b4a-bc07-e72c9fb0b7fb"
   },
   {
     "id": "b94cb9f7-6fcd-59f6-9089-a055c78e4311",
@@ -1225,13 +1260,17 @@
         },
         "legacy_order": [
           11
-        ]
+        ],
+        "order": 1
       }
     ],
     "languages": [
       "en"
     ],
-    "details": []
+    "details": [],
+    "sort_key": 16,
+    "notice": false,
+    "source_url": "https://museumwithnofrontiers.github.io/the-table-is-set/#/item/b94cb9f7-6fcd-59f6-9089-a055c78e4311"
   },
   {
     "id": "aff1ae5a-f832-5831-b8c0-8ad91d5e93ec",
@@ -1293,7 +1332,10 @@
     "languages": [
       "en"
     ],
-    "details": []
+    "details": [],
+    "sort_key": 8,
+    "notice": false,
+    "source_url": "https://museumwithnofrontiers.github.io/sharinghistory/#/item/aff1ae5a-f832-5831-b8c0-8ad91d5e93ec"
   },
   {
     "id": "54677b11-d256-5fc3-8a09-c575b3c60376",
@@ -1352,7 +1394,10 @@
     "languages": [
       "en"
     ],
-    "details": []
+    "details": [],
+    "sort_key": 13,
+    "notice": false,
+    "source_url": null
   },
   {
     "id": "070af261-62bc-5eb0-a1c5-2ab9fe21bf39",
@@ -1441,7 +1486,10 @@
       "ar",
       "en"
     ],
-    "details": []
+    "details": [],
+    "sort_key": 3,
+    "notice": true,
+    "source_url": "https://museumwithnofrontiers.github.io/islamicart/#/item/070af261-62bc-5eb0-a1c5-2ab9fe21bf39"
   },
   {
     "id": "6f1eea68-18d9-59b6-a602-617d05d6a7ae",
@@ -1533,13 +1581,17 @@
           21,
           0,
           0
-        ]
+        ],
+        "order": 1
       }
     ],
     "languages": [
       "en"
     ],
-    "details": []
+    "details": [],
+    "sort_key": 4,
+    "notice": false,
+    "source_url": "https://museumwithnofrontiers.github.io/sharinghistory/#/item/6f1eea68-18d9-59b6-a602-617d05d6a7ae"
   },
   {
     "id": "f982124c-5947-5618-a36f-528cc79bcd18",
@@ -1635,13 +1687,17 @@
         },
         "legacy_order": [
           12
-        ]
+        ],
+        "order": 1
       }
     ],
     "languages": [
       "en"
     ],
-    "details": []
+    "details": [],
+    "sort_key": 14,
+    "notice": false,
+    "source_url": "https://museumwithnofrontiers.github.io/the-table-is-set/#/item/f982124c-5947-5618-a36f-528cc79bcd18"
   },
   {
     "id": "a858e4fd-51fa-5212-b9c8-f9dc77b93dee",
@@ -1755,7 +1811,10 @@
     "languages": [
       "en"
     ],
-    "details": []
+    "details": [],
+    "sort_key": 2,
+    "notice": false,
+    "source_url": "https://museumwithnofrontiers.github.io/baroqueart/#/item/a858e4fd-51fa-5212-b9c8-f9dc77b93dee"
   },
   {
     "id": "f95568b2-4453-57ae-8628-5bcd17d70b23",
@@ -1830,7 +1889,10 @@
     "languages": [
       "en"
     ],
-    "details": []
+    "details": [],
+    "sort_key": 12,
+    "notice": false,
+    "source_url": "https://museumwithnofrontiers.github.io/sharinghistory/#/item/f95568b2-4453-57ae-8628-5bcd17d70b23"
   },
   {
     "id": "a5f7ac5a-c7e3-5149-8a1c-17cd76006305",
@@ -1935,33 +1997,6 @@
     "exhibition_references": [
       {
         "list": "exhibition",
-        "site": "water-in-islam",
-        "path": "/theme/4/3/3",
-        "project": null,
-        "exhibition": {
-          "id": "8635ee08-9015-5583-8d09-526c932e8d36",
-          "titles": {
-            "en": "Water in Islam"
-          }
-        },
-        "theme": {
-          "id": "80cd42c3-f130-56d3-b0fc-8a033ff888a2",
-          "titles": {
-            "en": "The Symbolism of Water in sacred Texts, secular Literature, and Science"
-          }
-        },
-        "subtheme": {
-          "id": "981d7f37-ff97-5e15-936b-4b7fe274ae4a",
-          "titles": {
-            "en": "Water as Source of Healing, Life, and Protection"
-          }
-        },
-        "legacy_order": [
-          3
-        ]
-      },
-      {
-        "list": "exhibition",
         "site": "the-table-is-set",
         "path": "/theme/2/1/5",
         "project": null,
@@ -1985,14 +2020,46 @@
         },
         "legacy_order": [
           5
-        ]
+        ],
+        "order": 1
+      },
+      {
+        "list": "exhibition",
+        "site": "water-in-islam",
+        "path": "/theme/4/3/3",
+        "project": null,
+        "exhibition": {
+          "id": "8635ee08-9015-5583-8d09-526c932e8d36",
+          "titles": {
+            "en": "Water in Islam"
+          }
+        },
+        "theme": {
+          "id": "80cd42c3-f130-56d3-b0fc-8a033ff888a2",
+          "titles": {
+            "en": "The Symbolism of Water in sacred Texts, secular Literature, and Science"
+          }
+        },
+        "subtheme": {
+          "id": "981d7f37-ff97-5e15-936b-4b7fe274ae4a",
+          "titles": {
+            "en": "Water as Source of Healing, Life, and Protection"
+          }
+        },
+        "legacy_order": [
+          3
+        ],
+        "order": 2
       }
     ],
     "languages": [
       "ar",
       "en"
     ],
-    "details": []
+    "details": [],
+    "sort_key": 17,
+    "notice": true,
+    "source_url": "https://museumwithnofrontiers.github.io/islamicart/#/item/a5f7ac5a-c7e3-5149-8a1c-17cd76006305"
   },
   {
     "id": "8d76b341-a93b-5d3a-8003-baf0071d63f7",
@@ -2098,13 +2165,17 @@
           53,
           1,
           128
-        ]
+        ],
+        "order": 1
       }
     ],
     "languages": [
       "en"
     ],
-    "details": []
+    "details": [],
+    "sort_key": 10,
+    "notice": false,
+    "source_url": "https://museumwithnofrontiers.github.io/sharinghistory/#/item/8d76b341-a93b-5d3a-8003-baf0071d63f7"
   },
   {
     "id": "074e983d-abec-5f2a-aa65-d155420f43d0",
@@ -2195,12 +2266,16 @@
           15,
           1,
           99
-        ]
+        ],
+        "order": 1
       }
     ],
     "languages": [
       "en"
     ],
-    "details": []
+    "details": [],
+    "sort_key": 18,
+    "notice": false,
+    "source_url": "https://museumwithnofrontiers.github.io/sharinghistory/#/item/074e983d-abec-5f2a-aa65-d155420f43d0"
   }
 ]
