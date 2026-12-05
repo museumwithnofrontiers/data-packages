@@ -49,7 +49,13 @@
         "site": "toys-games",
         "url": "https://museumwithnofrontiers.github.io/toys-games/#/",
         "item_url": "https://museumwithnofrontiers.github.io/toys-games/#/item/d1a1829f-11e0-56f9-9315-ca94e69bdac5",
-        "name": "Toys and Games"
+        "name": "Toys and Games",
+        "names": {
+          "ar": "دمى و ألعاب",
+          "en": "Toys and Games",
+          "fr": "Jouets et jeux",
+          "es": "Jugetes y juegos"
+        }
       }
     ],
     "exhibition_references": [],
@@ -164,7 +170,13 @@
         "site": "theatre",
         "url": "https://museumwithnofrontiers.github.io/theatre/#/",
         "item_url": "https://museumwithnofrontiers.github.io/theatre/#/item/1b55ef6a-0fb1-56d2-9274-4f0775c2cee9",
-        "name": "Theatre"
+        "name": "Theatre",
+        "names": {
+          "ar": "مسرح",
+          "en": "Theatre",
+          "fr": "Théâtre",
+          "es": "Teatro"
+        }
       },
       {
         "id": "8b4360a6-1411-52d0-b673-7295e3c3fed6",
@@ -175,7 +187,13 @@
         "site": "toys-games",
         "url": "https://museumwithnofrontiers.github.io/toys-games/#/",
         "item_url": "https://museumwithnofrontiers.github.io/toys-games/#/item/1b55ef6a-0fb1-56d2-9274-4f0775c2cee9",
-        "name": "Toys and Games"
+        "name": "Toys and Games",
+        "names": {
+          "ar": "دمى و ألعاب",
+          "en": "Toys and Games",
+          "fr": "Jouets et jeux",
+          "es": "Jugetes y juegos"
+        }
       },
       {
         "id": "e7ab71b7-4e32-5d7e-88bc-6dbffbaa4bb2",
@@ -186,7 +204,10 @@
         "site": "the-table-is-set",
         "url": "https://museumwithnofrontiers.github.io/the-table-is-set/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-table-is-set/#/item/1b55ef6a-0fb1-56d2-9274-4f0775c2cee9",
-        "name": "The Table Is Set"
+        "name": "The Table Is Set",
+        "names": {
+          "en": "The Table Is Set"
+        }
       }
     ],
     "exhibition_references": [
@@ -279,7 +300,13 @@
         "site": "toys-games",
         "url": "https://museumwithnofrontiers.github.io/toys-games/#/",
         "item_url": "https://museumwithnofrontiers.github.io/toys-games/#/item/9c9213a8-28c2-5a2e-b2db-b4b6a1e7014f",
-        "name": "Toys and Games"
+        "name": "Toys and Games",
+        "names": {
+          "ar": "دمى و ألعاب",
+          "en": "Toys and Games",
+          "fr": "Jouets et jeux",
+          "es": "Jugetes y juegos"
+        }
       }
     ],
     "exhibition_references": [],
@@ -351,7 +378,13 @@
         "site": "toys-games",
         "url": "https://museumwithnofrontiers.github.io/toys-games/#/",
         "item_url": "https://museumwithnofrontiers.github.io/toys-games/#/item/965d893b-685b-5fcf-8f0b-b3d64f9e1987",
-        "name": "Toys and Games"
+        "name": "Toys and Games",
+        "names": {
+          "ar": "دمى و ألعاب",
+          "en": "Toys and Games",
+          "fr": "Jouets et jeux",
+          "es": "Jugetes y juegos"
+        }
       },
       {
         "id": "f08b46b3-1d48-51a9-ab26-616b903fd6ea",
@@ -362,7 +395,13 @@
         "site": "ivory",
         "url": "https://museumwithnofrontiers.github.io/ivory/#/",
         "item_url": "https://museumwithnofrontiers.github.io/ivory/#/item/965d893b-685b-5fcf-8f0b-b3d64f9e1987",
-        "name": "Ivory"
+        "name": "Ivory",
+        "names": {
+          "ar": "عاج",
+          "en": "Ivory",
+          "fr": "Ivoire",
+          "es": "Marfil"
+        }
       }
     ],
     "exhibition_references": [],
@@ -428,6 +467,20 @@
     "media": [],
     "related_items": [
       {
+        "id": "e7f528ce-cc22-5805-85cd-54b2590d990f",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:uk:Mus01:46",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "قطعة الشطرنج هذه من لعبة مختلفة و لكن أيضا من جنوب إيطاليا تشير للانتشار الواسع لاستخدام أحجار الشطرنج العاجية.",
+          "en": "This chess piece from a different game but also from Southern Italy hints at the widespread use of ivory chess pieces.",
+          "fr": "Cette pièce d’échec provenant d’un autre jeu, mais également d’Italie du Sud, témoigne du vaste usage de ces pièces d’échec.",
+          "es": "Esta pieza de ajedrez que pertenece a un juego diferente pero también procedente del sur de Italia, indica el uso recurrente de piezas de ajedrez de marfil."
+        },
+        "url": null
+      },
+      {
         "id": "82b94cbd-2d0b-5dfc-9ce7-0ed3a9e2e7be",
         "type": "monument",
         "backward_compatibility": "mwnf3:monuments:ISL:it:Mon01:2",
@@ -472,20 +525,6 @@
         "country_id": "deu",
         "image": "https://inventory.metanull.eu/pub/bedbf913-f721-5bba-8a42-3001a60e1eb8.jpg",
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/27fd657d-1477-5d30-8c73-b434cb8975b0"
-      },
-      {
-        "id": "e7f528ce-cc22-5805-85cd-54b2590d990f",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:uk:Mus01:46",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "قطعة الشطرنج هذه من لعبة مختلفة و لكن أيضا من جنوب إيطاليا تشير للانتشار الواسع لاستخدام أحجار الشطرنج العاجية.",
-          "en": "This chess piece from a different game but also from Southern Italy hints at the widespread use of ivory chess pieces.",
-          "fr": "Cette pièce d’échec provenant d’un autre jeu, mais également d’Italie du Sud, témoigne du vaste usage de ces pièces d’échec.",
-          "es": "Esta pieza de ajedrez que pertenece a un juego diferente pero también procedente del sur de Italia, indica el uso recurrente de piezas de ajedrez de marfil."
-        },
-        "url": null
       }
     ],
     "gallery_references": [
@@ -498,7 +537,13 @@
         "site": "toys-games",
         "url": "https://museumwithnofrontiers.github.io/toys-games/#/",
         "item_url": "https://museumwithnofrontiers.github.io/toys-games/#/item/f22479d3-546f-553a-8322-e8c56a9254ef",
-        "name": "Toys and Games"
+        "name": "Toys and Games",
+        "names": {
+          "ar": "دمى و ألعاب",
+          "en": "Toys and Games",
+          "fr": "Jouets et jeux",
+          "es": "Jugetes y juegos"
+        }
       },
       {
         "id": "f08b46b3-1d48-51a9-ab26-616b903fd6ea",
@@ -509,7 +554,13 @@
         "site": "ivory",
         "url": "https://museumwithnofrontiers.github.io/ivory/#/",
         "item_url": "https://museumwithnofrontiers.github.io/ivory/#/item/f22479d3-546f-553a-8322-e8c56a9254ef",
-        "name": "Ivory"
+        "name": "Ivory",
+        "names": {
+          "ar": "عاج",
+          "en": "Ivory",
+          "fr": "Ivoire",
+          "es": "Marfil"
+        }
       }
     ],
     "exhibition_references": [
@@ -642,7 +693,13 @@
         "site": "toys-games",
         "url": "https://museumwithnofrontiers.github.io/toys-games/#/",
         "item_url": "https://museumwithnofrontiers.github.io/toys-games/#/item/e7f528ce-cc22-5805-85cd-54b2590d990f",
-        "name": "Toys and Games"
+        "name": "Toys and Games",
+        "names": {
+          "ar": "دمى و ألعاب",
+          "en": "Toys and Games",
+          "fr": "Jouets et jeux",
+          "es": "Jugetes y juegos"
+        }
       },
       {
         "id": "f08b46b3-1d48-51a9-ab26-616b903fd6ea",
@@ -653,7 +710,13 @@
         "site": "ivory",
         "url": "https://museumwithnofrontiers.github.io/ivory/#/",
         "item_url": "https://museumwithnofrontiers.github.io/ivory/#/item/e7f528ce-cc22-5805-85cd-54b2590d990f",
-        "name": "Ivory"
+        "name": "Ivory",
+        "names": {
+          "ar": "عاج",
+          "en": "Ivory",
+          "fr": "Ivoire",
+          "es": "Marfil"
+        }
       }
     ],
     "exhibition_references": [
@@ -761,7 +824,13 @@
         "site": "toys-games",
         "url": "https://museumwithnofrontiers.github.io/toys-games/#/",
         "item_url": "https://museumwithnofrontiers.github.io/toys-games/#/item/72a4f210-e9af-568c-82cb-538110bc11c0",
-        "name": "Toys and Games"
+        "name": "Toys and Games",
+        "names": {
+          "ar": "دمى و ألعاب",
+          "en": "Toys and Games",
+          "fr": "Jouets et jeux",
+          "es": "Jugetes y juegos"
+        }
       },
       {
         "id": "a3dc581c-2547-57ee-906c-0d1a3a1699f3",
@@ -772,7 +841,14 @@
         "site": "historical-cars",
         "url": "https://museumwithnofrontiers.github.io/historical-cars/#/",
         "item_url": "https://museumwithnofrontiers.github.io/historical-cars/#/item/72a4f210-e9af-568c-82cb-538110bc11c0",
-        "name": "Historical Cars"
+        "name": "Historical Cars",
+        "names": {
+          "ar": "Historical Cars",
+          "de": "Historical Cars",
+          "en": "Historical Cars",
+          "fr": "Historical Cars",
+          "es": "Historical Cars"
+        }
       }
     ],
     "exhibition_references": [],
@@ -869,7 +945,13 @@
         "site": "toys-games",
         "url": "https://museumwithnofrontiers.github.io/toys-games/#/",
         "item_url": "https://museumwithnofrontiers.github.io/toys-games/#/item/8845579c-c381-5bae-bc18-01294691208f",
-        "name": "Toys and Games"
+        "name": "Toys and Games",
+        "names": {
+          "ar": "دمى و ألعاب",
+          "en": "Toys and Games",
+          "fr": "Jouets et jeux",
+          "es": "Jugetes y juegos"
+        }
       },
       {
         "id": "f08b46b3-1d48-51a9-ab26-616b903fd6ea",
@@ -880,7 +962,13 @@
         "site": "ivory",
         "url": "https://museumwithnofrontiers.github.io/ivory/#/",
         "item_url": "https://museumwithnofrontiers.github.io/ivory/#/item/8845579c-c381-5bae-bc18-01294691208f",
-        "name": "Ivory"
+        "name": "Ivory",
+        "names": {
+          "ar": "عاج",
+          "en": "Ivory",
+          "fr": "Ivoire",
+          "es": "Marfil"
+        }
       }
     ],
     "exhibition_references": [],
@@ -972,7 +1060,13 @@
         "site": "toys-games",
         "url": "https://museumwithnofrontiers.github.io/toys-games/#/",
         "item_url": "https://museumwithnofrontiers.github.io/toys-games/#/item/fc54f94b-2c73-539f-9c72-9e5bbc3cae2d",
-        "name": "Toys and Games"
+        "name": "Toys and Games",
+        "names": {
+          "ar": "دمى و ألعاب",
+          "en": "Toys and Games",
+          "fr": "Jouets et jeux",
+          "es": "Jugetes y juegos"
+        }
       }
     ],
     "exhibition_references": [],
@@ -1050,7 +1144,13 @@
         "site": "toys-games",
         "url": "https://museumwithnofrontiers.github.io/toys-games/#/",
         "item_url": "https://museumwithnofrontiers.github.io/toys-games/#/item/1253b43a-cd2e-5d3d-839d-a3df5d64f832",
-        "name": "Toys and Games"
+        "name": "Toys and Games",
+        "names": {
+          "ar": "دمى و ألعاب",
+          "en": "Toys and Games",
+          "fr": "Jouets et jeux",
+          "es": "Jugetes y juegos"
+        }
       }
     ],
     "exhibition_references": [],
@@ -1129,7 +1229,13 @@
         "site": "theatre",
         "url": "https://museumwithnofrontiers.github.io/theatre/#/",
         "item_url": "https://museumwithnofrontiers.github.io/theatre/#/item/b01b920c-bd76-5e6a-b3c9-4e331c550bdd",
-        "name": "Theatre"
+        "name": "Theatre",
+        "names": {
+          "ar": "مسرح",
+          "en": "Theatre",
+          "fr": "Théâtre",
+          "es": "Teatro"
+        }
       },
       {
         "id": "4716e71f-dab6-558c-a08e-b28114a24fff",
@@ -1140,7 +1246,13 @@
         "site": "leatherworks",
         "url": "https://museumwithnofrontiers.github.io/leatherworks/#/",
         "item_url": "https://museumwithnofrontiers.github.io/leatherworks/#/item/b01b920c-bd76-5e6a-b3c9-4e331c550bdd",
-        "name": "Leatherwork"
+        "name": "Leatherwork",
+        "names": {
+          "ar": "أعمال جلدية",
+          "en": "Leatherwork",
+          "fr": "Maroquinerie",
+          "es": "Marroquinería"
+        }
       },
       {
         "id": "8b4360a6-1411-52d0-b673-7295e3c3fed6",
@@ -1151,7 +1263,13 @@
         "site": "toys-games",
         "url": "https://museumwithnofrontiers.github.io/toys-games/#/",
         "item_url": "https://museumwithnofrontiers.github.io/toys-games/#/item/b01b920c-bd76-5e6a-b3c9-4e331c550bdd",
-        "name": "Toys and Games"
+        "name": "Toys and Games",
+        "names": {
+          "ar": "دمى و ألعاب",
+          "en": "Toys and Games",
+          "fr": "Jouets et jeux",
+          "es": "Jugetes y juegos"
+        }
       },
       {
         "id": "e7ab71b7-4e32-5d7e-88bc-6dbffbaa4bb2",
@@ -1162,7 +1280,10 @@
         "site": "the-table-is-set",
         "url": "https://museumwithnofrontiers.github.io/the-table-is-set/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-table-is-set/#/item/b01b920c-bd76-5e6a-b3c9-4e331c550bdd",
-        "name": "The Table Is Set"
+        "name": "The Table Is Set",
+        "names": {
+          "en": "The Table Is Set"
+        }
       }
     ],
     "exhibition_references": [
@@ -1320,7 +1441,13 @@
         "site": "toys-games",
         "url": "https://museumwithnofrontiers.github.io/toys-games/#/",
         "item_url": "https://museumwithnofrontiers.github.io/toys-games/#/item/033f1b07-bd92-54f1-abb1-d9d9b6f90d82",
-        "name": "Toys and Games"
+        "name": "Toys and Games",
+        "names": {
+          "ar": "دمى و ألعاب",
+          "en": "Toys and Games",
+          "fr": "Jouets et jeux",
+          "es": "Jugetes y juegos"
+        }
       },
       {
         "id": "a3dc581c-2547-57ee-906c-0d1a3a1699f3",
@@ -1331,7 +1458,14 @@
         "site": "historical-cars",
         "url": "https://museumwithnofrontiers.github.io/historical-cars/#/",
         "item_url": "https://museumwithnofrontiers.github.io/historical-cars/#/item/033f1b07-bd92-54f1-abb1-d9d9b6f90d82",
-        "name": "Historical Cars"
+        "name": "Historical Cars",
+        "names": {
+          "ar": "Historical Cars",
+          "de": "Historical Cars",
+          "en": "Historical Cars",
+          "fr": "Historical Cars",
+          "es": "Historical Cars"
+        }
       }
     ],
     "exhibition_references": [],
@@ -1400,7 +1534,13 @@
         "site": "toys-games",
         "url": "https://museumwithnofrontiers.github.io/toys-games/#/",
         "item_url": "https://museumwithnofrontiers.github.io/toys-games/#/item/69a6a526-4050-5ca0-8cb5-fc33c761bad0",
-        "name": "Toys and Games"
+        "name": "Toys and Games",
+        "names": {
+          "ar": "دمى و ألعاب",
+          "en": "Toys and Games",
+          "fr": "Jouets et jeux",
+          "es": "Jugetes y juegos"
+        }
       }
     ],
     "exhibition_references": [],
@@ -1463,7 +1603,13 @@
         "site": "toys-games",
         "url": "https://museumwithnofrontiers.github.io/toys-games/#/",
         "item_url": "https://museumwithnofrontiers.github.io/toys-games/#/item/4dac9fe7-2ec6-5370-a44d-11f8743530fb",
-        "name": "Toys and Games"
+        "name": "Toys and Games",
+        "names": {
+          "ar": "دمى و ألعاب",
+          "en": "Toys and Games",
+          "fr": "Jouets et jeux",
+          "es": "Jugetes y juegos"
+        }
       }
     ],
     "exhibition_references": [],
@@ -1526,7 +1672,13 @@
         "site": "toys-games",
         "url": "https://museumwithnofrontiers.github.io/toys-games/#/",
         "item_url": "https://museumwithnofrontiers.github.io/toys-games/#/item/da9ff8ff-3fc9-58c7-8e19-80028ca68fa9",
-        "name": "Toys and Games"
+        "name": "Toys and Games",
+        "names": {
+          "ar": "دمى و ألعاب",
+          "en": "Toys and Games",
+          "fr": "Jouets et jeux",
+          "es": "Jugetes y juegos"
+        }
       }
     ],
     "exhibition_references": [],
@@ -1589,7 +1741,13 @@
         "site": "toys-games",
         "url": "https://museumwithnofrontiers.github.io/toys-games/#/",
         "item_url": "https://museumwithnofrontiers.github.io/toys-games/#/item/e8585e51-819e-5872-8973-ce808037781d",
-        "name": "Toys and Games"
+        "name": "Toys and Games",
+        "names": {
+          "ar": "دمى و ألعاب",
+          "en": "Toys and Games",
+          "fr": "Jouets et jeux",
+          "es": "Jugetes y juegos"
+        }
       },
       {
         "id": "a3dc581c-2547-57ee-906c-0d1a3a1699f3",
@@ -1600,7 +1758,14 @@
         "site": "historical-cars",
         "url": "https://museumwithnofrontiers.github.io/historical-cars/#/",
         "item_url": "https://museumwithnofrontiers.github.io/historical-cars/#/item/e8585e51-819e-5872-8973-ce808037781d",
-        "name": "Historical Cars"
+        "name": "Historical Cars",
+        "names": {
+          "ar": "Historical Cars",
+          "de": "Historical Cars",
+          "en": "Historical Cars",
+          "fr": "Historical Cars",
+          "es": "Historical Cars"
+        }
       }
     ],
     "exhibition_references": [],
@@ -1663,7 +1828,13 @@
         "site": "toys-games",
         "url": "https://museumwithnofrontiers.github.io/toys-games/#/",
         "item_url": "https://museumwithnofrontiers.github.io/toys-games/#/item/3eda5e5f-4952-5998-a62c-f64b45020e07",
-        "name": "Toys and Games"
+        "name": "Toys and Games",
+        "names": {
+          "ar": "دمى و ألعاب",
+          "en": "Toys and Games",
+          "fr": "Jouets et jeux",
+          "es": "Jugetes y juegos"
+        }
       }
     ],
     "exhibition_references": [],
@@ -1741,7 +1912,13 @@
         "site": "ceramics",
         "url": "https://museumwithnofrontiers.github.io/ceramics/#/",
         "item_url": "https://museumwithnofrontiers.github.io/ceramics/#/item/e0f5275e-821c-5cc3-a635-77aec649ddfd",
-        "name": "Ceramics"
+        "name": "Ceramics",
+        "names": {
+          "ar": "خزف",
+          "en": "Ceramics",
+          "fr": "Céramique",
+          "es": "Cerámica"
+        }
       },
       {
         "id": "8b4360a6-1411-52d0-b673-7295e3c3fed6",
@@ -1752,7 +1929,13 @@
         "site": "toys-games",
         "url": "https://museumwithnofrontiers.github.io/toys-games/#/",
         "item_url": "https://museumwithnofrontiers.github.io/toys-games/#/item/e0f5275e-821c-5cc3-a635-77aec649ddfd",
-        "name": "Toys and Games"
+        "name": "Toys and Games",
+        "names": {
+          "ar": "دمى و ألعاب",
+          "en": "Toys and Games",
+          "fr": "Jouets et jeux",
+          "es": "Jugetes y juegos"
+        }
       },
       {
         "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
@@ -1763,7 +1946,10 @@
         "site": "the-hijaz-railway",
         "url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/item/e0f5275e-821c-5cc3-a635-77aec649ddfd",
-        "name": "The Hijaz Railway"
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       },
       {
         "id": "decbe529-2594-59e2-ba50-d15b9ea9381b",
@@ -1774,7 +1960,13 @@
         "site": "sculptures",
         "url": "https://museumwithnofrontiers.github.io/sculptures/#/",
         "item_url": "https://museumwithnofrontiers.github.io/sculptures/#/item/e0f5275e-821c-5cc3-a635-77aec649ddfd",
-        "name": "Sculptures"
+        "name": "Sculptures",
+        "names": {
+          "ar": "تماثيل منحوتات /منحوتات",
+          "en": "Sculptures",
+          "fr": "Sculptures",
+          "es": "Esculturas"
+        }
       }
     ],
     "exhibition_references": [

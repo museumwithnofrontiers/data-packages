@@ -56,7 +56,13 @@
         "site": "mosaics",
         "url": "https://museumwithnofrontiers.github.io/mosaics/#/",
         "item_url": "https://museumwithnofrontiers.github.io/mosaics/#/item/117f9344-faa8-5cdb-8423-bab797cf66a2",
-        "name": "Mosaics"
+        "name": "Mosaics",
+        "names": {
+          "ar": "فسيفساء",
+          "en": "Mosaics",
+          "fr": "Mosaïques",
+          "es": "Mosaicos"
+        }
       },
       {
         "id": "cccc9580-27c1-5e98-bb29-1bc60602153f",
@@ -67,7 +73,13 @@
         "site": "portraits",
         "url": "https://museumwithnofrontiers.github.io/portraits/#/",
         "item_url": "https://museumwithnofrontiers.github.io/portraits/#/item/117f9344-faa8-5cdb-8423-bab797cf66a2",
-        "name": "Portraits"
+        "name": "Portraits",
+        "names": {
+          "ar": "صور شخصية (بورتريه)",
+          "en": "Portraits",
+          "fr": "Portraits",
+          "es": "Retratos"
+        }
       }
     ],
     "exhibition_references": [
@@ -166,7 +178,13 @@
         "site": "mosaics",
         "url": "https://museumwithnofrontiers.github.io/mosaics/#/",
         "item_url": "https://museumwithnofrontiers.github.io/mosaics/#/item/bc794754-d095-53e4-90c2-e4f2b5406077",
-        "name": "Mosaics"
+        "name": "Mosaics",
+        "names": {
+          "ar": "فسيفساء",
+          "en": "Mosaics",
+          "fr": "Mosaïques",
+          "es": "Mosaicos"
+        }
       },
       {
         "id": "38175ebd-bd2d-5a5f-896d-b9e98d0b6af2",
@@ -177,7 +195,13 @@
         "site": "jewellery",
         "url": "https://museumwithnofrontiers.github.io/jewellery/#/",
         "item_url": "https://museumwithnofrontiers.github.io/jewellery/#/item/bc794754-d095-53e4-90c2-e4f2b5406077",
-        "name": "Jewellery"
+        "name": "Jewellery",
+        "names": {
+          "ar": "مجوهرات",
+          "en": "Jewellery",
+          "fr": "Bijoux",
+          "es": "Joyería"
+        }
       }
     ],
     "exhibition_references": [
@@ -337,7 +361,13 @@
         "site": "mosaics",
         "url": "https://museumwithnofrontiers.github.io/mosaics/#/",
         "item_url": "https://museumwithnofrontiers.github.io/mosaics/#/item/63191935-a807-58a4-b11e-292c88a654f7",
-        "name": "Mosaics"
+        "name": "Mosaics",
+        "names": {
+          "ar": "فسيفساء",
+          "en": "Mosaics",
+          "fr": "Mosaïques",
+          "es": "Mosaicos"
+        }
       },
       {
         "id": "9c91beb2-7546-52ba-b5a0-4bcb9c406959",
@@ -348,7 +378,13 @@
         "site": "woodwork",
         "url": "https://museumwithnofrontiers.github.io/woodwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/woodwork/#/item/63191935-a807-58a4-b11e-292c88a654f7",
-        "name": "Furniture and woodwork"
+        "name": "Furniture and woodwork",
+        "names": {
+          "ar": "أثاث و أعمال خشبية",
+          "en": "Furniture and woodwork",
+          "fr": "Meubles et boiseries",
+          "es": "Muebles y carpintería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -417,7 +453,13 @@
         "site": "mosaics",
         "url": "https://museumwithnofrontiers.github.io/mosaics/#/",
         "item_url": "https://museumwithnofrontiers.github.io/mosaics/#/item/26fd8fdd-9bc0-5670-be93-f86c07c23383",
-        "name": "Mosaics"
+        "name": "Mosaics",
+        "names": {
+          "ar": "فسيفساء",
+          "en": "Mosaics",
+          "fr": "Mosaïques",
+          "es": "Mosaicos"
+        }
       },
       {
         "id": "9c91beb2-7546-52ba-b5a0-4bcb9c406959",
@@ -428,7 +470,13 @@
         "site": "woodwork",
         "url": "https://museumwithnofrontiers.github.io/woodwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/woodwork/#/item/26fd8fdd-9bc0-5670-be93-f86c07c23383",
-        "name": "Furniture and woodwork"
+        "name": "Furniture and woodwork",
+        "names": {
+          "ar": "أثاث و أعمال خشبية",
+          "en": "Furniture and woodwork",
+          "fr": "Meubles et boiseries",
+          "es": "Muebles y carpintería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -597,7 +645,30 @@
         "site": "mosaics",
         "url": "https://museumwithnofrontiers.github.io/mosaics/#/",
         "item_url": "https://museumwithnofrontiers.github.io/mosaics/#/item/9894288e-e20a-599a-a609-d59380647196",
-        "name": "Mosaics"
+        "name": "Mosaics",
+        "names": {
+          "ar": "فسيفساء",
+          "en": "Mosaics",
+          "fr": "Mosaïques",
+          "es": "Mosaicos"
+        }
+      },
+      {
+        "id": "743fd119-f663-54ae-b92a-933fc1fdbfd8",
+        "backward_compatibility": "mwnf3_thematic_gallery:thg_gallery:9",
+        "kind": "gallery",
+        "slug": "carpets",
+        "legacy_host": "https://carpets.museumwnf.org",
+        "site": "carpets",
+        "url": "https://museumwithnofrontiers.github.io/carpets/#/",
+        "item_url": "https://museumwithnofrontiers.github.io/carpets/#/item/9894288e-e20a-599a-a609-d59380647196",
+        "name": "Carpets",
+        "names": {
+          "ar": "سجاد",
+          "en": "Carpets",
+          "fr": "Tapis",
+          "es": "Tapices"
+        }
       },
       {
         "id": "f38a24de-240c-5463-b14d-e1a5f826b32d",
@@ -608,7 +679,13 @@
         "site": "archaeology",
         "url": "https://museumwithnofrontiers.github.io/archaeology/#/",
         "item_url": "https://museumwithnofrontiers.github.io/archaeology/#/item/9894288e-e20a-599a-a609-d59380647196",
-        "name": "Archaeological Objects"
+        "name": "Archaeological Objects",
+        "names": {
+          "ar": "قطع أثرية",
+          "en": "Archaeological Objects",
+          "fr": "Objets archéologiques",
+          "es": "Objetos arqueológicos"
+        }
       }
     ],
     "exhibition_references": [],
@@ -681,6 +758,65 @@
     "media": [],
     "related_items": [
       {
+        "id": "9fdca272-4041-5355-84f2-5cf19779524e",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:tn:Mus01:44",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "مثال آخر على رصيف من الفسيفساء ذات أشكال هندسية.",
+          "en": "Another example of a mosaic pavement with geometric patterns.",
+          "fr": "Autre exemple de pavement de mosaïque à motifs géométriques.",
+          "es": "Otro ejemplo de un pavimento de mosaico con patrón geométrico."
+        },
+        "url": null
+      },
+      {
+        "id": "36cb81b7-4f72-5fca-806a-a2414db562aa",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:tr:Mon01:1",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "لدى المسجد الكبير نقش لأسد يهجم على ثور.",
+          "en": "The Great Mosque has a carving of a lion pouncing on a bull.",
+          "fr": "La Grande Mosquée a une sculpture de lion attaquant un taureau.",
+          "es": "La Gran Mezquita presenta un tallado de un león atacando a un toro."
+        },
+        "names": {
+          "ar": "المسجد الكبير.",
+          "en": "Great Mosque (Ulu Cami).",
+          "fr": "Grande Mosquée (Ulu Cami).",
+          "es": "Mezquita Mayor (Ulu Cami).",
+          "tr": "Ulu Cami."
+        },
+        "country_id": "tur",
+        "image": "https://inventory.metanull.eu/pub/5b285a38-05e0-5fe1-96ac-872cd1b90fdc.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/36cb81b7-4f72-5fca-806a-a2414db562aa"
+      },
+      {
+        "id": "4cec7fd2-9c51-5d92-b223-cc2c061e7fc9",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:15",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "تحمل الأرضية الفسيفساء صورة لأسد يهجم على غزالة.",
+          "en": "A mosaic floor in the palace also depicts a lion pouncing on a gazelle.",
+          "fr": "Le sol de mosaïque du palais représente aussi un lion poursuivant une gazelle.",
+          "es": "Un suelo de mosaico en el palacio también representa un león atacando una gacela."
+        },
+        "names": {
+          "ar": "خربة المفجر.",
+          "en": "Khirbat al-Mafjar.",
+          "fr": "Khirbat al-Mafjar.",
+          "es": "Jirbat al-Mafyar."
+        },
+        "country_id": "pse",
+        "image": "https://inventory.metanull.eu/pub/4ac0cba0-2130-5cf5-94c4-dd7810661e2b.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4cec7fd2-9c51-5d92-b223-cc2c061e7fc9"
+      },
+      {
         "id": "559fe3d7-2ebc-57bb-b93b-d40cacce4a4e",
         "type": "monument",
         "backward_compatibility": "mwnf3:monuments:ISL:it:Mon01:17",
@@ -724,65 +860,6 @@
         "country_id": "jor",
         "image": "https://inventory.metanull.eu/pub/e497eaea-f402-5365-8134-40d343f45e80.jpg",
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/0e9a561e-cbdf-500a-b145-7812c743cc12"
-      },
-      {
-        "id": "4cec7fd2-9c51-5d92-b223-cc2c061e7fc9",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:15",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تحمل الأرضية الفسيفساء صورة لأسد يهجم على غزالة.",
-          "en": "A mosaic floor in the palace also depicts a lion pouncing on a gazelle.",
-          "fr": "Le sol de mosaïque du palais représente aussi un lion poursuivant une gazelle.",
-          "es": "Un suelo de mosaico en el palacio también representa un león atacando una gacela."
-        },
-        "names": {
-          "ar": "خربة المفجر.",
-          "en": "Khirbat al-Mafjar.",
-          "fr": "Khirbat al-Mafjar.",
-          "es": "Jirbat al-Mafyar."
-        },
-        "country_id": "pse",
-        "image": "https://inventory.metanull.eu/pub/4ac0cba0-2130-5cf5-94c4-dd7810661e2b.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4cec7fd2-9c51-5d92-b223-cc2c061e7fc9"
-      },
-      {
-        "id": "36cb81b7-4f72-5fca-806a-a2414db562aa",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:tr:Mon01:1",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "لدى المسجد الكبير نقش لأسد يهجم على ثور.",
-          "en": "The Great Mosque has a carving of a lion pouncing on a bull.",
-          "fr": "La Grande Mosquée a une sculpture de lion attaquant un taureau.",
-          "es": "La Gran Mezquita presenta un tallado de un león atacando a un toro."
-        },
-        "names": {
-          "ar": "المسجد الكبير.",
-          "en": "Great Mosque (Ulu Cami).",
-          "fr": "Grande Mosquée (Ulu Cami).",
-          "es": "Mezquita Mayor (Ulu Cami).",
-          "tr": "Ulu Cami."
-        },
-        "country_id": "tur",
-        "image": "https://inventory.metanull.eu/pub/5b285a38-05e0-5fe1-96ac-872cd1b90fdc.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/36cb81b7-4f72-5fca-806a-a2414db562aa"
-      },
-      {
-        "id": "9fdca272-4041-5355-84f2-5cf19779524e",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:tn:Mus01:44",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "مثال آخر على رصيف من الفسيفساء ذات أشكال هندسية.",
-          "en": "Another example of a mosaic pavement with geometric patterns.",
-          "fr": "Autre exemple de pavement de mosaïque à motifs géométriques.",
-          "es": "Otro ejemplo de un pavimento de mosaico con patrón geométrico."
-        },
-        "url": null
       }
     ],
     "gallery_references": [
@@ -795,7 +872,13 @@
         "site": "mosaics",
         "url": "https://museumwithnofrontiers.github.io/mosaics/#/",
         "item_url": "https://museumwithnofrontiers.github.io/mosaics/#/item/486238d7-a097-5c5c-aed4-3125d1f36409",
-        "name": "Mosaics"
+        "name": "Mosaics",
+        "names": {
+          "ar": "فسيفساء",
+          "en": "Mosaics",
+          "fr": "Mosaïques",
+          "es": "Mosaicos"
+        }
       }
     ],
     "exhibition_references": [
@@ -947,7 +1030,13 @@
         "site": "mosaics",
         "url": "https://museumwithnofrontiers.github.io/mosaics/#/",
         "item_url": "https://museumwithnofrontiers.github.io/mosaics/#/item/7e932bea-47e5-5386-9498-0e48388f3e95",
-        "name": "Mosaics"
+        "name": "Mosaics",
+        "names": {
+          "ar": "فسيفساء",
+          "en": "Mosaics",
+          "fr": "Mosaïques",
+          "es": "Mosaicos"
+        }
       },
       {
         "id": "7e6bf0d0-fc65-528e-a454-e02f4928bf91",
@@ -958,7 +1047,13 @@
         "site": "architectural-elements",
         "url": "https://museumwithnofrontiers.github.io/architectural-elements/#/",
         "item_url": "https://museumwithnofrontiers.github.io/architectural-elements/#/item/7e932bea-47e5-5386-9498-0e48388f3e95",
-        "name": "Architectural Elements"
+        "name": "Architectural Elements",
+        "names": {
+          "ar": "عناصر معمارية",
+          "en": "Architectural Elements",
+          "fr": "Eléments architecturaux",
+          "es": "Elmentos arquitectónicos"
+        }
       },
       {
         "id": "8635ee08-9015-5583-8d09-526c932e8d36",
@@ -969,7 +1064,10 @@
         "site": "water-in-islam",
         "url": "https://museumwithnofrontiers.github.io/water-in-islam/#/",
         "item_url": "https://museumwithnofrontiers.github.io/water-in-islam/#/item/7e932bea-47e5-5386-9498-0e48388f3e95",
-        "name": "Water in Islam"
+        "name": "Water in Islam",
+        "names": {
+          "en": "Water in Islam"
+        }
       }
     ],
     "exhibition_references": [
@@ -1176,7 +1274,13 @@
         "site": "mosaics",
         "url": "https://museumwithnofrontiers.github.io/mosaics/#/",
         "item_url": "https://museumwithnofrontiers.github.io/mosaics/#/item/9fdca272-4041-5355-84f2-5cf19779524e",
-        "name": "Mosaics"
+        "name": "Mosaics",
+        "names": {
+          "ar": "فسيفساء",
+          "en": "Mosaics",
+          "fr": "Mosaïques",
+          "es": "Mosaicos"
+        }
       },
       {
         "id": "f38a24de-240c-5463-b14d-e1a5f826b32d",
@@ -1187,7 +1291,13 @@
         "site": "archaeology",
         "url": "https://museumwithnofrontiers.github.io/archaeology/#/",
         "item_url": "https://museumwithnofrontiers.github.io/archaeology/#/item/9fdca272-4041-5355-84f2-5cf19779524e",
-        "name": "Archaeological Objects"
+        "name": "Archaeological Objects",
+        "names": {
+          "ar": "قطع أثرية",
+          "en": "Archaeological Objects",
+          "fr": "Objets archéologiques",
+          "es": "Objetos arqueológicos"
+        }
       }
     ],
     "exhibition_references": [
@@ -1361,7 +1471,13 @@
         "site": "mosaics",
         "url": "https://museumwithnofrontiers.github.io/mosaics/#/",
         "item_url": "https://museumwithnofrontiers.github.io/mosaics/#/item/55dc9af5-2f7e-57e8-aec1-9a5889250732",
-        "name": "Mosaics"
+        "name": "Mosaics",
+        "names": {
+          "ar": "فسيفساء",
+          "en": "Mosaics",
+          "fr": "Mosaïques",
+          "es": "Mosaicos"
+        }
       },
       {
         "id": "44587d84-d4bb-5db4-8fd3-bdaf8bbcb30a",
@@ -1372,7 +1488,13 @@
         "site": "glass",
         "url": "https://museumwithnofrontiers.github.io/glass/#/",
         "item_url": "https://museumwithnofrontiers.github.io/glass/#/item/55dc9af5-2f7e-57e8-aec1-9a5889250732",
-        "name": "Glass"
+        "name": "Glass",
+        "names": {
+          "ar": "زجاج",
+          "en": "Glass",
+          "fr": "Verre",
+          "es": "Vidrio"
+        }
       }
     ],
     "exhibition_references": [],
@@ -1470,28 +1592,6 @@
     "media": [],
     "related_items": [
       {
-        "id": "a32edb8e-fb20-5784-a0b9-a942023390cd",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:5",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "زُين القصر بأرضيات من الفسيفساء المُحملة بزخارف نباتية وحيوانية.",
-          "en": "The *qasr* had mosaic floors decorated with animal figures and floral motifs.",
-          "fr": "Le qasr avait des sols en mosaïque décorés de figures animalières et de motifs floraux.",
-          "es": "EL *qasr* tiene suelos de mosaico decorados con figuras de animales y motivos florales."
-        },
-        "names": {
-          "ar": "قصر الحلابات.",
-          "en": "Qasr al-Hallabat.",
-          "fr": "Qasr al-Hallabat.",
-          "es": "Qasr al-Hallabat"
-        },
-        "country_id": "jor",
-        "image": "https://inventory.metanull.eu/pub/8bde7c65-2515-5e09-9e01-7fb6c56a149d.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/a32edb8e-fb20-5784-a0b9-a942023390cd"
-      },
-      {
         "id": "912b204e-c92a-58e3-8cab-b04e1caa9f7e",
         "type": "monument",
         "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:4",
@@ -1512,6 +1612,20 @@
         "country_id": "pse",
         "image": "https://inventory.metanull.eu/pub/fb68e98f-0564-54a2-b63c-b8008159833b.jpg",
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/912b204e-c92a-58e3-8cab-b04e1caa9f7e"
+      },
+      {
+        "id": "486238d7-a097-5c5c-aed4-3125d1f36409",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:17",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "تحمل الأرضيتان زخارف حيوانية, نباتية, وأشكال هندسية ذو ارتباط زمنى تسلسي.",
+          "en": "Both mosaic floors have animal, floral and geometric motifs, and are chronologically related.",
+          "fr": "Les deux sols couverts de mosaïques ont des motifs animaliers, floraux et géométrique, et sont en rapport au plan chronologique.",
+          "es": "Ambos suelos de mosaico presentan animales, motivos florales y geométricos y están relacionados cronológicamente."
+        },
+        "url": null
       },
       {
         "id": "4cec7fd2-9c51-5d92-b223-cc2c061e7fc9",
@@ -1536,6 +1650,42 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4cec7fd2-9c51-5d92-b223-cc2c061e7fc9"
       },
       {
+        "id": "a32edb8e-fb20-5784-a0b9-a942023390cd",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:5",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "زُين القصر بأرضيات من الفسيفساء المُحملة بزخارف نباتية وحيوانية.",
+          "en": "The *qasr* had mosaic floors decorated with animal figures and floral motifs.",
+          "fr": "Le qasr avait des sols en mosaïque décorés de figures animalières et de motifs floraux.",
+          "es": "EL *qasr* tiene suelos de mosaico decorados con figuras de animales y motivos florales."
+        },
+        "names": {
+          "ar": "قصر الحلابات.",
+          "en": "Qasr al-Hallabat.",
+          "fr": "Qasr al-Hallabat.",
+          "es": "Qasr al-Hallabat"
+        },
+        "country_id": "jor",
+        "image": "https://inventory.metanull.eu/pub/8bde7c65-2515-5e09-9e01-7fb6c56a149d.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/a32edb8e-fb20-5784-a0b9-a942023390cd"
+      },
+      {
+        "id": "fc496894-497a-5358-b6b4-2e9135336e42",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:39",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "تتفق الأرضيتان في السمات الأسلوبية كما الفترة الزمنية حيث تمّ اعتبارهما أيقونات العصر الأموي.",
+          "en": "The moasaic floors are thematically and chronologically interrelated. Both demonstrate iconoclasm during the Umayyad period.",
+          "fr": "Les sols couverts de mosaïques sont en rapport au plan thématique chronologique. Tous deux témoignent de l’iconoclasme durant la période omeyyade.",
+          "es": "Los suelos de mosaico están interrelacionados temática y cronológicamente. Ambos son un una muestra de la iconoclastia durante el periodo omeya."
+        },
+        "url": null
+      },
+      {
         "id": "84f6b107-47b2-5cd1-a520-3a4f89856221",
         "type": "monument",
         "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:11",
@@ -1556,34 +1706,6 @@
         "country_id": "syr",
         "image": "https://inventory.metanull.eu/pub/c5e8a9ee-39bb-5b61-b368-898365ffcec7.jpg",
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/84f6b107-47b2-5cd1-a520-3a4f89856221"
-      },
-      {
-        "id": "486238d7-a097-5c5c-aed4-3125d1f36409",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:17",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "تحمل الأرضيتان زخارف حيوانية, نباتية, وأشكال هندسية ذو ارتباط زمنى تسلسي.",
-          "en": "Both mosaic floors have animal, floral and geometric motifs, and are chronologically related.",
-          "fr": "Les deux sols couverts de mosaïques ont des motifs animaliers, floraux et géométrique, et sont en rapport au plan chronologique.",
-          "es": "Ambos suelos de mosaico presentan animales, motivos florales y geométricos y están relacionados cronológicamente."
-        },
-        "url": null
-      },
-      {
-        "id": "fc496894-497a-5358-b6b4-2e9135336e42",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:39",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "تتفق الأرضيتان في السمات الأسلوبية كما الفترة الزمنية حيث تمّ اعتبارهما أيقونات العصر الأموي.",
-          "en": "The moasaic floors are thematically and chronologically interrelated. Both demonstrate iconoclasm during the Umayyad period.",
-          "fr": "Les sols couverts de mosaïques sont en rapport au plan thématique chronologique. Tous deux témoignent de l’iconoclasme durant la période omeyyade.",
-          "es": "Los suelos de mosaico están interrelacionados temática y cronológicamente. Ambos son un una muestra de la iconoclastia durante el periodo omeya."
-        },
-        "url": null
       }
     ],
     "gallery_references": [
@@ -1596,7 +1718,13 @@
         "site": "mosaics",
         "url": "https://museumwithnofrontiers.github.io/mosaics/#/",
         "item_url": "https://museumwithnofrontiers.github.io/mosaics/#/item/38ac8909-b6b3-578f-84ca-ee3dab9091b2",
-        "name": "Mosaics"
+        "name": "Mosaics",
+        "names": {
+          "ar": "فسيفساء",
+          "en": "Mosaics",
+          "fr": "Mosaïques",
+          "es": "Mosaicos"
+        }
       },
       {
         "id": "f38a24de-240c-5463-b14d-e1a5f826b32d",
@@ -1607,7 +1735,13 @@
         "site": "archaeology",
         "url": "https://museumwithnofrontiers.github.io/archaeology/#/",
         "item_url": "https://museumwithnofrontiers.github.io/archaeology/#/item/38ac8909-b6b3-578f-84ca-ee3dab9091b2",
-        "name": "Archaeological Objects"
+        "name": "Archaeological Objects",
+        "names": {
+          "ar": "قطع أثرية",
+          "en": "Archaeological Objects",
+          "fr": "Objets archéologiques",
+          "es": "Objetos arqueológicos"
+        }
       }
     ],
     "exhibition_references": [
@@ -1753,7 +1887,13 @@
         "site": "mosaics",
         "url": "https://museumwithnofrontiers.github.io/mosaics/#/",
         "item_url": "https://museumwithnofrontiers.github.io/mosaics/#/item/eddda363-37ec-580d-af63-63f93facde5f",
-        "name": "Mosaics"
+        "name": "Mosaics",
+        "names": {
+          "ar": "فسيفساء",
+          "en": "Mosaics",
+          "fr": "Mosaïques",
+          "es": "Mosaicos"
+        }
       }
     ],
     "exhibition_references": [],
@@ -1822,7 +1962,13 @@
         "site": "mosaics",
         "url": "https://museumwithnofrontiers.github.io/mosaics/#/",
         "item_url": "https://museumwithnofrontiers.github.io/mosaics/#/item/8b5de31f-f1e0-5ddc-9d8a-dd777ed6d387",
-        "name": "Mosaics"
+        "name": "Mosaics",
+        "names": {
+          "ar": "فسيفساء",
+          "en": "Mosaics",
+          "fr": "Mosaïques",
+          "es": "Mosaicos"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -1833,7 +1979,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/8b5de31f-f1e0-5ddc-9d8a-dd777ed6d387",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [
@@ -1932,7 +2084,13 @@
         "site": "mosaics",
         "url": "https://museumwithnofrontiers.github.io/mosaics/#/",
         "item_url": "https://museumwithnofrontiers.github.io/mosaics/#/item/2bcb43f7-b5d0-5c2b-a273-3d6e8643ed05",
-        "name": "Mosaics"
+        "name": "Mosaics",
+        "names": {
+          "ar": "فسيفساء",
+          "en": "Mosaics",
+          "fr": "Mosaïques",
+          "es": "Mosaicos"
+        }
       }
     ],
     "exhibition_references": [
@@ -2042,7 +2200,13 @@
         "site": "mosaics",
         "url": "https://museumwithnofrontiers.github.io/mosaics/#/",
         "item_url": "https://museumwithnofrontiers.github.io/mosaics/#/item/c258b71a-ed5a-5e3f-a8b3-0c790492d086",
-        "name": "Mosaics"
+        "name": "Mosaics",
+        "names": {
+          "ar": "فسيفساء",
+          "en": "Mosaics",
+          "fr": "Mosaïques",
+          "es": "Mosaicos"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -2053,7 +2217,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/c258b71a-ed5a-5e3f-a8b3-0c790492d086",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -2128,7 +2298,13 @@
         "site": "ceramics",
         "url": "https://museumwithnofrontiers.github.io/ceramics/#/",
         "item_url": "https://museumwithnofrontiers.github.io/ceramics/#/item/5722c4e0-76c3-5fb1-8956-11019061b77b",
-        "name": "Ceramics"
+        "name": "Ceramics",
+        "names": {
+          "ar": "خزف",
+          "en": "Ceramics",
+          "fr": "Céramique",
+          "es": "Cerámica"
+        }
       },
       {
         "id": "37b58be3-f63e-515f-b0e6-1bdfa27095a4",
@@ -2139,7 +2315,13 @@
         "site": "mosaics",
         "url": "https://museumwithnofrontiers.github.io/mosaics/#/",
         "item_url": "https://museumwithnofrontiers.github.io/mosaics/#/item/5722c4e0-76c3-5fb1-8956-11019061b77b",
-        "name": "Mosaics"
+        "name": "Mosaics",
+        "names": {
+          "ar": "فسيفساء",
+          "en": "Mosaics",
+          "fr": "Mosaïques",
+          "es": "Mosaicos"
+        }
       }
     ],
     "exhibition_references": [],
@@ -2238,7 +2420,13 @@
         "site": "funerary-objects",
         "url": "https://museumwithnofrontiers.github.io/funerary-objects/#/",
         "item_url": "https://museumwithnofrontiers.github.io/funerary-objects/#/item/25ddcf33-765c-5e79-96ad-5108a6555de1",
-        "name": "Funerary objects"
+        "name": "Funerary objects",
+        "names": {
+          "ar": "قطع جنائزية",
+          "en": "Funerary objects",
+          "fr": "Objets funéraires",
+          "es": "Objetos funerarios"
+        }
       },
       {
         "id": "37b58be3-f63e-515f-b0e6-1bdfa27095a4",
@@ -2249,7 +2437,13 @@
         "site": "mosaics",
         "url": "https://museumwithnofrontiers.github.io/mosaics/#/",
         "item_url": "https://museumwithnofrontiers.github.io/mosaics/#/item/25ddcf33-765c-5e79-96ad-5108a6555de1",
-        "name": "Mosaics"
+        "name": "Mosaics",
+        "names": {
+          "ar": "فسيفساء",
+          "en": "Mosaics",
+          "fr": "Mosaïques",
+          "es": "Mosaicos"
+        }
       }
     ],
     "exhibition_references": [],
@@ -2332,51 +2526,6 @@
     "media": [],
     "related_items": [
       {
-        "id": "559fe3d7-2ebc-57bb-b93b-d40cacce4a4e",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:it:Mon01:17",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تحتوى الغرفة على ألواح من الفسيفساء والتي تمّ بناءها خلال الفترة الإسلامية.",
-          "en": "The Ruggero Room also has mosaic panels that were created during the Islamic period.",
-          "fr": "La Chambre de Roger a aussi des panneaux de mosaïque créés durant la période islamique.",
-          "es": "La Habitación de Ruggero también posee paneles de mosaico creados durante el periodo islámico."
-        },
-        "names": {
-          "ar": "فسيفساء قاعة روجييرو في القصر الملكي (أو النورمندي).",
-          "en": "Mosaics in the Ruggero Room at the Royal (or Norman) Palace.",
-          "fr": "Mosaïques de la “chambre de Roger” au Palais royal (ou des Normands).",
-          "it": "Mosaici della Sala di Ruggero nel Palazzo Reale (o dei Normanni).",
-          "es": "Mosaicos de la Habitación de Ruggero en el Palacio Real (o de los Normandos)."
-        },
-        "country_id": "ita",
-        "image": "https://inventory.metanull.eu/pub/f32b403b-719b-54cf-8770-51f1a11519ed.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/559fe3d7-2ebc-57bb-b93b-d40cacce4a4e"
-      },
-      {
-        "id": "a32edb8e-fb20-5784-a0b9-a942023390cd",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:5",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "رُصفت القلعة بأرضية من الفسيفساء مُزينة بزخارف نباتية وحيوانية.",
-          "en": "The castle has a mosaic floor ornamented with animal figures and floral motifs.",
-          "fr": "Le château a un sol de mosaïques à motifs animaliers et floraux.",
-          "es": "El castillo posee suelo de mosaico decorado con figuras de animales y motivos florales."
-        },
-        "names": {
-          "ar": "قصر الحلابات.",
-          "en": "Qasr al-Hallabat.",
-          "fr": "Qasr al-Hallabat.",
-          "es": "Qasr al-Hallabat"
-        },
-        "country_id": "jor",
-        "image": "https://inventory.metanull.eu/pub/8bde7c65-2515-5e09-9e01-7fb6c56a149d.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/a32edb8e-fb20-5784-a0b9-a942023390cd"
-      },
-      {
         "id": "3b905371-82f4-562e-9ed1-808c1a7eff1f",
         "type": "monument",
         "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:23",
@@ -2425,6 +2574,51 @@
           "es": "Ambos son suelos de mosaico en iglesias, construidas y pavimentadas durante el periodo omeya."
         },
         "url": null
+      },
+      {
+        "id": "559fe3d7-2ebc-57bb-b93b-d40cacce4a4e",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:it:Mon01:17",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "تحتوى الغرفة على ألواح من الفسيفساء والتي تمّ بناءها خلال الفترة الإسلامية.",
+          "en": "The Ruggero Room also has mosaic panels that were created during the Islamic period.",
+          "fr": "La Chambre de Roger a aussi des panneaux de mosaïque créés durant la période islamique.",
+          "es": "La Habitación de Ruggero también posee paneles de mosaico creados durante el periodo islámico."
+        },
+        "names": {
+          "ar": "فسيفساء قاعة روجييرو في القصر الملكي (أو النورمندي).",
+          "en": "Mosaics in the Ruggero Room at the Royal (or Norman) Palace.",
+          "fr": "Mosaïques de la “chambre de Roger” au Palais royal (ou des Normands).",
+          "it": "Mosaici della Sala di Ruggero nel Palazzo Reale (o dei Normanni).",
+          "es": "Mosaicos de la Habitación de Ruggero en el Palacio Real (o de los Normandos)."
+        },
+        "country_id": "ita",
+        "image": "https://inventory.metanull.eu/pub/f32b403b-719b-54cf-8770-51f1a11519ed.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/559fe3d7-2ebc-57bb-b93b-d40cacce4a4e"
+      },
+      {
+        "id": "a32edb8e-fb20-5784-a0b9-a942023390cd",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:5",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "رُصفت القلعة بأرضية من الفسيفساء مُزينة بزخارف نباتية وحيوانية.",
+          "en": "The castle has a mosaic floor ornamented with animal figures and floral motifs.",
+          "fr": "Le château a un sol de mosaïques à motifs animaliers et floraux.",
+          "es": "El castillo posee suelo de mosaico decorado con figuras de animales y motivos florales."
+        },
+        "names": {
+          "ar": "قصر الحلابات.",
+          "en": "Qasr al-Hallabat.",
+          "fr": "Qasr al-Hallabat.",
+          "es": "Qasr al-Hallabat"
+        },
+        "country_id": "jor",
+        "image": "https://inventory.metanull.eu/pub/8bde7c65-2515-5e09-9e01-7fb6c56a149d.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/a32edb8e-fb20-5784-a0b9-a942023390cd"
       }
     ],
     "gallery_references": [
@@ -2437,7 +2631,13 @@
         "site": "mosaics",
         "url": "https://museumwithnofrontiers.github.io/mosaics/#/",
         "item_url": "https://museumwithnofrontiers.github.io/mosaics/#/item/fc496894-497a-5358-b6b4-2e9135336e42",
-        "name": "Mosaics"
+        "name": "Mosaics",
+        "names": {
+          "ar": "فسيفساء",
+          "en": "Mosaics",
+          "fr": "Mosaïques",
+          "es": "Mosaicos"
+        }
       },
       {
         "id": "f38a24de-240c-5463-b14d-e1a5f826b32d",
@@ -2448,7 +2648,13 @@
         "site": "archaeology",
         "url": "https://museumwithnofrontiers.github.io/archaeology/#/",
         "item_url": "https://museumwithnofrontiers.github.io/archaeology/#/item/fc496894-497a-5358-b6b4-2e9135336e42",
-        "name": "Archaeological Objects"
+        "name": "Archaeological Objects",
+        "names": {
+          "ar": "قطع أثرية",
+          "en": "Archaeological Objects",
+          "fr": "Objets archéologiques",
+          "es": "Objetos arqueológicos"
+        }
       }
     ],
     "exhibition_references": [
@@ -2571,7 +2777,13 @@
         "site": "ceramics",
         "url": "https://museumwithnofrontiers.github.io/ceramics/#/",
         "item_url": "https://museumwithnofrontiers.github.io/ceramics/#/item/4159a293-3ddf-5001-9a68-0994c000b7d3",
-        "name": "Ceramics"
+        "name": "Ceramics",
+        "names": {
+          "ar": "خزف",
+          "en": "Ceramics",
+          "fr": "Céramique",
+          "es": "Cerámica"
+        }
       },
       {
         "id": "37b58be3-f63e-515f-b0e6-1bdfa27095a4",
@@ -2582,7 +2794,13 @@
         "site": "mosaics",
         "url": "https://museumwithnofrontiers.github.io/mosaics/#/",
         "item_url": "https://museumwithnofrontiers.github.io/mosaics/#/item/4159a293-3ddf-5001-9a68-0994c000b7d3",
-        "name": "Mosaics"
+        "name": "Mosaics",
+        "names": {
+          "ar": "فسيفساء",
+          "en": "Mosaics",
+          "fr": "Mosaïques",
+          "es": "Mosaicos"
+        }
       }
     ],
     "exhibition_references": [],

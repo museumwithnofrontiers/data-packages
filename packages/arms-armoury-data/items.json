@@ -124,7 +124,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/aa69e40a-8b6f-5533-b199-6d9e6bc16fba",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -135,7 +141,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/aa69e40a-8b6f-5533-b199-6d9e6bc16fba",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -229,16 +241,16 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/991bde22-6f40-5b6e-800e-44dfdaba422f"
       },
       {
-        "id": "42a95db0-705d-5ebb-926f-d8bab4c95c82",
+        "id": "f30819fe-fb4c-5ec9-a552-17d8231b324a",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:eg:Mus01:7",
+        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:37",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": true,
         "justifications": {
-          "ar": "على خلاف سيوف الفرسان  في فترة دولة بني نصر  فإن السيوف المملوكية كانت منحنية.",
-          "en": "Unlike Nasrid *jineta* swords, Mamluk swords tended to be curved.",
-          "fr": "Les épées mameloukes étaient généralement courbées, à la différence des épées jinetas nasrides.",
-          "es": "Las espadas mamelucas solían ser curvadas, diferentes a las espadas jinetas nazaríes."
+          "ar": "هذا الدرع  من الزرد سيحمي جسم الجندي من ضربات  السيوف.",
+          "en": "This coat of mail would protect the soldier’s body from sword blows.",
+          "fr": "La cotte de maille protégeait le corps des soldats du tranchant de l’épée.",
+          "es": "La cota de mallas protegía al cuerpo del soldado de cortes con la espada."
         },
         "url": null
       },
@@ -265,20 +277,6 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/5afb9d0a-a173-5509-83ce-e5ce7f4da179"
       },
       {
-        "id": "f30819fe-fb4c-5ec9-a552-17d8231b324a",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:37",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "هذا الدرع  من الزرد سيحمي جسم الجندي من ضربات  السيوف.",
-          "en": "This coat of mail would protect the soldier’s body from sword blows.",
-          "fr": "La cotte de maille protégeait le corps des soldats du tranchant de l’épée.",
-          "es": "La cota de mallas protegía al cuerpo del soldado de cortes con la espada."
-        },
-        "url": null
-      },
-      {
         "id": "bfab383a-8a92-580d-828e-595be606bc38",
         "type": "object",
         "backward_compatibility": "mwnf3:objects:ISL:uk:Mus01:19",
@@ -299,6 +297,20 @@
         "country_id": "gbr",
         "image": "https://inventory.metanull.eu/pub/742799bb-fdc4-560a-a510-1c3822fdf40d.jpg",
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/bfab383a-8a92-580d-828e-595be606bc38"
+      },
+      {
+        "id": "42a95db0-705d-5ebb-926f-d8bab4c95c82",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:eg:Mus01:7",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "على خلاف سيوف الفرسان  في فترة دولة بني نصر  فإن السيوف المملوكية كانت منحنية.",
+          "en": "Unlike Nasrid *jineta* swords, Mamluk swords tended to be curved.",
+          "fr": "Les épées mameloukes étaient généralement courbées, à la différence des épées jinetas nasrides.",
+          "es": "Las espadas mamelucas solían ser curvadas, diferentes a las espadas jinetas nazaríes."
+        },
+        "url": null
       }
     ],
     "gallery_references": [
@@ -311,7 +323,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/ed60638d-d98c-52c9-b631-d363eb97fb51",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -322,7 +340,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/ed60638d-d98c-52c9-b631-d363eb97fb51",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -505,7 +529,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/689d7b0e-6f46-5838-8061-a55cbfd196fc",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -646,7 +676,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/1d0bb991-65bb-5ca4-a706-534f9745fd08",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -657,7 +693,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/1d0bb991-65bb-5ca4-a706-534f9745fd08",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -738,7 +780,13 @@
         "site": "jewellery",
         "url": "https://museumwithnofrontiers.github.io/jewellery/#/",
         "item_url": "https://museumwithnofrontiers.github.io/jewellery/#/item/ea93f27b-2ec2-5723-a1f1-65b29d221852",
-        "name": "Jewellery"
+        "name": "Jewellery",
+        "names": {
+          "ar": "مجوهرات",
+          "en": "Jewellery",
+          "fr": "Bijoux",
+          "es": "Joyería"
+        }
       },
       {
         "id": "811a0bf9-c44b-5000-bc70-749a8f69ab02",
@@ -749,7 +797,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/ea93f27b-2ec2-5723-a1f1-65b29d221852",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -760,7 +814,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/ea93f27b-2ec2-5723-a1f1-65b29d221852",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -843,7 +903,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/9759fb2e-169a-5a39-8d80-11289577854b",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -854,7 +920,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/9759fb2e-169a-5a39-8d80-11289577854b",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       },
       {
         "id": "e7ab71b7-4e32-5d7e-88bc-6dbffbaa4bb2",
@@ -865,7 +937,10 @@
         "site": "the-table-is-set",
         "url": "https://museumwithnofrontiers.github.io/the-table-is-set/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-table-is-set/#/item/9759fb2e-169a-5a39-8d80-11289577854b",
-        "name": "The Table Is Set"
+        "name": "The Table Is Set",
+        "names": {
+          "en": "The Table Is Set"
+        }
       }
     ],
     "exhibition_references": [
@@ -967,7 +1042,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/99c365eb-e061-5123-97ee-c6128fee870f",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -978,7 +1059,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/99c365eb-e061-5123-97ee-c6128fee870f",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -1096,7 +1183,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/2820044b-9046-518a-901e-821f3cb8b715",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "811a0bf9-c44b-5000-bc70-749a8f69ab02",
@@ -1107,7 +1200,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/2820044b-9046-518a-901e-821f3cb8b715",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -1118,7 +1217,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/2820044b-9046-518a-901e-821f3cb8b715",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -1219,7 +1324,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/865fb995-6617-5b7a-9f9e-71a7a96732e5",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "811a0bf9-c44b-5000-bc70-749a8f69ab02",
@@ -1230,7 +1341,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/865fb995-6617-5b7a-9f9e-71a7a96732e5",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -1241,7 +1358,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/865fb995-6617-5b7a-9f9e-71a7a96732e5",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -1352,7 +1475,13 @@
         "site": "jewellery",
         "url": "https://museumwithnofrontiers.github.io/jewellery/#/",
         "item_url": "https://museumwithnofrontiers.github.io/jewellery/#/item/5c632cff-a778-5f7b-80ee-620050c5a5a0",
-        "name": "Jewellery"
+        "name": "Jewellery",
+        "names": {
+          "ar": "مجوهرات",
+          "en": "Jewellery",
+          "fr": "Bijoux",
+          "es": "Joyería"
+        }
       },
       {
         "id": "3854e510-66bb-5f9a-a6b8-dd1193551c88",
@@ -1363,7 +1492,11 @@
         "site": "the-use-of-colours-in-art",
         "url": "https://museumwithnofrontiers.github.io/the-use-of-colours-in-art/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-use-of-colours-in-art/#/item/5c632cff-a778-5f7b-80ee-620050c5a5a0",
-        "name": "The Use of Colours in Art"
+        "name": "The Use of Colours in Art",
+        "names": {
+          "de": "Die Verwendung von Farben in der Kunst",
+          "en": "The Use of Colours in Art"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -1374,7 +1507,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/5c632cff-a778-5f7b-80ee-620050c5a5a0",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -1483,7 +1622,13 @@
         "site": "textiles",
         "url": "https://museumwithnofrontiers.github.io/textiles/#/",
         "item_url": "https://museumwithnofrontiers.github.io/textiles/#/item/18eaab56-4106-57be-8e1b-519c5c4f9546",
-        "name": "Textiles"
+        "name": "Textiles",
+        "names": {
+          "ar": "أقمشة",
+          "en": "Textiles",
+          "fr": "Textiles",
+          "es": "Textiles"
+        }
       },
       {
         "id": "4716e71f-dab6-558c-a08e-b28114a24fff",
@@ -1494,7 +1639,13 @@
         "site": "leatherworks",
         "url": "https://museumwithnofrontiers.github.io/leatherworks/#/",
         "item_url": "https://museumwithnofrontiers.github.io/leatherworks/#/item/18eaab56-4106-57be-8e1b-519c5c4f9546",
-        "name": "Leatherwork"
+        "name": "Leatherwork",
+        "names": {
+          "ar": "أعمال جلدية",
+          "en": "Leatherwork",
+          "fr": "Maroquinerie",
+          "es": "Marroquinería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -1505,7 +1656,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/18eaab56-4106-57be-8e1b-519c5c4f9546",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -1658,7 +1815,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/34093957-9215-5f74-8896-55c092200e01",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -1669,7 +1832,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/34093957-9215-5f74-8896-55c092200e01",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -1769,7 +1938,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/bbad2081-7784-53a4-806b-ff1932fc5849",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -1780,7 +1955,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/bbad2081-7784-53a4-806b-ff1932fc5849",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -1791,7 +1972,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/bbad2081-7784-53a4-806b-ff1932fc5849",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -1872,7 +2059,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/c2a299db-8a3b-54b1-a698-fc2c5173928e",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -1883,7 +2076,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/c2a299db-8a3b-54b1-a698-fc2c5173928e",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -1894,7 +2093,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/c2a299db-8a3b-54b1-a698-fc2c5173928e",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -1961,7 +2166,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/1a6fd108-7bb7-5e52-b70a-6d8c81c37f18",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -2041,7 +2252,13 @@
         "site": "textiles",
         "url": "https://museumwithnofrontiers.github.io/textiles/#/",
         "item_url": "https://museumwithnofrontiers.github.io/textiles/#/item/0e006c19-7de8-5aa1-b346-0a40a7dbcbd8",
-        "name": "Textiles"
+        "name": "Textiles",
+        "names": {
+          "ar": "أقمشة",
+          "en": "Textiles",
+          "fr": "Textiles",
+          "es": "Textiles"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -2052,7 +2269,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/0e006c19-7de8-5aa1-b346-0a40a7dbcbd8",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -2118,7 +2341,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/c57df15d-93f3-5f9e-bece-295781bfd341",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -2197,7 +2426,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/f6368799-2300-59bb-921c-1730621f5530",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -2208,7 +2443,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/f6368799-2300-59bb-921c-1730621f5530",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -2219,7 +2460,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/f6368799-2300-59bb-921c-1730621f5530",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -2289,7 +2536,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/8b7e80b3-625e-596c-a8d5-9f93e1bdc94b",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -2300,7 +2553,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/8b7e80b3-625e-596c-a8d5-9f93e1bdc94b",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -2383,7 +2642,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/8ca42471-fa97-56f9-94ac-a3f4088b69ff",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -2394,7 +2659,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/8ca42471-fa97-56f9-94ac-a3f4088b69ff",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -2565,7 +2836,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/87839162-d295-566b-8702-37a9e59ccbec",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -2636,7 +2913,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/aaef1d8a-bfc0-52ec-a6fc-9e01b30cc9d4",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -2647,7 +2930,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/aaef1d8a-bfc0-52ec-a6fc-9e01b30cc9d4",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -2714,7 +3003,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/0c19f7d6-2610-589f-a3df-5820477d393a",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -2797,50 +3092,6 @@
     "media": [],
     "related_items": [
       {
-        "id": "18c15448-b023-55e4-944b-b20b8f98eb2e",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:7",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "من الممكن أن هذه الطبقات من الدرع قد صنعت في دمشق و تم ارتداؤها من قبل الجنود في القلعة.",
-          "en": "It is possible that these coats of armour were made in Damascus and worn by soldiers in the Citadel.",
-          "fr": "Il est possible que cette cotte de maille ait été fabriquée à Damas et portée par des soldats dans la citadelle.",
-          "es": "Es posible que estas cotas de malla fueran elaboradas en Damasco y que los soldados las llevaran en la ciudadela."
-        },
-        "names": {
-          "ar": "قلعة دمشق.",
-          "en": "Damascus Citadel",
-          "fr": "Citadelle de Damas.",
-          "es": "Ciudadela de Damasco."
-        },
-        "country_id": "syr",
-        "image": "https://inventory.metanull.eu/pub/a6c8d2dd-67db-571e-a0bf-9b1f90bafc95.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/18c15448-b023-55e4-944b-b20b8f98eb2e"
-      },
-      {
-        "id": "4a45199e-3af5-504d-9932-a1e4ed67dc93",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:eg:Mus01:12",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "ليس فقط الدرع و لكن أيضا الأقمشة القطنية كانت تزين بألقاب مملوكية خلال هذه الفترة.",
-          "en": "Not only armour, but also cotton textiles were decorated with Mamluk titles during this period.",
-          "fr": "Non seulement les armures mais aussi les étoffes de coton étaient décorées de titres mamelouks durant cette période.",
-          "es": "No solo la armadura, también los tejidos de algodón fueron decorados con títulos mamelucos durante este periodo."
-        },
-        "names": {
-          "ar": "قطعة من نسيج القطن المطبوع.",
-          "en": "Printed cotton textile fragment.",
-          "fr": "Fragment de tissu en coton imprimé.",
-          "es": "Fragmento de tejido de algodón estampado."
-        },
-        "country_id": "egy",
-        "image": "https://inventory.metanull.eu/pub/8ea32d6d-f50d-59f1-9ce1-63cd0ff86aeb.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4a45199e-3af5-504d-9932-a1e4ed67dc93"
-      },
-      {
         "id": "54e4dfd7-48fc-5972-94f5-cea81c315201",
         "type": "object",
         "backward_compatibility": "mwnf3:objects:ISL:it:Mus01:1",
@@ -2864,36 +3115,26 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/54e4dfd7-48fc-5972-94f5-cea81c315201"
       },
       {
-        "id": "d5394661-4645-57e7-b329-fa21ef1c08fd",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01:25",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {},
-        "url": null
-      },
-      {
-        "id": "869b86b6-4148-5cb5-9768-3fc1fa05ffdb",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:tr:Mus01:10",
+        "id": "18c15448-b023-55e4-944b-b20b8f98eb2e",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:7",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {
-          "ar": "بالرغم من أن هذا الجزء من الحجر المنحوت ذو النقش البارز  ينتمي لقلعة في كونيا فإنه ما يزال يعطي صورة جيدة لمقاتلين مدرعين / يرتدون الدروع.",
-          "en": "Although this stone-carved relief belonged to a citadel in Konya, it is still a good visual depiction of armoured warriors.",
-          "fr": "Bien que ce relief sculpté sur pierre ait appartenu à la citadelle de Konya, c’est encore une bonne description des guerriers en armure.",
-          "es": "Aunque este relieve tallado en piedra pertenecía a la ciudadela de Konya, sigue siendo una buena representación visual de los guerreros armados."
+          "ar": "من الممكن أن هذه الطبقات من الدرع قد صنعت في دمشق و تم ارتداؤها من قبل الجنود في القلعة.",
+          "en": "It is possible that these coats of armour were made in Damascus and worn by soldiers in the Citadel.",
+          "fr": "Il est possible que cette cotte de maille ait été fabriquée à Damas et portée par des soldats dans la citadelle.",
+          "es": "Es posible que estas cotas de malla fueran elaboradas en Damasco y que los soldados las llevaran en la ciudadela."
         },
         "names": {
-          "ar": "منحوتة محارب.",
-          "en": "Warrior relief.",
-          "fr": "Bas-relief aux guerriers.",
-          "es": "Relieve de guerreros.",
-          "tr": "Savaşçı Kabartması."
+          "ar": "قلعة دمشق.",
+          "en": "Damascus Citadel",
+          "fr": "Citadelle de Damas.",
+          "es": "Ciudadela de Damasco."
         },
-        "country_id": "tur",
-        "image": "https://inventory.metanull.eu/pub/aa1eaf9d-9ef5-53e3-8384-f64f30e02009.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/869b86b6-4148-5cb5-9768-3fc1fa05ffdb"
+        "country_id": "syr",
+        "image": "https://inventory.metanull.eu/pub/a6c8d2dd-67db-571e-a0bf-9b1f90bafc95.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/18c15448-b023-55e4-944b-b20b8f98eb2e"
       },
       {
         "id": "bfab383a-8a92-580d-828e-595be606bc38",
@@ -2918,6 +3159,37 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/bfab383a-8a92-580d-828e-595be606bc38"
       },
       {
+        "id": "4a45199e-3af5-504d-9932-a1e4ed67dc93",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:eg:Mus01:12",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "ليس فقط الدرع و لكن أيضا الأقمشة القطنية كانت تزين بألقاب مملوكية خلال هذه الفترة.",
+          "en": "Not only armour, but also cotton textiles were decorated with Mamluk titles during this period.",
+          "fr": "Non seulement les armures mais aussi les étoffes de coton étaient décorées de titres mamelouks durant cette période.",
+          "es": "No solo la armadura, también los tejidos de algodón fueron decorados con títulos mamelucos durante este periodo."
+        },
+        "names": {
+          "ar": "قطعة من نسيج القطن المطبوع.",
+          "en": "Printed cotton textile fragment.",
+          "fr": "Fragment de tissu en coton imprimé.",
+          "es": "Fragmento de tejido de algodón estampado."
+        },
+        "country_id": "egy",
+        "image": "https://inventory.metanull.eu/pub/8ea32d6d-f50d-59f1-9ce1-63cd0ff86aeb.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4a45199e-3af5-504d-9932-a1e4ed67dc93"
+      },
+      {
+        "id": "d5394661-4645-57e7-b329-fa21ef1c08fd",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01:25",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {},
+        "url": null
+      },
+      {
         "id": "dd44c4b3-03fc-5979-8e45-d6162ea57c5a",
         "type": "object",
         "backward_compatibility": "mwnf3:objects:ISL:uk:Mus04:6",
@@ -2930,6 +3202,29 @@
           "es": "Mientras que guerreros árabes y turcos estaban entrenados en el uso de cualquier tipo de espada, especialmente las curvas, los cruzados luchaban con espadas rectas."
         },
         "url": null
+      },
+      {
+        "id": "869b86b6-4148-5cb5-9768-3fc1fa05ffdb",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:tr:Mus01:10",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "بالرغم من أن هذا الجزء من الحجر المنحوت ذو النقش البارز  ينتمي لقلعة في كونيا فإنه ما يزال يعطي صورة جيدة لمقاتلين مدرعين / يرتدون الدروع.",
+          "en": "Although this stone-carved relief belonged to a citadel in Konya, it is still a good visual depiction of armoured warriors.",
+          "fr": "Bien que ce relief sculpté sur pierre ait appartenu à la citadelle de Konya, c’est encore une bonne description des guerriers en armure.",
+          "es": "Aunque este relieve tallado en piedra pertenecía a la ciudadela de Konya, sigue siendo una buena representación visual de los guerreros armados."
+        },
+        "names": {
+          "ar": "منحوتة محارب.",
+          "en": "Warrior relief.",
+          "fr": "Bas-relief aux guerriers.",
+          "es": "Relieve de guerreros.",
+          "tr": "Savaşçı Kabartması."
+        },
+        "country_id": "tur",
+        "image": "https://inventory.metanull.eu/pub/aa1eaf9d-9ef5-53e3-8384-f64f30e02009.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/869b86b6-4148-5cb5-9768-3fc1fa05ffdb"
       }
     ],
     "gallery_references": [
@@ -2942,7 +3237,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/f30819fe-fb4c-5ec9-a552-17d8231b324a",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -2953,7 +3254,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/f30819fe-fb4c-5ec9-a552-17d8231b324a",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -2964,7 +3271,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/f30819fe-fb4c-5ec9-a552-17d8231b324a",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [
@@ -3081,7 +3394,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/e903b036-cf17-5703-8d28-f9c9700f9acc",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -3092,7 +3411,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/e903b036-cf17-5703-8d28-f9c9700f9acc",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -3163,7 +3488,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/f918b78f-57d9-5c0d-a75f-075ce7156c35",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -3174,7 +3505,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/f918b78f-57d9-5c0d-a75f-075ce7156c35",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -3279,7 +3616,10 @@
         "site": "precious-stones",
         "url": "https://museumwithnofrontiers.github.io/precious-stones/#/",
         "item_url": "https://museumwithnofrontiers.github.io/precious-stones/#/item/859283ff-dbce-5eca-aab7-fe1bee0640a1",
-        "name": "Precious Stones"
+        "name": "Precious Stones",
+        "names": {
+          "en": "Precious Stones"
+        }
       },
       {
         "id": "811a0bf9-c44b-5000-bc70-749a8f69ab02",
@@ -3290,7 +3630,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/859283ff-dbce-5eca-aab7-fe1bee0640a1",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -3301,7 +3647,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/859283ff-dbce-5eca-aab7-fe1bee0640a1",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -3376,7 +3728,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/ae6f6ec4-691b-5669-b111-72db8f48362c",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -3387,7 +3745,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/ae6f6ec4-691b-5669-b111-72db8f48362c",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -3398,7 +3762,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/ae6f6ec4-691b-5669-b111-72db8f48362c",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -3492,7 +3862,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/b458b662-ea31-5d70-aeae-7c9d3510d350",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -3503,7 +3879,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/b458b662-ea31-5d70-aeae-7c9d3510d350",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -3589,7 +3971,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/663338db-5ffa-529f-908c-a0f453f898ea",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "811a0bf9-c44b-5000-bc70-749a8f69ab02",
@@ -3600,7 +3988,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/663338db-5ffa-529f-908c-a0f453f898ea",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -3611,7 +4005,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/663338db-5ffa-529f-908c-a0f453f898ea",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -3680,7 +4080,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/18e02623-b9ad-5163-8ba9-d958a15a6f01",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "811a0bf9-c44b-5000-bc70-749a8f69ab02",
@@ -3691,7 +4097,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/18e02623-b9ad-5163-8ba9-d958a15a6f01",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -3702,7 +4114,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/18e02623-b9ad-5163-8ba9-d958a15a6f01",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       },
       {
         "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
@@ -3713,7 +4131,10 @@
         "site": "the-hijaz-railway",
         "url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/item/18e02623-b9ad-5163-8ba9-d958a15a6f01",
-        "name": "The Hijaz Railway"
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       }
     ],
     "exhibition_references": [
@@ -3857,7 +4278,10 @@
         "site": "precious-stones",
         "url": "https://museumwithnofrontiers.github.io/precious-stones/#/",
         "item_url": "https://museumwithnofrontiers.github.io/precious-stones/#/item/9f6f6d17-a330-58b4-8043-735c770a690a",
-        "name": "Precious Stones"
+        "name": "Precious Stones",
+        "names": {
+          "en": "Precious Stones"
+        }
       },
       {
         "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
@@ -3868,7 +4292,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/9f6f6d17-a330-58b4-8043-735c770a690a",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -3879,7 +4309,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/9f6f6d17-a330-58b4-8043-735c770a690a",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -3890,7 +4326,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/9f6f6d17-a330-58b4-8043-735c770a690a",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -4021,7 +4463,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/53b64031-daec-570d-8bd3-6cd325cad7a9",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -4032,7 +4480,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/53b64031-daec-570d-8bd3-6cd325cad7a9",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       },
       {
         "id": "f08b46b3-1d48-51a9-ab26-616b903fd6ea",
@@ -4043,7 +4497,13 @@
         "site": "ivory",
         "url": "https://museumwithnofrontiers.github.io/ivory/#/",
         "item_url": "https://museumwithnofrontiers.github.io/ivory/#/item/53b64031-daec-570d-8bd3-6cd325cad7a9",
-        "name": "Ivory"
+        "name": "Ivory",
+        "names": {
+          "ar": "عاج",
+          "en": "Ivory",
+          "fr": "Ivoire",
+          "es": "Marfil"
+        }
       }
     ],
     "exhibition_references": [],
@@ -4132,7 +4592,10 @@
         "site": "precious-stones",
         "url": "https://museumwithnofrontiers.github.io/precious-stones/#/",
         "item_url": "https://museumwithnofrontiers.github.io/precious-stones/#/item/9acacc6d-17be-5ff9-92a2-a820a66feee1",
-        "name": "Precious Stones"
+        "name": "Precious Stones",
+        "names": {
+          "en": "Precious Stones"
+        }
       },
       {
         "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
@@ -4143,7 +4606,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/9acacc6d-17be-5ff9-92a2-a820a66feee1",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "811a0bf9-c44b-5000-bc70-749a8f69ab02",
@@ -4154,7 +4623,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/9acacc6d-17be-5ff9-92a2-a820a66feee1",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -4165,7 +4640,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/9acacc6d-17be-5ff9-92a2-a820a66feee1",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -4275,28 +4756,6 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/1a58458a-01e5-5ba9-8601-e299f739c320"
       },
       {
-        "id": "ce44f778-9091-5698-8d43-0e6b3026e21a",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:uk:Mus02:40",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "جرة من  طراز   بابا نقاش أو أبراهام الكوتيهي المتطور.",
-          "en": "A jar in the mature Baba Nakkash or ‘Abraham of Kütahya’ style.",
-          "fr": "Jarre dans le style Baba Nakkash ou “Abraham de Kütahya” à sa maturité.",
-          "es": "Un jarrón en el estilo maduro Baba Nakkash o ‘Abraham de Kütahya’."
-        },
-        "names": {
-          "ar": "جرة.",
-          "en": "Jar.",
-          "fr": "Jarre.",
-          "es": "Jarrón"
-        },
-        "country_id": "gbr",
-        "image": "https://inventory.metanull.eu/pub/89e88f40-51dc-5843-b681-64418bce8afd.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/ce44f778-9091-5698-8d43-0e6b3026e21a"
-      },
-      {
         "id": "68f83415-d094-590c-bdae-7ff58905192e",
         "type": "object",
         "backward_compatibility": "mwnf3:objects:ISL:uk:Mus02:44",
@@ -4339,6 +4798,28 @@
         "country_id": "gbr",
         "image": "https://inventory.metanull.eu/pub/3eee6097-d14b-54a8-8df9-ad92ed0a732c.jpg",
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/d8e83cc2-fed3-5eb6-acf4-5914da8fc9a0"
+      },
+      {
+        "id": "ce44f778-9091-5698-8d43-0e6b3026e21a",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:uk:Mus02:40",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "جرة من  طراز   بابا نقاش أو أبراهام الكوتيهي المتطور.",
+          "en": "A jar in the mature Baba Nakkash or ‘Abraham of Kütahya’ style.",
+          "fr": "Jarre dans le style Baba Nakkash ou “Abraham de Kütahya” à sa maturité.",
+          "es": "Un jarrón en el estilo maduro Baba Nakkash o ‘Abraham de Kütahya’."
+        },
+        "names": {
+          "ar": "جرة.",
+          "en": "Jar.",
+          "fr": "Jarre.",
+          "es": "Jarrón"
+        },
+        "country_id": "gbr",
+        "image": "https://inventory.metanull.eu/pub/89e88f40-51dc-5843-b681-64418bce8afd.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/ce44f778-9091-5698-8d43-0e6b3026e21a"
       }
     ],
     "gallery_references": [
@@ -4351,7 +4832,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/6d67dd68-9a25-5aff-9ff7-90c6c6b016bb",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       },
       {
         "id": "f08b46b3-1d48-51a9-ab26-616b903fd6ea",
@@ -4362,7 +4849,13 @@
         "site": "ivory",
         "url": "https://museumwithnofrontiers.github.io/ivory/#/",
         "item_url": "https://museumwithnofrontiers.github.io/ivory/#/item/6d67dd68-9a25-5aff-9ff7-90c6c6b016bb",
-        "name": "Ivory"
+        "name": "Ivory",
+        "names": {
+          "ar": "عاج",
+          "en": "Ivory",
+          "fr": "Ivoire",
+          "es": "Marfil"
+        }
       }
     ],
     "exhibition_references": [],
@@ -4432,7 +4925,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/edf3df89-1b5b-56bb-bbe1-38af5be2d483",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -4533,7 +5032,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/ba422441-e1c1-5256-9187-632e779470fd",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -4544,7 +5049,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/ba422441-e1c1-5256-9187-632e779470fd",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -4623,7 +5134,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/0f137923-bf0e-59e9-aa6b-2af58599a73c",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "811a0bf9-c44b-5000-bc70-749a8f69ab02",
@@ -4634,7 +5151,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/0f137923-bf0e-59e9-aa6b-2af58599a73c",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -4645,7 +5168,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/0f137923-bf0e-59e9-aa6b-2af58599a73c",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -4715,7 +5244,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/5747fe8d-4ab0-565c-9e90-6e797f311e64",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -4726,7 +5261,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/5747fe8d-4ab0-565c-9e90-6e797f311e64",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -4809,6 +5350,20 @@
     "media": [],
     "related_items": [
       {
+        "id": "6d67dd68-9a25-5aff-9ff7-90c6c6b016bb",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:uk:Mus02:50",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "صُنع مقبض الخنجر من العاج كما نُقش عليه زخارف ورقية.",
+          "en": "This dagger handle is also made of ivory with carved foliar decoration.",
+          "fr": "Ce manche de dague est aussi en ivoire sculpté de motifs d’arabesques.",
+          "es": "El mango de esta daga también está elaborado en marfil tallado con decoración de hojas."
+        },
+        "url": null
+      },
+      {
         "id": "48d6d059-d57f-523e-9607-450c25bfbe55",
         "type": "monument",
         "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:6",
@@ -4853,27 +5408,24 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4cec7fd2-9c51-5d92-b223-cc2c061e7fc9"
       },
       {
-        "id": "6a941060-b4c9-5204-b96a-79362d7da4b7",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:pt:Mon01:17",
+        "id": "20a5b8ea-ca93-57ec-988d-ddcba1b332c4",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:se:Mus01_A:30",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {
-          "ar": "تمّ اعتبار الخنجر أداة تنفيذ داخل القصر.",
-          "en": "The daggerwould have been used as an implement used in a palace.",
-          "fr": "La dague pouvait être utilisée comme accessoire dans un palais.",
-          "es": "Se podría haber utilizado la daga como una herramienta en el palacio."
+          "ar": "صُنع القرن أيضًا من العاج ومُزين بزخارف حيوانية.",
+          "en": "This signal horn is also made of ivory with carved animal decoration."
         },
         "names": {
-          "ar": "قصر البلدية.",
-          "en": "Palácio da Vila (Town Palace).",
-          "fr": "Palais de la Ville.",
-          "pt": "Palácio da Vila.",
-          "es": "Palacio de la Villa."
+          "ar": "بوق عاجي.",
+          "en": "Oliphant.",
+          "fr": "Olifant",
+          "es": "Olifante."
         },
-        "country_id": "prt",
-        "image": "https://inventory.metanull.eu/pub/3aeddadf-6b47-5661-b20c-b3fe03c8ebd3.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/6a941060-b4c9-5204-b96a-79362d7da4b7"
+        "country_id": "swe",
+        "image": "https://inventory.metanull.eu/pub/b2d47b82-5aec-5cc6-ac48-b1325f6ec6c8.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/20a5b8ea-ca93-57ec-988d-ddcba1b332c4"
       },
       {
         "id": "35c60438-89ff-5b34-8858-5e6c89c40fa9",
@@ -4922,24 +5474,27 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/be324a5a-63a0-50d4-ac98-af5bb7d7c6f1"
       },
       {
-        "id": "20a5b8ea-ca93-57ec-988d-ddcba1b332c4",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:se:Mus01_A:30",
+        "id": "6a941060-b4c9-5204-b96a-79362d7da4b7",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:pt:Mon01:17",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {
-          "ar": "صُنع القرن أيضًا من العاج ومُزين بزخارف حيوانية.",
-          "en": "This signal horn is also made of ivory with carved animal decoration."
+          "ar": "تمّ اعتبار الخنجر أداة تنفيذ داخل القصر.",
+          "en": "The daggerwould have been used as an implement used in a palace.",
+          "fr": "La dague pouvait être utilisée comme accessoire dans un palais.",
+          "es": "Se podría haber utilizado la daga como una herramienta en el palacio."
         },
         "names": {
-          "ar": "بوق عاجي.",
-          "en": "Oliphant.",
-          "fr": "Olifant",
-          "es": "Olifante."
+          "ar": "قصر البلدية.",
+          "en": "Palácio da Vila (Town Palace).",
+          "fr": "Palais de la Ville.",
+          "pt": "Palácio da Vila.",
+          "es": "Palacio de la Villa."
         },
-        "country_id": "swe",
-        "image": "https://inventory.metanull.eu/pub/b2d47b82-5aec-5cc6-ac48-b1325f6ec6c8.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/20a5b8ea-ca93-57ec-988d-ddcba1b332c4"
+        "country_id": "prt",
+        "image": "https://inventory.metanull.eu/pub/3aeddadf-6b47-5661-b20c-b3fe03c8ebd3.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/6a941060-b4c9-5204-b96a-79362d7da4b7"
       },
       {
         "id": "d3e97cb9-b719-5030-a1ad-fcf4a66357e9",
@@ -4962,20 +5517,6 @@
         "country_id": "gbr",
         "image": "https://inventory.metanull.eu/pub/8f7ecdd9-669b-5390-857f-f58094d25394.jpg",
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/d3e97cb9-b719-5030-a1ad-fcf4a66357e9"
-      },
-      {
-        "id": "6d67dd68-9a25-5aff-9ff7-90c6c6b016bb",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:uk:Mus02:50",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "صُنع مقبض الخنجر من العاج كما نُقش عليه زخارف ورقية.",
-          "en": "This dagger handle is also made of ivory with carved foliar decoration.",
-          "fr": "Ce manche de dague est aussi en ivoire sculpté de motifs d’arabesques.",
-          "es": "El mango de esta daga también está elaborado en marfil tallado con decoración de hojas."
-        },
-        "url": null
       }
     ],
     "gallery_references": [
@@ -4988,7 +5529,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/84046e76-f5c4-58c1-bb91-359397489ded",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       },
       {
         "id": "f08b46b3-1d48-51a9-ab26-616b903fd6ea",
@@ -4999,7 +5546,13 @@
         "site": "ivory",
         "url": "https://museumwithnofrontiers.github.io/ivory/#/",
         "item_url": "https://museumwithnofrontiers.github.io/ivory/#/item/84046e76-f5c4-58c1-bb91-359397489ded",
-        "name": "Ivory"
+        "name": "Ivory",
+        "names": {
+          "ar": "عاج",
+          "en": "Ivory",
+          "fr": "Ivoire",
+          "es": "Marfil"
+        }
       },
       {
         "id": "f38a24de-240c-5463-b14d-e1a5f826b32d",
@@ -5010,7 +5563,13 @@
         "site": "archaeology",
         "url": "https://museumwithnofrontiers.github.io/archaeology/#/",
         "item_url": "https://museumwithnofrontiers.github.io/archaeology/#/item/84046e76-f5c4-58c1-bb91-359397489ded",
-        "name": "Archaeological Objects"
+        "name": "Archaeological Objects",
+        "names": {
+          "ar": "قطع أثرية",
+          "en": "Archaeological Objects",
+          "fr": "Objets archéologiques",
+          "es": "Objetos arqueológicos"
+        }
       }
     ],
     "exhibition_references": [
@@ -5124,7 +5683,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/763ee7df-878c-58a5-84f4-122b7dc9a7e0",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -5135,7 +5700,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/763ee7df-878c-58a5-84f4-122b7dc9a7e0",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -5229,27 +5800,26 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/991bde22-6f40-5b6e-800e-44dfdaba422f"
       },
       {
-        "id": "1827812f-0a48-5de9-bfcc-5cfe03ea614e",
+        "id": "7c0195e7-2d2e-5fd8-8028-c0ea0b0ec554",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:de:Mus01:45",
+        "backward_compatibility": "mwnf3:objects:ISL:es:Mus01:24",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {
-          "ar": "تاج من الفترة النصرية، مصنوع من الذهب الخالص المرصع بالجواهر ، على غرار اللجام.",
-          "en": "A Nasrid diadem, or headdress, made of gold filigree inlaid with jewels, similar to the bridle.",
-          "fr": "Diadème ou parure de tête nasride en filigrane d’or avec incrustations de joyaux, similaire à la bride.",
-          "es": "Una diadema nazarí, o tocado, hecho filigrana de oro incrustada con joyas, similar a la brida."
+          "ar": "سوار من الذهب ، أيضًا من مملكة النصريين في غرناطة.",
+          "en": "A gold bracelet, also from the Nasrid kingdom of Granada",
+          "fr": "Bracelet en or provenant également du royaume nasride de Grenade.",
+          "es": "Un brazalete de oro que también proviene del reino nazarí de Granada."
         },
         "names": {
-          "ar": "جزء من إكليل.",
-          "de": "Teil eines Diadems.",
-          "en": "Part of a diadem.",
-          "fr": "Fragment de diadème.",
-          "es": "Fragmento de diadema."
+          "ar": "دَمْليج / دُملُج.",
+          "en": "Bracelet.",
+          "fr": "Bracelet.",
+          "es": "Brazalete"
         },
-        "country_id": "deu",
-        "image": "https://inventory.metanull.eu/pub/09f1370b-f44e-5c2b-a617-842b3ee09801.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/1827812f-0a48-5de9-bfcc-5cfe03ea614e"
+        "country_id": "esp",
+        "image": "https://inventory.metanull.eu/pub/5bfe29de-e37b-5390-b389-134ddf0a936e.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/7c0195e7-2d2e-5fd8-8028-c0ea0b0ec554"
       },
       {
         "id": "f236115b-5fdc-5ac3-84a8-5261cf0359fb",
@@ -5296,26 +5866,27 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/dbac428e-60fa-534a-a05b-62093f37af08"
       },
       {
-        "id": "7c0195e7-2d2e-5fd8-8028-c0ea0b0ec554",
+        "id": "1827812f-0a48-5de9-bfcc-5cfe03ea614e",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:es:Mus01:24",
+        "backward_compatibility": "mwnf3:objects:ISL:de:Mus01:45",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {
-          "ar": "سوار من الذهب ، أيضًا من مملكة النصريين في غرناطة.",
-          "en": "A gold bracelet, also from the Nasrid kingdom of Granada",
-          "fr": "Bracelet en or provenant également du royaume nasride de Grenade.",
-          "es": "Un brazalete de oro que también proviene del reino nazarí de Granada."
+          "ar": "تاج من الفترة النصرية، مصنوع من الذهب الخالص المرصع بالجواهر ، على غرار اللجام.",
+          "en": "A Nasrid diadem, or headdress, made of gold filigree inlaid with jewels, similar to the bridle.",
+          "fr": "Diadème ou parure de tête nasride en filigrane d’or avec incrustations de joyaux, similaire à la bride.",
+          "es": "Una diadema nazarí, o tocado, hecho filigrana de oro incrustada con joyas, similar a la brida."
         },
         "names": {
-          "ar": "دَمْليج / دُملُج.",
-          "en": "Bracelet.",
-          "fr": "Bracelet.",
-          "es": "Brazalete"
+          "ar": "جزء من إكليل.",
+          "de": "Teil eines Diadems.",
+          "en": "Part of a diadem.",
+          "fr": "Fragment de diadème.",
+          "es": "Fragmento de diadema."
         },
-        "country_id": "esp",
-        "image": "https://inventory.metanull.eu/pub/5bfe29de-e37b-5390-b389-134ddf0a936e.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/7c0195e7-2d2e-5fd8-8028-c0ea0b0ec554"
+        "country_id": "deu",
+        "image": "https://inventory.metanull.eu/pub/09f1370b-f44e-5c2b-a617-842b3ee09801.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/1827812f-0a48-5de9-bfcc-5cfe03ea614e"
       }
     ],
     "gallery_references": [
@@ -5328,7 +5899,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/3a110f14-cb1d-5cf4-bcbf-686eae047043",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -5339,7 +5916,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/3a110f14-cb1d-5cf4-bcbf-686eae047043",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -5547,7 +6130,13 @@
         "site": "leatherworks",
         "url": "https://museumwithnofrontiers.github.io/leatherworks/#/",
         "item_url": "https://museumwithnofrontiers.github.io/leatherworks/#/item/e3f7d3b9-509a-5b0d-8591-95270af03e15",
-        "name": "Leatherwork"
+        "name": "Leatherwork",
+        "names": {
+          "ar": "أعمال جلدية",
+          "en": "Leatherwork",
+          "fr": "Maroquinerie",
+          "es": "Marroquinería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -5558,7 +6147,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/e3f7d3b9-509a-5b0d-8591-95270af03e15",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -5737,7 +6332,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/e3fc7f55-24ff-5ca4-8a56-d8b023b2d740",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -5748,7 +6349,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/e3fc7f55-24ff-5ca4-8a56-d8b023b2d740",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -5885,7 +6492,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/582735bb-91b8-5a1b-b50e-a4d74176b7d7",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -5896,7 +6509,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/582735bb-91b8-5a1b-b50e-a4d74176b7d7",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -5974,7 +6593,13 @@
         "site": "leatherworks",
         "url": "https://museumwithnofrontiers.github.io/leatherworks/#/",
         "item_url": "https://museumwithnofrontiers.github.io/leatherworks/#/item/15311622-4522-596a-a0dc-620f3b4687fe",
-        "name": "Leatherwork"
+        "name": "Leatherwork",
+        "names": {
+          "ar": "أعمال جلدية",
+          "en": "Leatherwork",
+          "fr": "Maroquinerie",
+          "es": "Marroquinería"
+        }
       },
       {
         "id": "6b8c4c9c-4762-5c85-9684-e30288082992",
@@ -5985,7 +6610,10 @@
         "site": "precious-stones",
         "url": "https://museumwithnofrontiers.github.io/precious-stones/#/",
         "item_url": "https://museumwithnofrontiers.github.io/precious-stones/#/item/15311622-4522-596a-a0dc-620f3b4687fe",
-        "name": "Precious Stones"
+        "name": "Precious Stones",
+        "names": {
+          "en": "Precious Stones"
+        }
       },
       {
         "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
@@ -5996,7 +6624,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/15311622-4522-596a-a0dc-620f3b4687fe",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -6007,7 +6641,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/15311622-4522-596a-a0dc-620f3b4687fe",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -6076,7 +6716,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/59c2a789-38b6-526c-8c2e-10450f77128f",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -6087,7 +6733,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/59c2a789-38b6-526c-8c2e-10450f77128f",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -6248,7 +6900,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/5b111959-0e06-5d73-9d98-5177f4d07663",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -6259,7 +6917,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/5b111959-0e06-5d73-9d98-5177f4d07663",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -6270,7 +6934,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/5b111959-0e06-5d73-9d98-5177f4d07663",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -6336,7 +7006,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/55519584-25f8-5377-bd87-8e67cbc0dc2c",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -6347,7 +7023,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/55519584-25f8-5377-bd87-8e67cbc0dc2c",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -6464,7 +7146,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/760fa584-9cdb-54e9-a484-39638db07064",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -6475,7 +7163,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/760fa584-9cdb-54e9-a484-39638db07064",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -6540,7 +7234,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/d1dd52e7-9117-58ed-9803-87a620891cda",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -6551,7 +7251,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/d1dd52e7-9117-58ed-9803-87a620891cda",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -6647,7 +7353,13 @@
         "site": "leatherworks",
         "url": "https://museumwithnofrontiers.github.io/leatherworks/#/",
         "item_url": "https://museumwithnofrontiers.github.io/leatherworks/#/item/1eb2a94c-9bbe-50cd-9506-87b470659f68",
-        "name": "Leatherwork"
+        "name": "Leatherwork",
+        "names": {
+          "ar": "أعمال جلدية",
+          "en": "Leatherwork",
+          "fr": "Maroquinerie",
+          "es": "Marroquinería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -6658,7 +7370,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/1eb2a94c-9bbe-50cd-9506-87b470659f68",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -6735,7 +7453,13 @@
         "site": "jewellery",
         "url": "https://museumwithnofrontiers.github.io/jewellery/#/",
         "item_url": "https://museumwithnofrontiers.github.io/jewellery/#/item/78a9e1c9-8dab-57a9-9884-2e65ee67f308",
-        "name": "Jewellery"
+        "name": "Jewellery",
+        "names": {
+          "ar": "مجوهرات",
+          "en": "Jewellery",
+          "fr": "Bijoux",
+          "es": "Joyería"
+        }
       },
       {
         "id": "3854e510-66bb-5f9a-a6b8-dd1193551c88",
@@ -6746,7 +7470,11 @@
         "site": "the-use-of-colours-in-art",
         "url": "https://museumwithnofrontiers.github.io/the-use-of-colours-in-art/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-use-of-colours-in-art/#/item/78a9e1c9-8dab-57a9-9884-2e65ee67f308",
-        "name": "The Use of Colours in Art"
+        "name": "The Use of Colours in Art",
+        "names": {
+          "de": "Die Verwendung von Farben in der Kunst",
+          "en": "The Use of Colours in Art"
+        }
       },
       {
         "id": "6b8c4c9c-4762-5c85-9684-e30288082992",
@@ -6757,7 +7485,10 @@
         "site": "precious-stones",
         "url": "https://museumwithnofrontiers.github.io/precious-stones/#/",
         "item_url": "https://museumwithnofrontiers.github.io/precious-stones/#/item/78a9e1c9-8dab-57a9-9884-2e65ee67f308",
-        "name": "Precious Stones"
+        "name": "Precious Stones",
+        "names": {
+          "en": "Precious Stones"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -6768,7 +7499,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/78a9e1c9-8dab-57a9-9884-2e65ee67f308",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -6886,7 +7623,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/8ba7883e-69b4-512d-95ec-03ed8ae859d5",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -6897,7 +7640,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/8ba7883e-69b4-512d-95ec-03ed8ae859d5",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -6983,7 +7732,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/5b229743-fc47-5975-b220-b56bbbada7be",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -6994,7 +7749,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/5b229743-fc47-5975-b220-b56bbbada7be",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -7066,7 +7827,10 @@
         "site": "precious-stones",
         "url": "https://museumwithnofrontiers.github.io/precious-stones/#/",
         "item_url": "https://museumwithnofrontiers.github.io/precious-stones/#/item/4f197f6e-373b-5299-bc3c-8c7b6db1240e",
-        "name": "Precious Stones"
+        "name": "Precious Stones",
+        "names": {
+          "en": "Precious Stones"
+        }
       },
       {
         "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
@@ -7077,7 +7841,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/4f197f6e-373b-5299-bc3c-8c7b6db1240e",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "811a0bf9-c44b-5000-bc70-749a8f69ab02",
@@ -7088,7 +7858,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/4f197f6e-373b-5299-bc3c-8c7b6db1240e",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -7099,7 +7875,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/4f197f6e-373b-5299-bc3c-8c7b6db1240e",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -7228,7 +8010,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/45ccc1b2-62ae-540c-ba7c-d71565ea58c3",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "80c45a07-c4a2-5ddb-acad-8a2515210c35",
@@ -7239,7 +8027,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/45ccc1b2-62ae-540c-ba7c-d71565ea58c3",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -7250,7 +8044,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/45ccc1b2-62ae-540c-ba7c-d71565ea58c3",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -7357,7 +8157,10 @@
         "site": "precious-stones",
         "url": "https://museumwithnofrontiers.github.io/precious-stones/#/",
         "item_url": "https://museumwithnofrontiers.github.io/precious-stones/#/item/117e4311-5f29-5b99-9692-18b2ed19cd70",
-        "name": "Precious Stones"
+        "name": "Precious Stones",
+        "names": {
+          "en": "Precious Stones"
+        }
       },
       {
         "id": "811a0bf9-c44b-5000-bc70-749a8f69ab02",
@@ -7368,7 +8171,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/117e4311-5f29-5b99-9692-18b2ed19cd70",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -7379,7 +8188,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/117e4311-5f29-5b99-9692-18b2ed19cd70",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -7448,7 +8263,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/2462e2d8-8762-51dd-918c-0c13489c5218",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -7459,7 +8280,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/2462e2d8-8762-51dd-918c-0c13489c5218",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -7527,7 +8354,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/d747ca97-275a-501b-b4a0-acb9af093d12",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -7538,7 +8371,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/d747ca97-275a-501b-b4a0-acb9af093d12",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -7632,7 +8471,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/a5b2fd9b-e8df-5b2a-b618-52f1601e4e7a",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -7643,7 +8488,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/a5b2fd9b-e8df-5b2a-b618-52f1601e4e7a",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -7752,40 +8603,6 @@
     "media": [],
     "related_items": [
       {
-        "id": "23643565-2f67-5fbb-a44a-abd9cfd3771f",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:20",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {},
-        "names": {
-          "ar": "قلعة الكرك.",
-          "en": "Karak Castle.",
-          "fr": "Château de Karak.",
-          "es": "Castillo de Karak"
-        },
-        "country_id": "jor",
-        "image": "https://inventory.metanull.eu/pub/13bad7f2-f146-5e50-a727-819d5f5dc79c.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/23643565-2f67-5fbb-a44a-abd9cfd3771f"
-      },
-      {
-        "id": "5afe91bf-fea8-55d3-82ee-a8b6233aab07",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:1",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {},
-        "names": {
-          "ar": "الحرم الشريف.",
-          "en": "Haram al-Sharif (Noble Sanctuary).",
-          "fr": "Al-Haram al-Charif (le Noble Sanctuaire).",
-          "es": "Al-Haram al-Sharif (el Noble Santuario)."
-        },
-        "country_id": "pse",
-        "image": "https://inventory.metanull.eu/pub/dc9aa87c-464b-5b43-aff4-60895e4ec60f.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/5afe91bf-fea8-55d3-82ee-a8b6233aab07"
-      },
-      {
         "id": "e67f38ec-fa2d-5d97-b5a7-c6d7c6f6bd23",
         "type": "monument",
         "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:3",
@@ -7820,6 +8637,49 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/3d83888a-750e-5a9e-9d4f-9db7b89ce318"
       },
       {
+        "id": "5afe91bf-fea8-55d3-82ee-a8b6233aab07",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:1",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {},
+        "names": {
+          "ar": "الحرم الشريف.",
+          "en": "Haram al-Sharif (Noble Sanctuary).",
+          "fr": "Al-Haram al-Charif (le Noble Sanctuaire).",
+          "es": "Al-Haram al-Sharif (el Noble Santuario)."
+        },
+        "country_id": "pse",
+        "image": "https://inventory.metanull.eu/pub/dc9aa87c-464b-5b43-aff4-60895e4ec60f.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/5afe91bf-fea8-55d3-82ee-a8b6233aab07"
+      },
+      {
+        "id": "23643565-2f67-5fbb-a44a-abd9cfd3771f",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:20",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {},
+        "names": {
+          "ar": "قلعة الكرك.",
+          "en": "Karak Castle.",
+          "fr": "Château de Karak.",
+          "es": "Castillo de Karak"
+        },
+        "country_id": "jor",
+        "image": "https://inventory.metanull.eu/pub/13bad7f2-f146-5e50-a727-819d5f5dc79c.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/23643565-2f67-5fbb-a44a-abd9cfd3771f"
+      },
+      {
+        "id": "dd44c4b3-03fc-5979-8e45-d6162ea57c5a",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:uk:Mus04:6",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {},
+        "url": null
+      },
+      {
         "id": "869b86b6-4148-5cb5-9768-3fc1fa05ffdb",
         "type": "object",
         "backward_compatibility": "mwnf3:objects:ISL:tr:Mus01:10",
@@ -7836,15 +8696,6 @@
         "country_id": "tur",
         "image": "https://inventory.metanull.eu/pub/aa1eaf9d-9ef5-53e3-8384-f64f30e02009.jpg",
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/869b86b6-4148-5cb5-9768-3fc1fa05ffdb"
-      },
-      {
-        "id": "dd44c4b3-03fc-5979-8e45-d6162ea57c5a",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:uk:Mus04:6",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {},
-        "url": null
       }
     ],
     "gallery_references": [
@@ -7857,7 +8708,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/ca942ff7-606f-5ad2-bbe5-0716cf554458",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -7868,7 +8725,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/ca942ff7-606f-5ad2-bbe5-0716cf554458",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -7980,7 +8843,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/53ec6f4f-bd40-5ba2-8874-cb460c22b748",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -8090,7 +8959,13 @@
         "site": "textiles",
         "url": "https://museumwithnofrontiers.github.io/textiles/#/",
         "item_url": "https://museumwithnofrontiers.github.io/textiles/#/item/a1e1c4a1-795f-51e4-afb8-1a29468bb285",
-        "name": "Textiles"
+        "name": "Textiles",
+        "names": {
+          "ar": "أقمشة",
+          "en": "Textiles",
+          "fr": "Textiles",
+          "es": "Textiles"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -8101,7 +8976,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/a1e1c4a1-795f-51e4-afb8-1a29468bb285",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -8172,7 +9053,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/28712296-3b43-5ca3-b4e9-c6cec4c1ce1a",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -8183,7 +9070,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/28712296-3b43-5ca3-b4e9-c6cec4c1ce1a",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -8278,7 +9171,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/298f1be0-1a70-55ec-8567-86eda6c195f5",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -8289,7 +9188,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/298f1be0-1a70-55ec-8567-86eda6c195f5",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -8473,7 +9378,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/019530a6-cc5d-510e-8a02-0122394f5817",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -8484,7 +9395,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/019530a6-cc5d-510e-8a02-0122394f5817",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -8686,7 +9603,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/ea1f55bf-b075-5e73-a04a-db3e93d8bff2",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -8697,7 +9620,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/ea1f55bf-b075-5e73-a04a-db3e93d8bff2",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -8914,7 +9843,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/68fae760-47a2-58aa-986f-28473ca5d989",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -8925,7 +9860,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/68fae760-47a2-58aa-986f-28473ca5d989",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -9112,7 +10053,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/8f4f45ac-f6ac-5ff3-bfc0-d96fae01d30f",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -9123,7 +10070,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/8f4f45ac-f6ac-5ff3-bfc0-d96fae01d30f",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -9293,7 +10246,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/1df2efa8-09f6-56fe-b40d-5cff853bf496",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -9304,7 +10263,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/1df2efa8-09f6-56fe-b40d-5cff853bf496",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -9463,7 +10428,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/f12fed73-12b9-5991-a430-4273cea32560",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -9474,7 +10445,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/f12fed73-12b9-5991-a430-4273cea32560",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -9629,7 +10606,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/a22ef18b-d87e-5980-a2f7-21310eb82200",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -9640,7 +10623,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/a22ef18b-d87e-5980-a2f7-21310eb82200",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -9782,7 +10771,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/729b315c-3fb9-575e-96d9-d9e48639cd90",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -9793,7 +10788,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/729b315c-3fb9-575e-96d9-d9e48639cd90",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -9906,7 +10907,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/3d5efcb2-fd89-51e3-ac74-47777b9edbb6",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -9917,7 +10924,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/3d5efcb2-fd89-51e3-ac74-47777b9edbb6",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -10002,7 +11015,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/156506f6-1fb1-58ab-8228-704b9a0cd0f9",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -10013,7 +11032,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/156506f6-1fb1-58ab-8228-704b9a0cd0f9",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -10024,7 +11049,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/156506f6-1fb1-58ab-8228-704b9a0cd0f9",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -10100,7 +11131,13 @@
         "site": "leatherworks",
         "url": "https://museumwithnofrontiers.github.io/leatherworks/#/",
         "item_url": "https://museumwithnofrontiers.github.io/leatherworks/#/item/9487e20d-9d1a-5f88-8e17-a1dad5b04484",
-        "name": "Leatherwork"
+        "name": "Leatherwork",
+        "names": {
+          "ar": "أعمال جلدية",
+          "en": "Leatherwork",
+          "fr": "Maroquinerie",
+          "es": "Marroquinería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -10111,7 +11148,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/9487e20d-9d1a-5f88-8e17-a1dad5b04484",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -10180,7 +11223,13 @@
         "site": "textiles",
         "url": "https://museumwithnofrontiers.github.io/textiles/#/",
         "item_url": "https://museumwithnofrontiers.github.io/textiles/#/item/f6a4d871-3bbf-5f91-943b-4fb7cd618871",
-        "name": "Textiles"
+        "name": "Textiles",
+        "names": {
+          "ar": "أقمشة",
+          "en": "Textiles",
+          "fr": "Textiles",
+          "es": "Textiles"
+        }
       },
       {
         "id": "4716e71f-dab6-558c-a08e-b28114a24fff",
@@ -10191,7 +11240,13 @@
         "site": "leatherworks",
         "url": "https://museumwithnofrontiers.github.io/leatherworks/#/",
         "item_url": "https://museumwithnofrontiers.github.io/leatherworks/#/item/f6a4d871-3bbf-5f91-943b-4fb7cd618871",
-        "name": "Leatherwork"
+        "name": "Leatherwork",
+        "names": {
+          "ar": "أعمال جلدية",
+          "en": "Leatherwork",
+          "fr": "Maroquinerie",
+          "es": "Marroquinería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -10202,7 +11257,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/f6a4d871-3bbf-5f91-943b-4fb7cd618871",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -10290,6 +11351,79 @@
     "media": [],
     "related_items": [
       {
+        "id": "ed60638d-d98c-52c9-b631-d363eb97fb51",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:es:Mus01:31",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "سيف آخر مُزخرف يُستعمل كسلاح للحرب.",
+          "en": "Another decorated sword used as weapon of war.",
+          "fr": "Autre épée décorée utilisée comme arme de guerre.",
+          "es": "Otra espada decorada utilizada como arma de guerra."
+        },
+        "url": null
+      },
+      {
+        "id": "063aaf6a-d622-5969-98a6-e4a403c0034b",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:pt:Mon01:24",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "استخدم الجنود سيوف ودروع مماثلة لتلك الموجودة داخل هذا النصب الحربي والذي يعود للفترة التاريخية ذاتها.",
+          "en": "Soldiers would have used armour and swords like these at this military monument from the same historical period.",
+          "fr": "Les soldats utilisaient des armures et des épées de ce genre dans ce monument militaire de la même période historique.",
+          "es": "Es posible que los soldados hayan utilizado armaduras y espadas como las que aparecen en este monumento militar que data de mismo periodo histórico."
+        },
+        "names": {
+          "ar": "قصر الأندروال.",
+          "en": "Alandroal Castle.",
+          "fr": "Château d’Alandroal.",
+          "pt": "Castelo do Alandroal.",
+          "es": "Castillo de Alandroal"
+        },
+        "country_id": "prt",
+        "image": "https://inventory.metanull.eu/pub/3c4e5963-114e-5a2b-a3a7-a4a7910df827.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/063aaf6a-d622-5969-98a6-e4a403c0034b"
+      },
+      {
+        "id": "c0a299b6-5820-525a-a042-a0c808c72430",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:29",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "استخدم الجنود سيوف ودروع مماثلة لتلك الموجودة داخل هذا النصب الحربي والذي يعود للفترة التاريخية ذاتها.",
+          "en": "Soldiers would have used armour and swords like these at this military monument from the same historical period.",
+          "fr": "Les soldats utilisaient des armures et des épées de ce genre dans ce monument militaire de la même période historique.",
+          "es": "Es posible que los soldados hayan utilizado armaduras y espadas como las que aparecen en este monumento militar que data de mismo periodo histórico."
+        },
+        "names": {
+          "ar": "قلعة القدس.",
+          "en": "Citadel of Jerusalem.",
+          "fr": "Citadelle de Jérusalem.",
+          "es": "Ciudadela de Jerusalén."
+        },
+        "country_id": "pse",
+        "image": "https://inventory.metanull.eu/pub/8d152bdf-6ed9-525c-be50-0f0c5544b5d6.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/c0a299b6-5820-525a-a042-a0c808c72430"
+      },
+      {
+        "id": "f30819fe-fb4c-5ec9-a552-17d8231b324a",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:37",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "بذلة دروع أخرى مملوكية تمّ استخدامها خلال معركة حدثت ضمن الفترة الزمنية ذاتها.",
+          "en": "Another Mamluk coat of armour used in battle in the same period.",
+          "fr": "Autre cotte de mailles mamelouke utilisée au combat à la même époque.",
+          "es": "Otra cota de malla mameluca utilizada en la batalla durante el mismo periodo."
+        },
+        "url": null
+      },
+      {
         "id": "23643565-2f67-5fbb-a44a-abd9cfd3771f",
         "type": "monument",
         "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:20",
@@ -10334,49 +11468,40 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/8b0d0574-1a1a-5238-a67c-191bc96903cb"
       },
       {
-        "id": "c0a299b6-5820-525a-a042-a0c808c72430",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:29",
+        "id": "bfab383a-8a92-580d-828e-595be606bc38",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:uk:Mus01:19",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {
-          "ar": "استخدم الجنود سيوف ودروع مماثلة لتلك الموجودة داخل هذا النصب الحربي والذي يعود للفترة التاريخية ذاتها.",
-          "en": "Soldiers would have used armour and swords like these at this military monument from the same historical period.",
-          "fr": "Les soldats utilisaient des armures et des épées de ce genre dans ce monument militaire de la même période historique.",
-          "es": "Es posible que los soldados hayan utilizado armaduras y espadas como las que aparecen en este monumento militar que data de mismo periodo histórico."
+          "ar": "يوضح هذا المنمنم أشكالًا لدروع وسيوف.",
+          "en": "The miniature shows shields and swords.",
+          "fr": "La miniature montre des boucliers et des épées.",
+          "es": "La pintura en miniatura muestra escudos y espadas."
         },
         "names": {
-          "ar": "قلعة القدس.",
-          "en": "Citadel of Jerusalem.",
-          "fr": "Citadelle de Jérusalem.",
-          "es": "Ciudadela de Jerusalén."
+          "ar": "لوحة.",
+          "en": "Painting.",
+          "fr": "Peinture.",
+          "es": "Pintura."
         },
-        "country_id": "pse",
-        "image": "https://inventory.metanull.eu/pub/8d152bdf-6ed9-525c-be50-0f0c5544b5d6.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/c0a299b6-5820-525a-a042-a0c808c72430"
+        "country_id": "gbr",
+        "image": "https://inventory.metanull.eu/pub/742799bb-fdc4-560a-a510-1c3822fdf40d.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/bfab383a-8a92-580d-828e-595be606bc38"
       },
       {
-        "id": "063aaf6a-d622-5969-98a6-e4a403c0034b",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:pt:Mon01:24",
+        "id": "ca942ff7-606f-5ad2-bbe5-0716cf554458",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:uk:Mus04:7",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
+        "in_package": true,
         "justifications": {
-          "ar": "استخدم الجنود سيوف ودروع مماثلة لتلك الموجودة داخل هذا النصب الحربي والذي يعود للفترة التاريخية ذاتها.",
-          "en": "Soldiers would have used armour and swords like these at this military monument from the same historical period.",
-          "fr": "Les soldats utilisaient des armures et des épées de ce genre dans ce monument militaire de la même période historique.",
-          "es": "Es posible que los soldados hayan utilizado armaduras y espadas como las que aparecen en este monumento militar que data de mismo periodo histórico."
+          "ar": "تمّ الاستخدام من قِبل الفرسان أو الرماة.",
+          "en": "Both were used by horse archers or knights.",
+          "fr": "Les deux objets étaient utilisés par les archers à pied et par les cavaliers.",
+          "es": "Ambas fueron utilizados por jinetes arqueros o soldados de caballería."
         },
-        "names": {
-          "ar": "قصر الأندروال.",
-          "en": "Alandroal Castle.",
-          "fr": "Château d’Alandroal.",
-          "pt": "Castelo do Alandroal.",
-          "es": "Castillo de Alandroal"
-        },
-        "country_id": "prt",
-        "image": "https://inventory.metanull.eu/pub/3c4e5963-114e-5a2b-a3a7-a4a7910df827.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/063aaf6a-d622-5969-98a6-e4a403c0034b"
+        "url": null
       },
       {
         "id": "16512ef6-b198-5c9c-9905-fe8825a14887",
@@ -10437,70 +11562,6 @@
         "url": null
       },
       {
-        "id": "f30ef8ba-a67a-55f8-91cb-fa65f19de25e",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:eg:Mus01:31",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "سيف حديدي آخر ذو غمد, يُستعمل كسلاح للحرب.",
-          "en": "Another iron sword with a scabbard used as weapon of war.",
-          "fr": "Autre épée en fer avec son fourreau utilisée comme arme de guerre.",
-          "es": "Otra espada de hierro con vaina utilizada como arma de guerra."
-        },
-        "url": null
-      },
-      {
-        "id": "ed60638d-d98c-52c9-b631-d363eb97fb51",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:es:Mus01:31",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "سيف آخر مُزخرف يُستعمل كسلاح للحرب.",
-          "en": "Another decorated sword used as weapon of war.",
-          "fr": "Autre épée décorée utilisée comme arme de guerre.",
-          "es": "Otra espada decorada utilizada como arma de guerra."
-        },
-        "url": null
-      },
-      {
-        "id": "f30819fe-fb4c-5ec9-a552-17d8231b324a",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:37",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "بذلة دروع أخرى مملوكية تمّ استخدامها خلال معركة حدثت ضمن الفترة الزمنية ذاتها.",
-          "en": "Another Mamluk coat of armour used in battle in the same period.",
-          "fr": "Autre cotte de mailles mamelouke utilisée au combat à la même époque.",
-          "es": "Otra cota de malla mameluca utilizada en la batalla durante el mismo periodo."
-        },
-        "url": null
-      },
-      {
-        "id": "bfab383a-8a92-580d-828e-595be606bc38",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:uk:Mus01:19",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "يوضح هذا المنمنم أشكالًا لدروع وسيوف.",
-          "en": "The miniature shows shields and swords.",
-          "fr": "La miniature montre des boucliers et des épées.",
-          "es": "La pintura en miniatura muestra escudos y espadas."
-        },
-        "names": {
-          "ar": "لوحة.",
-          "en": "Painting.",
-          "fr": "Peinture.",
-          "es": "Pintura."
-        },
-        "country_id": "gbr",
-        "image": "https://inventory.metanull.eu/pub/742799bb-fdc4-560a-a510-1c3822fdf40d.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/bfab383a-8a92-580d-828e-595be606bc38"
-      },
-      {
         "id": "dd44c4b3-03fc-5979-8e45-d6162ea57c5a",
         "type": "object",
         "backward_compatibility": "mwnf3:objects:ISL:uk:Mus04:6",
@@ -10515,16 +11576,16 @@
         "url": null
       },
       {
-        "id": "ca942ff7-606f-5ad2-bbe5-0716cf554458",
+        "id": "f30ef8ba-a67a-55f8-91cb-fa65f19de25e",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:uk:Mus04:7",
+        "backward_compatibility": "mwnf3:objects:ISL:eg:Mus01:31",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": true,
         "justifications": {
-          "ar": "تمّ الاستخدام من قِبل الفرسان أو الرماة.",
-          "en": "Both were used by horse archers or knights.",
-          "fr": "Les deux objets étaient utilisés par les archers à pied et par les cavaliers.",
-          "es": "Ambas fueron utilizados por jinetes arqueros o soldados de caballería."
+          "ar": "سيف حديدي آخر ذو غمد, يُستعمل كسلاح للحرب.",
+          "en": "Another iron sword with a scabbard used as weapon of war.",
+          "fr": "Autre épée en fer avec son fourreau utilisée comme arme de guerre.",
+          "es": "Otra espada de hierro con vaina utilizada como arma de guerra."
         },
         "url": null
       }
@@ -10539,7 +11600,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/d5394661-4645-57e7-b329-fa21ef1c08fd",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -10550,7 +11617,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/d5394661-4645-57e7-b329-fa21ef1c08fd",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -10663,7 +11736,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/a9281dfb-f5ce-5f06-9747-94bf00a2f99e",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -10674,7 +11753,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/a9281dfb-f5ce-5f06-9747-94bf00a2f99e",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -10747,7 +11832,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/969f28d7-18db-53c5-8afc-a2bab8697217",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -10758,7 +11849,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/969f28d7-18db-53c5-8afc-a2bab8697217",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -10876,7 +11973,10 @@
         "site": "precious-stones",
         "url": "https://museumwithnofrontiers.github.io/precious-stones/#/",
         "item_url": "https://museumwithnofrontiers.github.io/precious-stones/#/item/64d4e82c-fbbb-5b33-9d84-d34775716419",
-        "name": "Precious Stones"
+        "name": "Precious Stones",
+        "names": {
+          "en": "Precious Stones"
+        }
       },
       {
         "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
@@ -10887,7 +11987,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/64d4e82c-fbbb-5b33-9d84-d34775716419",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "811a0bf9-c44b-5000-bc70-749a8f69ab02",
@@ -10898,7 +12004,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/64d4e82c-fbbb-5b33-9d84-d34775716419",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -10909,7 +12021,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/64d4e82c-fbbb-5b33-9d84-d34775716419",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -11038,7 +12156,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/6f3c1d83-c1d2-5207-a72e-e6b0bd916f8d",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -11049,7 +12173,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/6f3c1d83-c1d2-5207-a72e-e6b0bd916f8d",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -11060,7 +12190,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/6f3c1d83-c1d2-5207-a72e-e6b0bd916f8d",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -11137,7 +12273,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/aaa3d2b6-39e1-57a0-8e51-58d7bf3405b2",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -11148,7 +12290,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/aaa3d2b6-39e1-57a0-8e51-58d7bf3405b2",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -11218,7 +12366,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/58ffe3b7-a7c4-59ea-a3f7-15adee4841cf",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -11229,7 +12383,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/58ffe3b7-a7c4-59ea-a3f7-15adee4841cf",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -11348,38 +12508,21 @@
     "media": [],
     "related_items": [
       {
-        "id": "23643565-2f67-5fbb-a44a-abd9cfd3771f",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:20",
+        "id": "d3cd72eb-4da3-52ee-8fe8-e450b2d00a90",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:43",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {},
         "names": {
-          "ar": "قلعة الكرك.",
-          "en": "Karak Castle.",
-          "fr": "Château de Karak.",
-          "es": "Castillo de Karak"
+          "ar": "دينار.",
+          "en": "*Dinar* (gold coin).",
+          "fr": "Dinar (pièce d'or).",
+          "es": "Moneda de oro (dinar)."
         },
-        "country_id": "jor",
-        "image": "https://inventory.metanull.eu/pub/13bad7f2-f146-5e50-a727-819d5f5dc79c.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/23643565-2f67-5fbb-a44a-abd9cfd3771f"
-      },
-      {
-        "id": "5afe91bf-fea8-55d3-82ee-a8b6233aab07",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:1",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {},
-        "names": {
-          "ar": "الحرم الشريف.",
-          "en": "Haram al-Sharif (Noble Sanctuary).",
-          "fr": "Al-Haram al-Charif (le Noble Sanctuaire).",
-          "es": "Al-Haram al-Sharif (el Noble Santuario)."
-        },
-        "country_id": "pse",
-        "image": "https://inventory.metanull.eu/pub/dc9aa87c-464b-5b43-aff4-60895e4ec60f.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/5afe91bf-fea8-55d3-82ee-a8b6233aab07"
+        "country_id": "syr",
+        "image": "https://inventory.metanull.eu/pub/161dba09-a4cd-5ea3-8cd3-240ed4d6453e.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/d3cd72eb-4da3-52ee-8fe8-e450b2d00a90"
       },
       {
         "id": "e67f38ec-fa2d-5d97-b5a7-c6d7c6f6bd23",
@@ -11416,39 +12559,38 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/3d83888a-750e-5a9e-9d4f-9db7b89ce318"
       },
       {
-        "id": "d3cd72eb-4da3-52ee-8fe8-e450b2d00a90",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:43",
+        "id": "5afe91bf-fea8-55d3-82ee-a8b6233aab07",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:1",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {},
         "names": {
-          "ar": "دينار.",
-          "en": "*Dinar* (gold coin).",
-          "fr": "Dinar (pièce d'or).",
-          "es": "Moneda de oro (dinar)."
+          "ar": "الحرم الشريف.",
+          "en": "Haram al-Sharif (Noble Sanctuary).",
+          "fr": "Al-Haram al-Charif (le Noble Sanctuaire).",
+          "es": "Al-Haram al-Sharif (el Noble Santuario)."
         },
-        "country_id": "syr",
-        "image": "https://inventory.metanull.eu/pub/161dba09-a4cd-5ea3-8cd3-240ed4d6453e.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/d3cd72eb-4da3-52ee-8fe8-e450b2d00a90"
+        "country_id": "pse",
+        "image": "https://inventory.metanull.eu/pub/dc9aa87c-464b-5b43-aff4-60895e4ec60f.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/5afe91bf-fea8-55d3-82ee-a8b6233aab07"
       },
       {
-        "id": "869b86b6-4148-5cb5-9768-3fc1fa05ffdb",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:tr:Mus01:10",
+        "id": "23643565-2f67-5fbb-a44a-abd9cfd3771f",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:20",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {},
         "names": {
-          "ar": "منحوتة محارب.",
-          "en": "Warrior relief.",
-          "fr": "Bas-relief aux guerriers.",
-          "es": "Relieve de guerreros.",
-          "tr": "Savaşçı Kabartması."
+          "ar": "قلعة الكرك.",
+          "en": "Karak Castle.",
+          "fr": "Château de Karak.",
+          "es": "Castillo de Karak"
         },
-        "country_id": "tur",
-        "image": "https://inventory.metanull.eu/pub/aa1eaf9d-9ef5-53e3-8384-f64f30e02009.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/869b86b6-4148-5cb5-9768-3fc1fa05ffdb"
+        "country_id": "jor",
+        "image": "https://inventory.metanull.eu/pub/13bad7f2-f146-5e50-a727-819d5f5dc79c.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/23643565-2f67-5fbb-a44a-abd9cfd3771f"
       },
       {
         "id": "bfab383a-8a92-580d-828e-595be606bc38",
@@ -11475,6 +12617,24 @@
         "in_package": true,
         "justifications": {},
         "url": null
+      },
+      {
+        "id": "869b86b6-4148-5cb5-9768-3fc1fa05ffdb",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:tr:Mus01:10",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {},
+        "names": {
+          "ar": "منحوتة محارب.",
+          "en": "Warrior relief.",
+          "fr": "Bas-relief aux guerriers.",
+          "es": "Relieve de guerreros.",
+          "tr": "Savaşçı Kabartması."
+        },
+        "country_id": "tur",
+        "image": "https://inventory.metanull.eu/pub/aa1eaf9d-9ef5-53e3-8384-f64f30e02009.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/869b86b6-4148-5cb5-9768-3fc1fa05ffdb"
       }
     ],
     "gallery_references": [
@@ -11487,7 +12647,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/dd44c4b3-03fc-5979-8e45-d6162ea57c5a",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -11498,7 +12664,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/dd44c4b3-03fc-5979-8e45-d6162ea57c5a",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -11619,72 +12791,6 @@
     "media": [],
     "related_items": [
       {
-        "id": "2a96e20e-2325-5bea-be93-cd4c4d73eac0",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:eg:Mon01:8",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "مبنى مرتبط بالقتال والدفاع وحماية طريق الحج.",
-          "en": "Structure linked to war, defence and security of the Hajj route.",
-          "fr": "Toutes ces structures sont associées à la guerre, la défense et la sécurité de la route du pèlerinage.",
-          "es": "Estructura que está relacionada con la guerra, defensa y seguridad de la ruta del Hayy."
-        },
-        "names": {
-          "ar": "قلعة صلاح الدين الأيوبي.",
-          "en": "Citadel of Salah al-Din al-Ayyubi.",
-          "fr": "Citadelle de Salah al-Din al-Ayyoubi (*qala’a al-Gabal* ou château de la montagne).",
-          "es": "Ciudadela de Salah al-Din (Saladino)."
-        },
-        "country_id": "egy",
-        "image": "https://inventory.metanull.eu/pub/4cb88f23-2f47-5425-a26f-ade59cbc9bdc.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/2a96e20e-2325-5bea-be93-cd4c4d73eac0"
-      },
-      {
-        "id": "44db66ac-94d1-513a-affd-eaec477e9022",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:8",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "مبنى مرتبط بالقتال والدفاع وحماية طريق الحج.",
-          "en": "Structure linked to war, defence and security of the Hajj route.",
-          "fr": "Toutes ces structures sont associées à la guerre, la défense et la sécurité de la route du pèlerinage.",
-          "es": "Estructura que está relacionada con la guerra, defensa y seguridad de la ruta del Hayy."
-        },
-        "names": {
-          "ar": "دار الإمارة في قلعة عمّان.",
-          "en": "Citadel of Amman (general view).",
-          "fr": "Citadelle d’Amman.",
-          "es": "Ciudadela de Ammán (conjunto)."
-        },
-        "country_id": "jor",
-        "image": "https://inventory.metanull.eu/pub/6d57f7ed-4023-5b69-9ca0-8c1d3ac88d5f.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/44db66ac-94d1-513a-affd-eaec477e9022"
-      },
-      {
-        "id": "24c1f590-96bb-5348-8df5-0771f85e31e4",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:35",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "مبنى مرتبط بالقتال والدفاع وحماية طريق الحج.",
-          "en": "Structure linked to war, defence and security of the Hajj route.",
-          "fr": "Toutes ces structures sont associées à la guerre, la défense et la sécurité de la route du pèlerinage.",
-          "es": "Estructura que está relacionada con la guerra, defensa y seguridad de la ruta del Hayy."
-        },
-        "names": {
-          "ar": "قلعة ضبعة.",
-          "en": "Dhab’a Fortress.",
-          "fr": "Forteresse de Dhab’a.",
-          "es": "Fortaleza de Dhaba"
-        },
-        "country_id": "jor",
-        "image": "https://inventory.metanull.eu/pub/992e8f98-ff64-5b53-8319-ad96ea6d8bcb.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/24c1f590-96bb-5348-8df5-0771f85e31e4"
-      },
-      {
         "id": "b2d48a7c-9750-53f4-8be9-cf580ad8008f",
         "type": "monument",
         "backward_compatibility": "mwnf3:monuments:ISL:ma:Mon01:5",
@@ -11729,9 +12835,9 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/b6518af0-5029-5a94-8521-524613b875bb"
       },
       {
-        "id": "16512ef6-b198-5c9c-9905-fe8825a14887",
+        "id": "44db66ac-94d1-513a-affd-eaec477e9022",
         "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:24",
+        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:8",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {
@@ -11741,42 +12847,36 @@
           "es": "Estructura que está relacionada con la guerra, defensa y seguridad de la ruta del Hayy."
         },
         "names": {
-          "ar": "قلعة صلاح الدين.",
-          "en": "Qal‘at Salah al-Din (Saladin).",
-          "fr": "Qal’at Salah al-Din (Saladin).",
-          "es": "Castillo de Saladino (Qal'at Salah al-Din)."
+          "ar": "دار الإمارة في قلعة عمّان.",
+          "en": "Citadel of Amman (general view).",
+          "fr": "Citadelle d’Amman.",
+          "es": "Ciudadela de Ammán (conjunto)."
         },
-        "country_id": "syr",
-        "image": "https://inventory.metanull.eu/pub/bcaca7ad-3959-588e-8ed3-00c29962f462.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/16512ef6-b198-5c9c-9905-fe8825a14887"
+        "country_id": "jor",
+        "image": "https://inventory.metanull.eu/pub/6d57f7ed-4023-5b69-9ca0-8c1d3ac88d5f.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/44db66ac-94d1-513a-affd-eaec477e9022"
       },
       {
-        "id": "f30ef8ba-a67a-55f8-91cb-fa65f19de25e",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:eg:Mus01:31",
+        "id": "2a96e20e-2325-5bea-be93-cd4c4d73eac0",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:eg:Mon01:8",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
+        "in_package": false,
         "justifications": {
-          "ar": "يحمل هذا السيف نقوش.",
-          "en": "This sword has inscriptions.",
-          "fr": "Cette épée porte des inscriptions.",
-          "es": "Esta espada tiene inscripciones."
+          "ar": "مبنى مرتبط بالقتال والدفاع وحماية طريق الحج.",
+          "en": "Structure linked to war, defence and security of the Hajj route.",
+          "fr": "Toutes ces structures sont associées à la guerre, la défense et la sécurité de la route du pèlerinage.",
+          "es": "Estructura que está relacionada con la guerra, defensa y seguridad de la ruta del Hayy."
         },
-        "url": null
-      },
-      {
-        "id": "d5394661-4645-57e7-b329-fa21ef1c08fd",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01:25",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "كان السيف والدرع من ضمن أدوات الحرب.",
-          "en": "Sword and armour were among the instruments of war.",
-          "fr": "Épée et armure faisaient partie de la panoplie guerrière.",
-          "es": "La espada y la armadura se encuentran entre los instrumentos de guerra."
+        "names": {
+          "ar": "قلعة صلاح الدين الأيوبي.",
+          "en": "Citadel of Salah al-Din al-Ayyubi.",
+          "fr": "Citadelle de Salah al-Din al-Ayyoubi (*qala’a al-Gabal* ou château de la montagne).",
+          "es": "Ciudadela de Salah al-Din (Saladino)."
         },
-        "url": null
+        "country_id": "egy",
+        "image": "https://inventory.metanull.eu/pub/4cb88f23-2f47-5425-a26f-ade59cbc9bdc.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/2a96e20e-2325-5bea-be93-cd4c4d73eac0"
       },
       {
         "id": "f30819fe-fb4c-5ec9-a552-17d8231b324a",
@@ -11793,26 +12893,26 @@
         "url": null
       },
       {
-        "id": "bfab383a-8a92-580d-828e-595be606bc38",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:uk:Mus01:19",
+        "id": "24c1f590-96bb-5348-8df5-0771f85e31e4",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:35",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {
-          "ar": "لوحة لمعركة أستخدمت فيها السيوف.",
-          "en": "A painting of a battle in which swords are being used.",
-          "fr": "Peinture d’une bataille durant laquelle les épées sont utilisées.",
-          "es": "Pintura de una batalla donde se utilizan espadas."
+          "ar": "مبنى مرتبط بالقتال والدفاع وحماية طريق الحج.",
+          "en": "Structure linked to war, defence and security of the Hajj route.",
+          "fr": "Toutes ces structures sont associées à la guerre, la défense et la sécurité de la route du pèlerinage.",
+          "es": "Estructura que está relacionada con la guerra, defensa y seguridad de la ruta del Hayy."
         },
         "names": {
-          "ar": "لوحة.",
-          "en": "Painting.",
-          "fr": "Peinture.",
-          "es": "Pintura."
+          "ar": "قلعة ضبعة.",
+          "en": "Dhab’a Fortress.",
+          "fr": "Forteresse de Dhab’a.",
+          "es": "Fortaleza de Dhaba"
         },
-        "country_id": "gbr",
-        "image": "https://inventory.metanull.eu/pub/742799bb-fdc4-560a-a510-1c3822fdf40d.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/bfab383a-8a92-580d-828e-595be606bc38"
+        "country_id": "jor",
+        "image": "https://inventory.metanull.eu/pub/992e8f98-ff64-5b53-8319-ad96ea6d8bcb.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/24c1f590-96bb-5348-8df5-0771f85e31e4"
       },
       {
         "id": "ee03a75d-9b6a-5031-8a38-a31dc82d9b98",
@@ -11837,6 +12937,64 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/ee03a75d-9b6a-5031-8a38-a31dc82d9b98"
       },
       {
+        "id": "bfab383a-8a92-580d-828e-595be606bc38",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:uk:Mus01:19",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "لوحة لمعركة أستخدمت فيها السيوف.",
+          "en": "A painting of a battle in which swords are being used.",
+          "fr": "Peinture d’une bataille durant laquelle les épées sont utilisées.",
+          "es": "Pintura de una batalla donde se utilizan espadas."
+        },
+        "names": {
+          "ar": "لوحة.",
+          "en": "Painting.",
+          "fr": "Peinture.",
+          "es": "Pintura."
+        },
+        "country_id": "gbr",
+        "image": "https://inventory.metanull.eu/pub/742799bb-fdc4-560a-a510-1c3822fdf40d.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/bfab383a-8a92-580d-828e-595be606bc38"
+      },
+      {
+        "id": "16512ef6-b198-5c9c-9905-fe8825a14887",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:24",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "مبنى مرتبط بالقتال والدفاع وحماية طريق الحج.",
+          "en": "Structure linked to war, defence and security of the Hajj route.",
+          "fr": "Toutes ces structures sont associées à la guerre, la défense et la sécurité de la route du pèlerinage.",
+          "es": "Estructura que está relacionada con la guerra, defensa y seguridad de la ruta del Hayy."
+        },
+        "names": {
+          "ar": "قلعة صلاح الدين.",
+          "en": "Qal‘at Salah al-Din (Saladin).",
+          "fr": "Qal’at Salah al-Din (Saladin).",
+          "es": "Castillo de Saladino (Qal'at Salah al-Din)."
+        },
+        "country_id": "syr",
+        "image": "https://inventory.metanull.eu/pub/bcaca7ad-3959-588e-8ed3-00c29962f462.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/16512ef6-b198-5c9c-9905-fe8825a14887"
+      },
+      {
+        "id": "d5394661-4645-57e7-b329-fa21ef1c08fd",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01:25",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "كان السيف والدرع من ضمن أدوات الحرب.",
+          "en": "Sword and armour were among the instruments of war.",
+          "fr": "Épée et armure faisaient partie de la panoplie guerrière.",
+          "es": "La espada y la armadura se encuentran entre los instrumentos de guerra."
+        },
+        "url": null
+      },
+      {
         "id": "dd44c4b3-03fc-5979-8e45-d6162ea57c5a",
         "type": "object",
         "backward_compatibility": "mwnf3:objects:ISL:uk:Mus04:6",
@@ -11847,6 +13005,20 @@
           "en": "Another sword.",
           "fr": "Collection d’épées.",
           "es": "Otra espada."
+        },
+        "url": null
+      },
+      {
+        "id": "f30ef8ba-a67a-55f8-91cb-fa65f19de25e",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:eg:Mus01:31",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "يحمل هذا السيف نقوش.",
+          "en": "This sword has inscriptions.",
+          "fr": "Cette épée porte des inscriptions.",
+          "es": "Esta espada tiene inscripciones."
         },
         "url": null
       }
@@ -11861,7 +13033,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/42a95db0-705d-5ebb-926f-d8bab4c95c82",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -11872,7 +13050,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/42a95db0-705d-5ebb-926f-d8bab4c95c82",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -11883,7 +13067,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/42a95db0-705d-5ebb-926f-d8bab4c95c82",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [
@@ -12098,7 +13288,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/a34c1a9f-ced6-5d46-9b24-f76e88d32863",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -12109,7 +13305,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/a34c1a9f-ced6-5d46-9b24-f76e88d32863",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -12120,7 +13322,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/a34c1a9f-ced6-5d46-9b24-f76e88d32863",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -12207,50 +13415,6 @@
     "media": [],
     "related_items": [
       {
-        "id": "2a96e20e-2325-5bea-be93-cd4c4d73eac0",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:eg:Mon01:8",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "ترتبط هذه المعالم التذكارية بالدفاع والحماية وحراسة الطرق.",
-          "en": "These monuments were associated with defence, protection and security of the roads.",
-          "fr": "Ces monuments étaient associés à la défense, la protection et la sécurité des routes.",
-          "es": "Estos monumentos están asociados con la defensa, la protección y la seguridad de las rutas."
-        },
-        "names": {
-          "ar": "قلعة صلاح الدين الأيوبي.",
-          "en": "Citadel of Salah al-Din al-Ayyubi.",
-          "fr": "Citadelle de Salah al-Din al-Ayyoubi (*qala’a al-Gabal* ou château de la montagne).",
-          "es": "Ciudadela de Salah al-Din (Saladino)."
-        },
-        "country_id": "egy",
-        "image": "https://inventory.metanull.eu/pub/4cb88f23-2f47-5425-a26f-ade59cbc9bdc.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/2a96e20e-2325-5bea-be93-cd4c4d73eac0"
-      },
-      {
-        "id": "24c1f590-96bb-5348-8df5-0771f85e31e4",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:35",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "ترتبط هذه المعالم التذكارية بالدفاع والحماية وحراسة الطرق.",
-          "en": "These monuments were associated with defence, protection and security of the roads.",
-          "fr": "Ces monuments étaient associés à la défense, la protection et la sécurité des routes.",
-          "es": "Estos monumentos están asociados con la defensa, la protección y la seguridad de las rutas."
-        },
-        "names": {
-          "ar": "قلعة ضبعة.",
-          "en": "Dhab’a Fortress.",
-          "fr": "Forteresse de Dhab’a.",
-          "es": "Fortaleza de Dhaba"
-        },
-        "country_id": "jor",
-        "image": "https://inventory.metanull.eu/pub/992e8f98-ff64-5b53-8319-ad96ea6d8bcb.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/24c1f590-96bb-5348-8df5-0771f85e31e4"
-      },
-      {
         "id": "b2d48a7c-9750-53f4-8be9-cf580ad8008f",
         "type": "monument",
         "backward_compatibility": "mwnf3:monuments:ISL:ma:Mon01:5",
@@ -12295,6 +13459,64 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/b6518af0-5029-5a94-8521-524613b875bb"
       },
       {
+        "id": "2a96e20e-2325-5bea-be93-cd4c4d73eac0",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:eg:Mon01:8",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "ترتبط هذه المعالم التذكارية بالدفاع والحماية وحراسة الطرق.",
+          "en": "These monuments were associated with defence, protection and security of the roads.",
+          "fr": "Ces monuments étaient associés à la défense, la protection et la sécurité des routes.",
+          "es": "Estos monumentos están asociados con la defensa, la protección y la seguridad de las rutas."
+        },
+        "names": {
+          "ar": "قلعة صلاح الدين الأيوبي.",
+          "en": "Citadel of Salah al-Din al-Ayyubi.",
+          "fr": "Citadelle de Salah al-Din al-Ayyoubi (*qala’a al-Gabal* ou château de la montagne).",
+          "es": "Ciudadela de Salah al-Din (Saladino)."
+        },
+        "country_id": "egy",
+        "image": "https://inventory.metanull.eu/pub/4cb88f23-2f47-5425-a26f-ade59cbc9bdc.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/2a96e20e-2325-5bea-be93-cd4c4d73eac0"
+      },
+      {
+        "id": "f30819fe-fb4c-5ec9-a552-17d8231b324a",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:37",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "درع مع سيف , تحتوي ايضا على زينة ونقوش من الذهب.",
+          "en": "A suit of armour with a sword, which also has gilded decoration and inscriptions.",
+          "fr": "Ces armes portent des décorations dorées et des inscriptions qui caractérisent aussi l’objet muséal.",
+          "es": "Armadura con espada, esta también tiene inscripciones y decoración doradas."
+        },
+        "url": null
+      },
+      {
+        "id": "24c1f590-96bb-5348-8df5-0771f85e31e4",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:35",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "ترتبط هذه المعالم التذكارية بالدفاع والحماية وحراسة الطرق.",
+          "en": "These monuments were associated with defence, protection and security of the roads.",
+          "fr": "Ces monuments étaient associés à la défense, la protection et la sécurité des routes.",
+          "es": "Estos monumentos están asociados con la defensa, la protección y la seguridad de las rutas."
+        },
+        "names": {
+          "ar": "قلعة ضبعة.",
+          "en": "Dhab’a Fortress.",
+          "fr": "Forteresse de Dhab’a.",
+          "es": "Fortaleza de Dhaba"
+        },
+        "country_id": "jor",
+        "image": "https://inventory.metanull.eu/pub/992e8f98-ff64-5b53-8319-ad96ea6d8bcb.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/24c1f590-96bb-5348-8df5-0771f85e31e4"
+      },
+      {
         "id": "16512ef6-b198-5c9c-9905-fe8825a14887",
         "type": "monument",
         "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:24",
@@ -12331,20 +13553,6 @@
         "url": null
       },
       {
-        "id": "f30819fe-fb4c-5ec9-a552-17d8231b324a",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:37",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "درع مع سيف , تحتوي ايضا على زينة ونقوش من الذهب.",
-          "en": "A suit of armour with a sword, which also has gilded decoration and inscriptions.",
-          "fr": "Ces armes portent des décorations dorées et des inscriptions qui caractérisent aussi l’objet muséal.",
-          "es": "Armadura con espada, esta también tiene inscripciones y decoración doradas."
-        },
-        "url": null
-      },
-      {
         "id": "dd44c4b3-03fc-5979-8e45-d6162ea57c5a",
         "type": "object",
         "backward_compatibility": "mwnf3:objects:ISL:uk:Mus04:6",
@@ -12369,7 +13577,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/f30ef8ba-a67a-55f8-91cb-fa65f19de25e",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -12380,7 +13594,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/f30ef8ba-a67a-55f8-91cb-fa65f19de25e",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -12391,7 +13611,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/f30ef8ba-a67a-55f8-91cb-fa65f19de25e",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [
@@ -12510,7 +13736,13 @@
         "site": "jewellery",
         "url": "https://museumwithnofrontiers.github.io/jewellery/#/",
         "item_url": "https://museumwithnofrontiers.github.io/jewellery/#/item/a5f4cf65-f406-56b6-91f6-a6bdbe9b499f",
-        "name": "Jewellery"
+        "name": "Jewellery",
+        "names": {
+          "ar": "مجوهرات",
+          "en": "Jewellery",
+          "fr": "Bijoux",
+          "es": "Joyería"
+        }
       },
       {
         "id": "6b8c4c9c-4762-5c85-9684-e30288082992",
@@ -12521,7 +13753,10 @@
         "site": "precious-stones",
         "url": "https://museumwithnofrontiers.github.io/precious-stones/#/",
         "item_url": "https://museumwithnofrontiers.github.io/precious-stones/#/item/a5f4cf65-f406-56b6-91f6-a6bdbe9b499f",
-        "name": "Precious Stones"
+        "name": "Precious Stones",
+        "names": {
+          "en": "Precious Stones"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -12532,7 +13767,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/a5f4cf65-f406-56b6-91f6-a6bdbe9b499f",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -12608,7 +13849,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/40b94627-118d-5dff-a831-ecd2614c6078",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -12619,7 +13866,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/40b94627-118d-5dff-a831-ecd2614c6078",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -12688,7 +13941,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/1e88ab3a-3f62-5a22-b9a2-264a8573788d",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -12699,7 +13958,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/1e88ab3a-3f62-5a22-b9a2-264a8573788d",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
@@ -12801,7 +14066,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/d389d855-8b86-5926-9175-35f1c9a7b75b",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -12812,7 +14083,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/d389d855-8b86-5926-9175-35f1c9a7b75b",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -12913,7 +14190,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/6f9fb1e8-99e0-571f-8a20-02431dd74f73",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -12924,7 +14207,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/6f9fb1e8-99e0-571f-8a20-02431dd74f73",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -13003,7 +14292,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/6a2319dc-c001-58b4-a048-bd55561d140e",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -13014,7 +14309,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/6a2319dc-c001-58b4-a048-bd55561d140e",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -13025,7 +14326,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/6a2319dc-c001-58b4-a048-bd55561d140e",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -13155,7 +14462,10 @@
         "site": "precious-stones",
         "url": "https://museumwithnofrontiers.github.io/precious-stones/#/",
         "item_url": "https://museumwithnofrontiers.github.io/precious-stones/#/item/7ec5b54e-b5f6-55dc-bba6-dbab52faa88a",
-        "name": "Precious Stones"
+        "name": "Precious Stones",
+        "names": {
+          "en": "Precious Stones"
+        }
       },
       {
         "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
@@ -13166,7 +14476,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/7ec5b54e-b5f6-55dc-bba6-dbab52faa88a",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -13177,7 +14493,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/7ec5b54e-b5f6-55dc-bba6-dbab52faa88a",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -13246,7 +14568,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/f986df26-3b71-5c3e-8d5b-1a8c60864ea5",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -13257,7 +14585,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/f986df26-3b71-5c3e-8d5b-1a8c60864ea5",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [
