@@ -1,6 +1,6 @@
 # @museumwnf/sharinghistory-data
 
-Static data export — projects: awe.
+Static data export — projects: sharinghistory.
 
 ## Installation
 

@@ -1,6 +1,6 @@
 # @museumwnf/sharinghistory-cities-and-urban-spaces-data
 
-Static data export — projects: awe.
+Static data export — projects: sharinghistory.
 
 ## Installation
 

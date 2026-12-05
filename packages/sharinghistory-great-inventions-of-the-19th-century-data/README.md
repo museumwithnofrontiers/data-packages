@@ -1,6 +1,6 @@
 # @museumwnf/sharinghistory-great-inventions-of-the-19th-century-data
 
-Static data export — projects: awe.
+Static data export — projects: sharinghistory.
 
 ## Installation
 

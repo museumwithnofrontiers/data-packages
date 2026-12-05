@@ -12,6 +12,7 @@
     "searchable": true,
     "owner_reference": "Classeur 1 - 8",
     "mwnf_reference": "DZ 160",
+    "sort_key": 20,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -45,7 +46,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "3e51e99d-8ff0-545e-95fc-52a15be8b042",
@@ -60,6 +62,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TR2 030",
+    "sort_key": 246,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -102,7 +105,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "ae42a45e-443f-5a1d-aaab-85cd72bce06d",
@@ -117,6 +121,7 @@
     "searchable": true,
     "owner_reference": "23983",
     "mwnf_reference": "GR 005",
+    "sort_key": 95,
     "start_date": 1855,
     "end_date": 1865,
     "latitude": null,
@@ -155,7 +160,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "b7735908-2a85-5159-97b8-d8499ee4ac07",
@@ -170,6 +176,7 @@
     "searchable": true,
     "owner_reference": "PM_GAP_PC.046",
     "mwnf_reference": "TR2 193",
+    "sort_key": 261,
     "start_date": 1650,
     "end_date": 1700,
     "latitude": null,
@@ -211,7 +218,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "b98b5c58-b52f-54a7-85fa-fdea8460caf3",
@@ -226,6 +234,7 @@
     "searchable": true,
     "owner_reference": "31-115",
     "mwnf_reference": "RS 001",
+    "sort_key": 231,
     "start_date": 1880,
     "end_date": 1890,
     "latitude": null,
@@ -267,7 +276,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "957ca713-c1c0-5491-8542-164f00239bf4",
@@ -282,6 +292,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "FR 185",
+    "sort_key": 66,
     "start_date": 1815,
     "end_date": 1825,
     "latitude": null,
@@ -328,7 +339,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "8eb7973a-8c9e-5910-83bd-ad5e77872aba",
@@ -343,6 +355,7 @@
     "searchable": true,
     "owner_reference": "IG",
     "mwnf_reference": "DZ 115",
+    "sort_key": 15,
     "start_date": 1880,
     "end_date": 1890,
     "latitude": null,
@@ -385,7 +398,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "a91be56f-fdaa-598c-a438-db2d0512a2e7",
@@ -400,6 +414,7 @@
     "searchable": true,
     "owner_reference": "25188",
     "mwnf_reference": "GR 015",
+    "sort_key": 96,
     "start_date": 1820,
     "end_date": 1830,
     "latitude": null,
@@ -437,7 +452,12 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": {
+      "en": [
+        "Tsigakou, Fani-Maria, *The Rediscovery of Greece: Travellers and Painters of the Romantic Era*, London: Thames & Hudson, 1981."
+      ]
+    }
   },
   {
     "id": "3583d624-13fa-58e9-9d82-9ef1b2d476f5",
@@ -452,6 +472,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TR2 062",
+    "sort_key": 249,
     "start_date": 1910,
     "end_date": 1920,
     "latitude": null,
@@ -490,7 +511,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "21d264d1-3d1b-5ec6-b7d4-e5b54eaaed68",
@@ -505,6 +527,7 @@
     "searchable": true,
     "owner_reference": "SHM 9750-K.396",
     "mwnf_reference": "TR2 018",
+    "sort_key": 244,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -549,7 +572,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "095121ab-02fc-5fb4-9016-75d41f6858e4",
@@ -564,6 +588,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "PD 032",
+    "sort_key": 284,
     "start_date": null,
     "end_date": null,
     "latitude": null,
@@ -594,7 +619,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "665fead3-3926-5df0-ac85-fe2c13fabcb2",
@@ -609,6 +635,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "QT 009",
+    "sort_key": 225,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -647,7 +674,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "2e2c6f60-7eec-5d13-9b2d-03e45b5cd72a",
@@ -662,6 +690,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "QT 005",
+    "sort_key": 221,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -702,7 +731,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "75891604-fdb8-540e-af25-a6509a9103f7",
@@ -717,6 +747,7 @@
     "searchable": true,
     "owner_reference": "UB-204-PET FOL",
     "mwnf_reference": "FR 076",
+    "sort_key": 48,
     "start_date": 1845,
     "end_date": 1855,
     "latitude": null,
@@ -767,7 +798,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "6f83b69e-bc0a-5955-8a8f-46818fc39f26",
@@ -782,6 +814,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TN 098",
+    "sort_key": 236,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -825,7 +858,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "0938866e-9a77-5d93-86b4-888bd58845d1",
@@ -840,6 +874,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TR2 098",
+    "sort_key": 250,
     "start_date": 1880,
     "end_date": 1890,
     "latitude": null,
@@ -879,7 +914,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "45aa6bbe-dbdf-5f6e-b23b-222901c8201e",
@@ -894,6 +930,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TR2 198",
+    "sort_key": 266,
     "start_date": 1900,
     "end_date": 1910,
     "latitude": null,
@@ -933,7 +970,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "f9c5a022-ba1e-5b5b-a490-3b54263c0271",
@@ -948,6 +986,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "QT 004",
+    "sort_key": 220,
     "start_date": 1940,
     "end_date": 1950,
     "latitude": null,
@@ -988,7 +1027,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "40cc028f-a362-5724-b6be-dad14e9c2277",
@@ -1003,6 +1043,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "QT 008",
+    "sort_key": 224,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -1060,7 +1101,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "a508bec6-1ea4-51c9-b5d8-a70ddc2a7baf",
@@ -1075,6 +1117,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "FR 190",
+    "sort_key": 71,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -1118,7 +1161,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "31b5f52e-c220-58fe-a02b-2b22d317bc2b",
@@ -1133,6 +1177,7 @@
     "searchable": true,
     "owner_reference": "FA.1079",
     "mwnf_reference": "SP 053",
+    "sort_key": 31,
     "start_date": 1880,
     "end_date": 1890,
     "latitude": null,
@@ -1217,7 +1262,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "f310be0c-2e4a-5a7a-ab0c-baaa41091e32",
@@ -1232,6 +1278,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TN 017",
+    "sort_key": 232,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -1278,7 +1325,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "485d12ca-7825-5990-8b96-58cf495684ae",
@@ -1293,6 +1341,7 @@
     "searchable": true,
     "owner_reference": "1974,0617,0.12.2.86",
     "mwnf_reference": "UK 018",
+    "sort_key": 82,
     "start_date": 1785,
     "end_date": 1795,
     "latitude": null,
@@ -1335,7 +1384,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "f22befb9-5e91-59ad-a5d6-b1b4804da1d6",
@@ -1350,6 +1400,7 @@
     "searchable": true,
     "owner_reference": "Cotage C&Cie503",
     "mwnf_reference": "FR 165",
+    "sort_key": 55,
     "start_date": 1885,
     "end_date": 1895,
     "latitude": null,
@@ -1391,7 +1442,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "f23c34bf-814d-5e9e-8baf-ebe84ce157b4",
@@ -1406,6 +1458,7 @@
     "searchable": true,
     "owner_reference": "ENTDN-1(LEVY,Emile)-FT6",
     "mwnf_reference": "FR 049",
+    "sort_key": 46,
     "start_date": 1880,
     "end_date": 1890,
     "latitude": null,
@@ -1450,7 +1503,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "5cada7e5-c863-5bd3-ae0b-41ec4765404d",
@@ -1465,6 +1519,7 @@
     "searchable": true,
     "owner_reference": "1974,0617,0.12.1.50",
     "mwnf_reference": "UK 011",
+    "sort_key": 75,
     "start_date": 1785,
     "end_date": 1795,
     "latitude": null,
@@ -1509,7 +1564,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "65d5d950-d069-5d9e-989f-ca9b3eb57b29",
@@ -1524,6 +1580,7 @@
     "searchable": true,
     "owner_reference": "EO-389-BOITE FOL B",
     "mwnf_reference": "FR 073",
+    "sort_key": 47,
     "start_date": 1865,
     "end_date": 1875,
     "latitude": null,
@@ -1566,7 +1623,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "ec198745-bf85-5cf3-a025-264676b49e2d",
@@ -1581,6 +1639,7 @@
     "searchable": true,
     "owner_reference": "LM411",
     "mwnf_reference": "PT 076",
+    "sort_key": 216,
     "start_date": 1920,
     "end_date": 1930,
     "latitude": null,
@@ -1723,7 +1782,12 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": {
+      "en": [
+        "Carvalho, Pedro Moura (ed), *The World of Lacquer. 2000 years of History*, exhibition catalogue, Lisbon: Calouste Gulbenkian Foundation, 2001, p.241."
+      ]
+    }
   },
   {
     "id": "e76f2cd3-86ac-51b9-b076-e4ec90a04fbc",
@@ -1738,6 +1802,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "FR 184",
+    "sort_key": 65,
     "start_date": 1835,
     "end_date": 1845,
     "latitude": null,
@@ -1780,7 +1845,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "8ad123be-79dd-59a7-84a8-ffc0f7c6d8e7",
@@ -1795,6 +1861,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TR2 005",
+    "sort_key": 240,
     "start_date": 1850,
     "end_date": 1860,
     "latitude": null,
@@ -1838,7 +1905,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "53ced43a-3cc4-5ee9-99c2-17e1671a1356",
@@ -1853,6 +1921,7 @@
     "searchable": true,
     "owner_reference": "Classeur 1 - 4",
     "mwnf_reference": "DZ 157",
+    "sort_key": 18,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -1886,7 +1955,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "854b0143-ae03-59b2-a467-18c4378eee8e",
@@ -1901,6 +1971,7 @@
     "searchable": true,
     "owner_reference": "1974,0617,0.12.1.22",
     "mwnf_reference": "UK 012",
+    "sort_key": 76,
     "start_date": 1785,
     "end_date": 1795,
     "latitude": null,
@@ -1946,7 +2017,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "22b59916-1001-5666-873e-2d7a62f3d991",
@@ -1961,6 +2033,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TN 020",
+    "sort_key": 234,
     "start_date": 1800,
     "end_date": 1930,
     "latitude": null,
@@ -2024,7 +2097,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "a3bc9b66-ff10-54b0-b271-4ef2ef26a367",
@@ -2039,6 +2113,7 @@
     "searchable": true,
     "owner_reference": "l-56890-p",
     "mwnf_reference": "PT 069",
+    "sort_key": 215,
     "start_date": 1885,
     "end_date": 1895,
     "latitude": null,
@@ -2093,7 +2168,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "04e56c00-ff8a-5334-9dea-eb0e9fc10644",
@@ -2108,6 +2184,7 @@
     "searchable": true,
     "owner_reference": "4152",
     "mwnf_reference": "MC 025",
+    "sort_key": 211,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -2151,7 +2228,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "b5c715a1-ea35-53d0-8de0-8e0d78cbb7d3",
@@ -2166,6 +2244,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "UK 167",
+    "sort_key": 93,
     "start_date": 1850,
     "end_date": 1860,
     "latitude": null,
@@ -2199,7 +2278,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "680c8cb0-7e03-52b8-988d-a7e74dbb89fa",
@@ -2214,6 +2294,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "FR 189",
+    "sort_key": 70,
     "start_date": 1885,
     "end_date": 1895,
     "latitude": null,
@@ -2259,7 +2340,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "4bf6a5a2-2ef7-5efd-930f-e900942ddaa6",
@@ -2274,6 +2356,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "FR 188",
+    "sort_key": 69,
     "start_date": 1840,
     "end_date": 1850,
     "latitude": null,
@@ -2323,7 +2406,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "179f9d9d-6b5a-52fc-8dea-c159da198fd5",
@@ -2338,6 +2422,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "FR 178",
+    "sort_key": 59,
     "start_date": 1855,
     "end_date": 1865,
     "latitude": null,
@@ -2390,7 +2475,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "bee6cdea-7a07-512a-8073-61c3a5461987",
@@ -2405,6 +2491,7 @@
     "searchable": true,
     "owner_reference": "Cotage G2149S",
     "mwnf_reference": "FR 163",
+    "sort_key": 53,
     "start_date": 1905,
     "end_date": 1915,
     "latitude": null,
@@ -2446,7 +2533,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "2398d928-c319-50b3-8b82-b2185dea28d6",
@@ -2461,6 +2549,7 @@
     "searchable": true,
     "owner_reference": "19801216.1",
     "mwnf_reference": "UK 041",
+    "sort_key": 91,
     "start_date": 1865,
     "end_date": 1875,
     "latitude": null,
@@ -2500,7 +2589,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "1f2e44d5-854a-519d-868a-777ceb2535e3",
@@ -2515,6 +2605,7 @@
     "searchable": true,
     "owner_reference": "Cotage CP2856",
     "mwnf_reference": "FR 164",
+    "sort_key": 54,
     "start_date": 1870,
     "end_date": 1880,
     "latitude": null,
@@ -2556,7 +2647,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "68850fe9-86ff-5692-8ae9-7d758c18ca87",
@@ -2571,6 +2663,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TR2 190",
+    "sort_key": 258,
     "start_date": 1905,
     "end_date": 1915,
     "latitude": null,
@@ -2610,7 +2703,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "d6720426-2881-5b4a-8e11-89649a430aa6",
@@ -2625,6 +2719,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "FR 180",
+    "sort_key": 61,
     "start_date": 1860,
     "end_date": 1925,
     "latitude": null,
@@ -2671,7 +2766,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "be009de4-94db-5ccd-b043-8e9fe6838bd7",
@@ -2686,6 +2782,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "QT 001",
+    "sort_key": 218,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -2742,7 +2839,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "ca7cde0f-42ef-5233-9987-adf5389bf28f",
@@ -2757,6 +2855,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "QT 002",
+    "sort_key": 219,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -2815,7 +2914,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "a9495bdc-29e8-5ac4-be85-88883d1f30cd",
@@ -2830,6 +2930,7 @@
     "searchable": true,
     "owner_reference": "1918,0205.6",
     "mwnf_reference": "UK 004",
+    "sort_key": 74,
     "start_date": 1835,
     "end_date": 1845,
     "latitude": null,
@@ -2868,7 +2969,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "bf8ccf55-0b9f-51ab-833d-046d658d52ad",
@@ -2883,6 +2985,7 @@
     "searchable": true,
     "owner_reference": "PORT_00034327_01",
     "mwnf_reference": "AT 096",
+    "sort_key": 8,
     "start_date": 1800,
     "end_date": 1840,
     "latitude": null,
@@ -2927,7 +3030,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "cda0ca19-8310-53b6-88d9-6a4e2fb00a6f",
@@ -2942,6 +3046,7 @@
     "searchable": true,
     "owner_reference": "EPH-ME.883",
     "mwnf_reference": "UK 020",
+    "sort_key": 84,
     "start_date": 1895,
     "end_date": 1905,
     "latitude": null,
@@ -2980,7 +3085,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "30f458b3-4363-5cf5-82c6-91c5e3c06c7e",
@@ -2995,6 +3101,7 @@
     "searchable": true,
     "owner_reference": "EPH-ME.880",
     "mwnf_reference": "UK 023",
+    "sort_key": 85,
     "start_date": 1895,
     "end_date": 1905,
     "latitude": null,
@@ -3033,7 +3140,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "5426a620-cbfc-5b20-bed9-14fa1801de7d",
@@ -3048,6 +3156,7 @@
     "searchable": true,
     "owner_reference": "EPH-ME.892",
     "mwnf_reference": "UK 019",
+    "sort_key": 83,
     "start_date": 1895,
     "end_date": 1905,
     "latitude": null,
@@ -3086,7 +3195,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "8f10719a-7586-5524-9036-a47811acc887",
@@ -3101,6 +3211,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "ET1 003",
+    "sort_key": 23,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -3140,7 +3251,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "d7c8788d-6f4d-5251-abb7-406fabefb7b2",
@@ -3155,6 +3267,7 @@
     "searchable": true,
     "owner_reference": "RESERVE QB-370 (72)-FT 4",
     "mwnf_reference": "FR 197",
+    "sort_key": 73,
     "start_date": 1815,
     "end_date": 1836,
     "latitude": null,
@@ -3199,7 +3312,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "2750ade6-0ba3-536b-a712-3d37388d9bf1",
@@ -3214,6 +3328,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "FR 191",
+    "sort_key": 72,
     "start_date": 1895,
     "end_date": 1905,
     "latitude": null,
@@ -3255,7 +3370,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "3cd5a4c9-7c30-53cb-877b-5bf9e71bca5b",
@@ -3270,6 +3386,7 @@
     "searchable": true,
     "owner_reference": "ENTKB-1-FT6",
     "mwnf_reference": "FR 162",
+    "sort_key": 52,
     "start_date": 1870,
     "end_date": 1880,
     "latitude": null,
@@ -3311,7 +3428,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "b8a6b459-47fa-5a6f-a12b-76e7e938843b",
@@ -3326,6 +3444,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TR2 199",
+    "sort_key": 267,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -3363,7 +3482,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "d9708463-f720-5673-ac88-cf01adf12b47",
@@ -3378,6 +3498,7 @@
     "searchable": true,
     "owner_reference": "9000",
     "mwnf_reference": "GR 004",
+    "sort_key": 94,
     "start_date": 1825,
     "end_date": 1835,
     "latitude": null,
@@ -3417,7 +3538,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "23e1371d-e17b-5b84-a037-47dc18e8eb2f",
@@ -3432,6 +3554,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "QT 007",
+    "sort_key": 223,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -3473,7 +3596,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "b902f002-452f-5bec-8587-b983db9d1182",
@@ -3488,6 +3612,7 @@
     "searchable": true,
     "owner_reference": "1974,0617,0.12.2.75",
     "mwnf_reference": "UK 015",
+    "sort_key": 79,
     "start_date": 1785,
     "end_date": 1795,
     "latitude": null,
@@ -3531,7 +3656,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "ba42b954-f590-57ca-907e-01a3ca4dde77",
@@ -3546,6 +3672,7 @@
     "searchable": true,
     "owner_reference": "PM_GAP_PC.044",
     "mwnf_reference": "TR2 192",
+    "sort_key": 260,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -3584,7 +3711,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "d698b39b-7d12-5410-a70f-c142ce18b236",
@@ -3599,6 +3727,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TR2 195",
+    "sort_key": 263,
     "start_date": 1885,
     "end_date": 1905,
     "latitude": null,
@@ -3637,7 +3766,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "3f21696b-6178-5310-a618-3b1cbb1ec3d6",
@@ -3652,6 +3782,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "FR 183",
+    "sort_key": 64,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -3700,7 +3831,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "13caa9ac-5165-5334-9cdf-31b3219e01b9",
@@ -3715,6 +3847,7 @@
     "searchable": true,
     "owner_reference": "Berbrugger, t. I",
     "mwnf_reference": "DZ 068",
+    "sort_key": 13,
     "start_date": 1825,
     "end_date": 1835,
     "latitude": null,
@@ -3754,7 +3887,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "0dd30a0a-1b26-5aa8-95ed-2abdad17a184",
@@ -3769,6 +3903,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TR2 194",
+    "sort_key": 262,
     "start_date": 1855,
     "end_date": 1870,
     "latitude": null,
@@ -3807,7 +3942,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "89f4e566-e82c-56e3-b94a-d8bd68a1f680",
@@ -3822,6 +3958,7 @@
     "searchable": true,
     "owner_reference": "1974,0617,0.12.2.110",
     "mwnf_reference": "UK 013",
+    "sort_key": 77,
     "start_date": 1785,
     "end_date": 1795,
     "latitude": null,
@@ -3864,7 +4001,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "a57ada78-0cee-53e5-9161-c701a353df82",
@@ -3879,6 +4017,7 @@
     "searchable": true,
     "owner_reference": "SM2006-25",
     "mwnf_reference": "UA 035",
+    "sort_key": 2,
     "start_date": 1880,
     "end_date": 1910,
     "latitude": null,
@@ -3918,7 +4057,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "4b5e4dc3-5bd8-50b3-b3e3-72e9cb04670a",
@@ -3933,6 +4073,7 @@
     "searchable": true,
     "owner_reference": "l-4741-v",
     "mwnf_reference": "PT 068",
+    "sort_key": 214,
     "start_date": 1875,
     "end_date": 1885,
     "latitude": null,
@@ -4028,7 +4169,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "339661cd-4f3b-50e8-ac7b-98082ee3d45c",
@@ -4043,6 +4185,7 @@
     "searchable": true,
     "owner_reference": "1974,0617,0.12.2.123",
     "mwnf_reference": "UK 016",
+    "sort_key": 80,
     "start_date": 1785,
     "end_date": 1795,
     "latitude": null,
@@ -4091,7 +4234,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "c218ec86-d3bb-5c64-b802-3b31940b3669",
@@ -4106,6 +4250,7 @@
     "searchable": true,
     "owner_reference": "l-43948-p",
     "mwnf_reference": "PT 067",
+    "sort_key": 213,
     "start_date": 1880,
     "end_date": 1890,
     "latitude": null,
@@ -4173,7 +4318,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "d92eefc6-b8cb-57be-9e74-3bd00aa19302",
@@ -4188,6 +4334,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "FR 186",
+    "sort_key": 67,
     "start_date": 1875,
     "end_date": 1885,
     "latitude": null,
@@ -4231,7 +4378,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "82a512d3-aced-55a2-b8b4-370dfafb5ffc",
@@ -4246,6 +4394,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "FR 187",
+    "sort_key": 68,
     "start_date": 1875,
     "end_date": 1885,
     "latitude": null,
@@ -4289,7 +4438,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "f99fda0f-bbfe-5494-9147-d4cccb13620e",
@@ -4304,6 +4454,7 @@
     "searchable": true,
     "owner_reference": "ENTDN-1(LEVY,Emile/10)-ROUL",
     "mwnf_reference": "FR 093",
+    "sort_key": 49,
     "start_date": 1875,
     "end_date": 1885,
     "latitude": null,
@@ -4349,7 +4500,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "8a730c5e-8120-5c99-a9fa-3fffc09ae06e",
@@ -4364,6 +4516,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "FR 179",
+    "sort_key": 60,
     "start_date": 1860,
     "end_date": 1870,
     "latitude": null,
@@ -4407,7 +4560,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "229ce446-298c-5552-9810-3b37da02fac9",
@@ -4422,6 +4576,7 @@
     "searchable": true,
     "owner_reference": "1974,0617,0.12.1.100",
     "mwnf_reference": "UK 014",
+    "sort_key": 78,
     "start_date": 1785,
     "end_date": 1795,
     "latitude": null,
@@ -4464,7 +4619,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "19f232dc-5ab5-59c1-9ebb-efa8da82d771",
@@ -4479,6 +4635,7 @@
     "searchable": true,
     "owner_reference": "1974,0617,0.12.2.11",
     "mwnf_reference": "UK 017",
+    "sort_key": 81,
     "start_date": 1785,
     "end_date": 1795,
     "latitude": null,
@@ -4523,7 +4680,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "e3bca328-205b-530c-8cb6-99cd21d8c8dd",
@@ -4538,6 +4696,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TR2 038",
+    "sort_key": 248,
     "start_date": 1850,
     "end_date": 1900,
     "latitude": null,
@@ -4576,7 +4735,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "f9788b95-591f-522c-bd57-84003553fdd9",
@@ -4591,6 +4751,7 @@
     "searchable": true,
     "owner_reference": "SHM 12481-K.618",
     "mwnf_reference": "TR2 017",
+    "sort_key": 243,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -4635,7 +4796,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "e50ae40d-d2e5-50ff-9f8d-f861d8f298d4",
@@ -4650,6 +4812,7 @@
     "searchable": true,
     "owner_reference": "IG 1791",
     "mwnf_reference": "DZ 089",
+    "sort_key": 14,
     "start_date": 1840,
     "end_date": 1850,
     "latitude": null,
@@ -4692,7 +4855,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "c671443a-8a37-5c35-975f-840074e8db8a",
@@ -4707,6 +4871,7 @@
     "searchable": true,
     "owner_reference": "PM_GAP_PC.026",
     "mwnf_reference": "TR2 191",
+    "sort_key": 259,
     "start_date": 1905,
     "end_date": 1915,
     "latitude": null,
@@ -4748,7 +4913,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "59da1fe4-84c5-5f28-93ff-51acc78bc1c4",
@@ -4763,6 +4929,7 @@
     "searchable": true,
     "owner_reference": "Classeur 1 - 7",
     "mwnf_reference": "DZ 159",
+    "sort_key": 19,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -4796,7 +4963,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "6e335928-9fa2-5b6f-93cb-9088b371f464",
@@ -4811,6 +4979,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "QT 010",
+    "sort_key": 226,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -4853,7 +5022,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "204ad655-e0e1-593a-b96e-0e6675438945",
@@ -4868,6 +5038,7 @@
     "searchable": true,
     "owner_reference": "inv. 3369/g",
     "mwnf_reference": "IT2 096",
+    "sort_key": 107,
     "start_date": 1875,
     "end_date": 1885,
     "latitude": null,
@@ -4912,7 +5083,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "044d3688-09a9-5686-9435-b466fd271998",
@@ -4927,6 +5099,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "PD 038",
+    "sort_key": 290,
     "start_date": null,
     "end_date": null,
     "latitude": null,
@@ -4955,7 +5128,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "6fa4350a-7cda-52e2-97c1-1c3d881b5df8",
@@ -4970,6 +5144,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "PD 034",
+    "sort_key": 286,
     "start_date": null,
     "end_date": null,
     "latitude": null,
@@ -5000,7 +5175,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "8d0345df-1e22-5450-8f37-706dc5be7d91",
@@ -5015,6 +5191,7 @@
     "searchable": true,
     "owner_reference": "inv. 4897/g",
     "mwnf_reference": "IT2 094",
+    "sort_key": 106,
     "start_date": 1875,
     "end_date": 1885,
     "latitude": null,
@@ -5059,7 +5236,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "20742252-5d4f-565f-8b1e-0849b9510ddd",
@@ -5074,6 +5252,7 @@
     "searchable": true,
     "owner_reference": "PORT_00034284_01",
     "mwnf_reference": "AT 092",
+    "sort_key": 7,
     "start_date": 1845,
     "end_date": 1855,
     "latitude": null,
@@ -5118,7 +5297,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "265166ce-7d9f-52c0-a009-313f87c38fb0",
@@ -5133,6 +5313,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "PD 049",
+    "sort_key": 291,
     "start_date": null,
     "end_date": null,
     "latitude": null,
@@ -5163,7 +5344,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "d4b91f7f-5f4c-56e7-8096-d80f97b5f6ef",
@@ -5178,6 +5360,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "PD 020",
+    "sort_key": 273,
     "start_date": null,
     "end_date": null,
     "latitude": null,
@@ -5208,7 +5391,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "0dda7d39-b57f-5849-bcea-6897a0d0d4be",
@@ -5223,6 +5407,7 @@
     "searchable": true,
     "owner_reference": "5958",
     "mwnf_reference": "MC 026",
+    "sort_key": 212,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -5273,7 +5458,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "52bc1f5c-19f1-5c15-8794-630ecd367289",
@@ -5288,6 +5474,7 @@
     "searchable": true,
     "owner_reference": "74,086",
     "mwnf_reference": "JO 035",
+    "sort_key": 133,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -5338,7 +5525,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "2739eecb-f1a1-5544-8ead-dcf31ff17148",
@@ -5353,6 +5541,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "IT1 079",
+    "sort_key": 104,
     "start_date": 1885,
     "end_date": 1895,
     "latitude": null,
@@ -5389,7 +5578,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "c2ef4889-9f51-575f-8794-b1fe85502111",
@@ -5404,6 +5594,7 @@
     "searchable": true,
     "owner_reference": "112b; 113a",
     "mwnf_reference": "TR2 187",
+    "sort_key": 255,
     "start_date": 1700,
     "end_date": 1800,
     "latitude": null,
@@ -5461,7 +5652,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "b25ced0a-8fbc-5812-85b3-eb1df7ad87a4",
@@ -5476,6 +5668,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TR2 189",
+    "sort_key": 257,
     "start_date": 1700,
     "end_date": 1800,
     "latitude": null,
@@ -5519,7 +5712,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "6204d094-907f-5ef3-b378-936a43e07247",
@@ -5534,6 +5728,7 @@
     "searchable": true,
     "owner_reference": "55b",
     "mwnf_reference": "TR2 188",
+    "sort_key": 256,
     "start_date": 1700,
     "end_date": 1800,
     "latitude": null,
@@ -5577,7 +5772,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "a12c9928-1d6f-5b1e-814c-74692d5b8de6",
@@ -5592,6 +5788,7 @@
     "searchable": true,
     "owner_reference": "PORT_00098461_01",
     "mwnf_reference": "AT 067",
+    "sort_key": 6,
     "start_date": 1875,
     "end_date": 1885,
     "latitude": null,
@@ -5636,7 +5833,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "178d2db5-fbc1-5e5a-8ce8-245dc22c7cea",
@@ -5651,6 +5849,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "QT 011",
+    "sort_key": 227,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -5690,7 +5889,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "2820044b-9046-518a-901e-821f3cb8b715",
@@ -5705,6 +5905,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "QT 013",
+    "sort_key": 229,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -5769,7 +5970,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "865fb995-6617-5b7a-9f9e-71a7a96732e5",
@@ -5784,6 +5986,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "QT 012",
+    "sort_key": 228,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -5832,7 +6035,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "699fbe74-5142-545f-991c-73824a07527f",
@@ -5847,6 +6051,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TR2 196",
+    "sort_key": 264,
     "start_date": 1895,
     "end_date": 1905,
     "latitude": null,
@@ -5893,7 +6098,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "59e106e1-b0a2-5505-af4e-7abfde04a90a",
@@ -5908,6 +6114,7 @@
     "searchable": true,
     "owner_reference": "78,021",
     "mwnf_reference": "JO 045",
+    "sort_key": 139,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -6015,7 +6222,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "9aa9bf06-9414-5502-8c25-a49ce6269462",
@@ -6030,6 +6238,7 @@
     "searchable": true,
     "owner_reference": "79,043",
     "mwnf_reference": "JO 046",
+    "sort_key": 140,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -6073,7 +6282,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "077c68fe-2e6b-58e1-8e7b-c457e2fe3a33",
@@ -6088,6 +6298,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "MC 022",
+    "sort_key": 208,
     "start_date": 1900,
     "end_date": 1910,
     "latitude": null,
@@ -6131,7 +6342,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "07fa4973-f69d-57f4-8e6d-caeb88f75252",
@@ -6146,6 +6358,7 @@
     "searchable": true,
     "owner_reference": "1470 & 2219",
     "mwnf_reference": "MC 001",
+    "sort_key": 188,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -6192,7 +6405,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "50134a0e-a943-5f25-a36c-43032ad0dd5e",
@@ -6207,6 +6421,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "FR 181",
+    "sort_key": 62,
     "start_date": 1895,
     "end_date": 1905,
     "latitude": null,
@@ -6253,7 +6468,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "30b8ffa8-c9e2-5376-85c7-4955c327cf33",
@@ -6268,6 +6484,7 @@
     "searchable": true,
     "owner_reference": "74,062",
     "mwnf_reference": "JO 021",
+    "sort_key": 121,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -6309,7 +6526,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "3a359947-9b29-545c-9931-7f7be38d3ff5",
@@ -6324,6 +6542,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 046",
+    "sort_key": 147,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -6365,7 +6584,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "bc65e295-73e5-5ae4-84e4-1777b2658828",
@@ -6380,6 +6600,7 @@
     "searchable": true,
     "owner_reference": "72,135",
     "mwnf_reference": "JO 009",
+    "sort_key": 116,
     "start_date": 1895,
     "end_date": 1905,
     "latitude": null,
@@ -6418,7 +6639,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "caccb7ea-2e4d-5085-b38b-eaad85d82020",
@@ -6433,6 +6655,7 @@
     "searchable": true,
     "owner_reference": "72.122",
     "mwnf_reference": "JO 008",
+    "sort_key": 115,
     "start_date": 1795,
     "end_date": 1805,
     "latitude": null,
@@ -6472,7 +6695,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "16c4b489-744b-54ba-b2f9-e9d429647ac5",
@@ -6487,6 +6711,7 @@
     "searchable": true,
     "owner_reference": "Inv. DCIII",
     "mwnf_reference": "IT2 001",
+    "sort_key": 105,
     "start_date": 1805,
     "end_date": 1815,
     "latitude": null,
@@ -6531,7 +6756,12 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": {
+      "en": [
+        "Costamagna, A., *La raffinatezza e il lusso: lo \"stile\" Borghese dal cardinale Scipione ai principi Camillo e Paolina in quattro piccoli \"tesori\" artistici*, Rome: Galleria Borghese, 2005: 23–27."
+      ]
+    }
   },
   {
     "id": "272aabb1-2d59-5faa-9ce5-a28c1305a906",
@@ -6546,6 +6776,7 @@
     "searchable": true,
     "owner_reference": "78",
     "mwnf_reference": "JO 041",
+    "sort_key": 137,
     "start_date": 1900,
     "end_date": 1910,
     "latitude": null,
@@ -6592,7 +6823,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "5d377e78-b054-59b0-820b-7328307c7e77",
@@ -6607,6 +6839,7 @@
     "searchable": true,
     "owner_reference": "78",
     "mwnf_reference": "JO 040",
+    "sort_key": 136,
     "start_date": 1900,
     "end_date": 1910,
     "latitude": null,
@@ -6650,7 +6883,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "9b7f13f5-9188-59a0-bf2d-8b4f7c9b66cb",
@@ -6665,6 +6899,7 @@
     "searchable": true,
     "owner_reference": "78,108",
     "mwnf_reference": "JO 029",
+    "sort_key": 128,
     "start_date": 1900,
     "end_date": 1910,
     "latitude": null,
@@ -6714,7 +6949,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "602e2e1a-614b-533b-b171-c2a7bb60bc72",
@@ -6729,6 +6965,7 @@
     "searchable": true,
     "owner_reference": "17121, 17122, 17128",
     "mwnf_reference": "MC 012",
+    "sort_key": 198,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -6779,7 +7016,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "701d0273-bf02-5200-8f32-6dab9287106b",
@@ -6794,6 +7032,7 @@
     "searchable": true,
     "owner_reference": "5864",
     "mwnf_reference": "MC 009",
+    "sort_key": 195,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -6843,7 +7082,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "9a135c4c-830c-5fdd-a5e6-61129754ecfd",
@@ -6858,6 +7098,7 @@
     "searchable": true,
     "owner_reference": "10489",
     "mwnf_reference": "MC 008",
+    "sort_key": 194,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -6904,7 +7145,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "3385951b-c80c-5d8e-8659-f32b8e5ee6a7",
@@ -6919,6 +7161,7 @@
     "searchable": true,
     "owner_reference": "13075",
     "mwnf_reference": "MC 011",
+    "sort_key": 197,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -6965,7 +7208,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "0eb45a82-3f02-52db-8222-86625075ccdf",
@@ -6980,6 +7224,7 @@
     "searchable": true,
     "owner_reference": "4326",
     "mwnf_reference": "MC 014",
+    "sort_key": 200,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -7025,7 +7270,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "279e1f50-df40-5f44-a5e0-e9a46ddf29b7",
@@ -7040,6 +7286,7 @@
     "searchable": true,
     "owner_reference": "7285",
     "mwnf_reference": "MC 015",
+    "sort_key": 201,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -7081,7 +7328,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "593969dc-7368-5182-961d-c81a464474fc",
@@ -7096,6 +7344,7 @@
     "searchable": true,
     "owner_reference": "4965",
     "mwnf_reference": "MC 007",
+    "sort_key": 193,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -7144,7 +7393,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "9729e384-0aab-59c6-bb73-2a5621d81218",
@@ -7159,6 +7409,7 @@
     "searchable": true,
     "owner_reference": "6604",
     "mwnf_reference": "MC 003",
+    "sort_key": 189,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -7209,7 +7460,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "d7bfd409-e2ad-54bc-aea9-cbf7cee1a22d",
@@ -7224,6 +7476,7 @@
     "searchable": true,
     "owner_reference": "12339 & 12340",
     "mwnf_reference": "MC 004",
+    "sort_key": 190,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -7273,7 +7526,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "d3db70b3-c132-5835-9372-de3aadb98307",
@@ -7288,6 +7542,7 @@
     "searchable": true,
     "owner_reference": "SHM 1555-K.245, SHM 1556-K.246, SHM 1557-K.247",
     "mwnf_reference": "TR2 019",
+    "sort_key": 245,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -7336,7 +7591,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "b814bde1-48f9-5356-8789-4fecae32bde0",
@@ -7351,6 +7607,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "MC 013",
+    "sort_key": 199,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -7392,7 +7649,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "56bae231-ad09-5568-8e83-1f1aa7115444",
@@ -7407,6 +7665,7 @@
     "searchable": true,
     "owner_reference": "790",
     "mwnf_reference": "MC 006",
+    "sort_key": 192,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -7456,7 +7715,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "529b4a95-033c-586c-b6c2-ba606e63c4aa",
@@ -7471,6 +7731,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 135",
+    "sort_key": 177,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -7509,7 +7770,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "9c6f1f64-15f3-5d35-93ad-16dc50cc2b9f",
@@ -7524,6 +7786,7 @@
     "searchable": true,
     "owner_reference": "MT088390",
     "mwnf_reference": "SP 113",
+    "sort_key": 42,
     "start_date": 1910,
     "end_date": 1935,
     "latitude": null,
@@ -7565,7 +7828,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "89881283-d829-5946-bd7c-505438d8c8c0",
@@ -7580,6 +7844,7 @@
     "searchable": true,
     "owner_reference": "M.68.51.18a-b",
     "mwnf_reference": "US1 001",
+    "sort_key": 271,
     "start_date": 1915,
     "end_date": 1925,
     "latitude": null,
@@ -7617,7 +7882,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "f9783bd6-7a5b-5ca2-8a70-781a2af32872",
@@ -7632,6 +7898,7 @@
     "searchable": true,
     "owner_reference": "79,058",
     "mwnf_reference": "JO 031",
+    "sort_key": 129,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -7722,7 +7989,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "71d1bb15-43f9-5e5d-8a1d-7e157badf90e",
@@ -7737,6 +8005,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 136",
+    "sort_key": 178,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -7776,7 +8045,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "94d92226-8356-5023-81bd-a96c6c114974",
@@ -7791,6 +8061,7 @@
     "searchable": true,
     "owner_reference": "MNAD15196",
     "mwnf_reference": "SP 059",
+    "sort_key": 32,
     "start_date": 1905,
     "end_date": 1840,
     "latitude": null,
@@ -7830,7 +8101,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "e84c1d50-6a52-5437-9881-f6dd95677f63",
@@ -7845,6 +8117,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "PD 024",
+    "sort_key": 277,
     "start_date": null,
     "end_date": null,
     "latitude": null,
@@ -7875,7 +8148,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "a95b3b6a-66a7-5a79-99bd-6be598fec282",
@@ -7890,6 +8164,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TR2 001",
+    "sort_key": 239,
     "start_date": 1850,
     "end_date": 1860,
     "latitude": null,
@@ -7930,7 +8205,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "dfd2eeea-301b-506a-85f9-f9ad927ce8f2",
@@ -7945,6 +8221,7 @@
     "searchable": true,
     "owner_reference": "71.087",
     "mwnf_reference": "JO 002",
+    "sort_key": 111,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -7987,7 +8264,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "ddd75581-2e37-5baa-8483-63c54f368af5",
@@ -8002,6 +8280,7 @@
     "searchable": true,
     "owner_reference": "91,003",
     "mwnf_reference": "JO 026",
+    "sort_key": 125,
     "start_date": 1900,
     "end_date": 1910,
     "latitude": null,
@@ -8044,7 +8323,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "54310c6d-87ca-585e-b552-bcb1c5951fe3",
@@ -8059,6 +8339,7 @@
     "searchable": true,
     "owner_reference": "91,004",
     "mwnf_reference": "JO 027",
+    "sort_key": 126,
     "start_date": 1900,
     "end_date": 1910,
     "latitude": null,
@@ -8102,7 +8383,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "7f865df5-a1bf-51f2-943d-4a9bec647c8f",
@@ -8117,6 +8399,7 @@
     "searchable": true,
     "owner_reference": "08/29/97",
     "mwnf_reference": "DZ 024",
+    "sort_key": 10,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -8158,7 +8441,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "a2ba32a3-7747-5b54-b011-e71d3a84e08c",
@@ -8173,6 +8457,7 @@
     "searchable": true,
     "owner_reference": "MT000405",
     "mwnf_reference": "SP 103",
+    "sort_key": 33,
     "start_date": 1805,
     "end_date": 1815,
     "latitude": null,
@@ -8215,7 +8500,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "109ed34a-507a-5652-bb30-736569eca0ac",
@@ -8230,6 +8516,7 @@
     "searchable": true,
     "owner_reference": "2054",
     "mwnf_reference": "JO 050",
+    "sort_key": 142,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -8289,7 +8576,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "b6227f02-1142-5b04-b3af-734ad8573ce6",
@@ -8304,6 +8592,7 @@
     "searchable": true,
     "owner_reference": "inv. 48039; inv. 48042",
     "mwnf_reference": "IT2 099",
+    "sort_key": 109,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -8346,7 +8635,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "1bf2807f-b480-5653-a4f4-e5a1183a5629",
@@ -8361,6 +8651,7 @@
     "searchable": true,
     "owner_reference": "As1968,05.2",
     "mwnf_reference": "UK 026",
+    "sort_key": 87,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -8405,7 +8696,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "0ba2e663-9318-562e-9c2a-099d167e8112",
@@ -8420,6 +8712,7 @@
     "searchable": true,
     "owner_reference": "77,084",
     "mwnf_reference": "JO 034",
+    "sort_key": 132,
     "start_date": 1900,
     "end_date": 1910,
     "latitude": null,
@@ -8479,7 +8772,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "7878caf5-22b7-5137-93bb-b21eeb4df6c5",
@@ -8494,6 +8788,7 @@
     "searchable": true,
     "owner_reference": "MT013961",
     "mwnf_reference": "SP 105",
+    "sort_key": 35,
     "start_date": 1885,
     "end_date": 1895,
     "latitude": null,
@@ -8534,7 +8829,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "3bc9a9b0-a7fe-59d9-9819-5e3a9265f4a4",
@@ -8549,6 +8845,7 @@
     "searchable": true,
     "owner_reference": "1978.1002,1120",
     "mwnf_reference": "UK 040",
+    "sort_key": 90,
     "start_date": 1875,
     "end_date": 1885,
     "latitude": null,
@@ -8587,7 +8884,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "7474b893-ab5b-5cb0-8dbf-1f03e7b4dcb1",
@@ -8602,6 +8900,7 @@
     "searchable": true,
     "owner_reference": "1995_0107_1",
     "mwnf_reference": "UK 039",
+    "sort_key": 89,
     "start_date": 1860,
     "end_date": 1875,
     "latitude": null,
@@ -8643,7 +8942,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "7bd75a35-d206-5701-b425-b077957ef154",
@@ -8658,6 +8958,7 @@
     "searchable": true,
     "owner_reference": "NAF 19951",
     "mwnf_reference": "FR 127",
+    "sort_key": 51,
     "start_date": 1895,
     "end_date": 1905,
     "latitude": null,
@@ -8700,7 +9001,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "bb542d79-d99d-5291-a57c-0b72137d0e2f",
@@ -8715,6 +9017,7 @@
     "searchable": true,
     "owner_reference": "HGM_MHI_3_Fez",
     "mwnf_reference": "AT 050",
+    "sort_key": 5,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -8756,7 +9059,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "823a405a-b8cf-5eeb-af76-1bb8e28081d7",
@@ -8771,6 +9075,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "ET1 089",
+    "sort_key": 29,
     "start_date": 1870,
     "end_date": 1880,
     "latitude": null,
@@ -8809,7 +9114,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "b54a4c02-3027-5de2-965f-2bb5a2395c13",
@@ -8824,6 +9130,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "MC 024",
+    "sort_key": 210,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -8865,7 +9172,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "12ae0ba0-fa77-59bd-a23f-763b7a6f9512",
@@ -8880,6 +9188,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 044",
+    "sort_key": 145,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -8921,7 +9230,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "42b5c7f1-cc74-5b88-8ab4-25e33352b53f",
@@ -8936,6 +9246,7 @@
     "searchable": true,
     "owner_reference": "08/58/97",
     "mwnf_reference": "DZ 180",
+    "sort_key": 22,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -8980,7 +9291,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "54ee640a-4e1d-59a5-ba23-f9a85bf4e010",
@@ -8995,6 +9307,7 @@
     "searchable": true,
     "owner_reference": "08/25/97",
     "mwnf_reference": "DZ 178",
+    "sort_key": 21,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -9038,7 +9351,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "5f958fd8-3a2a-50d4-a26a-9ea8b55e677e",
@@ -9053,6 +9367,7 @@
     "searchable": true,
     "owner_reference": "II.Tb.136",
     "mwnf_reference": "DZ 017",
+    "sort_key": 9,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -9096,7 +9411,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "a69264a8-566e-5e69-9661-65f4191695c9",
@@ -9111,6 +9427,7 @@
     "searchable": true,
     "owner_reference": "SM2006-1406",
     "mwnf_reference": "UA 081",
+    "sort_key": 3,
     "start_date": 1890,
     "end_date": 1910,
     "latitude": null,
@@ -9154,7 +9471,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "8fde581f-45b3-50e0-854f-e74c4857e328",
@@ -9169,6 +9487,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "PD 050",
+    "sort_key": 292,
     "start_date": 1850,
     "end_date": 1950,
     "latitude": null,
@@ -9199,7 +9518,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "7a8205d2-2d3a-59d3-b4bb-d33dce902734",
@@ -9214,6 +9534,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "GR 032",
+    "sort_key": 97,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -9252,7 +9573,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "c3322b4d-5cf0-5412-aee3-1fd52f0cba22",
@@ -9267,6 +9589,7 @@
     "searchable": true,
     "owner_reference": "12341",
     "mwnf_reference": "MC 005",
+    "sort_key": 191,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -9312,7 +9635,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "dbf4dc13-3f6b-5da9-bf05-cfabe7876ad3",
@@ -9327,6 +9651,7 @@
     "searchable": true,
     "owner_reference": "77",
     "mwnf_reference": "JO 032",
+    "sort_key": 130,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -9374,7 +9699,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "f0667100-6159-569b-9a0e-84fec1b968f0",
@@ -9389,6 +9715,7 @@
     "searchable": true,
     "owner_reference": "97,005",
     "mwnf_reference": "JO 028",
+    "sort_key": 127,
     "start_date": 1900,
     "end_date": 1910,
     "latitude": null,
@@ -9445,7 +9772,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "cc3eb98f-be74-5f38-85da-465d5c36d52e",
@@ -9460,6 +9788,7 @@
     "searchable": true,
     "owner_reference": "72,305",
     "mwnf_reference": "JO 020",
+    "sort_key": 120,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -9501,7 +9830,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "b7d0545b-be32-5c47-ab91-272824042882",
@@ -9516,6 +9846,7 @@
     "searchable": true,
     "owner_reference": "76,244",
     "mwnf_reference": "JO 024",
+    "sort_key": 124,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -9561,7 +9892,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "3a2530bf-22b3-5651-bacc-f8a748c678a1",
@@ -9576,6 +9908,7 @@
     "searchable": true,
     "owner_reference": "77,013",
     "mwnf_reference": "JO 038",
+    "sort_key": 134,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -9640,7 +9973,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "73e736ab-49ec-5eea-8f27-af65046fe133",
@@ -9655,6 +9989,7 @@
     "searchable": true,
     "owner_reference": "78",
     "mwnf_reference": "JO 033",
+    "sort_key": 131,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -9702,7 +10037,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "8d188108-655f-550e-b130-a0eb24f32b9c",
@@ -9717,6 +10053,7 @@
     "searchable": true,
     "owner_reference": "76,217",
     "mwnf_reference": "JO 023",
+    "sort_key": 123,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -9761,7 +10098,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "b35c8bf3-6483-54a0-9d62-527c0c2c8618",
@@ -9776,6 +10114,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "PD 023",
+    "sort_key": 276,
     "start_date": null,
     "end_date": null,
     "latitude": null,
@@ -9806,7 +10145,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "e733f2a6-8940-5e1d-ba96-bb338e5c87f6",
@@ -9821,6 +10161,7 @@
     "searchable": true,
     "owner_reference": "MT088368",
     "mwnf_reference": "SP 111",
+    "sort_key": 40,
     "start_date": 1905,
     "end_date": 1925,
     "latitude": null,
@@ -9864,7 +10205,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "541e7afc-c735-5bac-ad3a-928530f9d141",
@@ -9879,6 +10221,7 @@
     "searchable": true,
     "owner_reference": "7124",
     "mwnf_reference": "MC 023",
+    "sort_key": 209,
     "start_date": 1900,
     "end_date": 1910,
     "latitude": null,
@@ -9919,7 +10262,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "b2ddeccc-ca14-5199-bc54-07e8975db8bc",
@@ -9934,6 +10278,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "PD 029",
+    "sort_key": 281,
     "start_date": null,
     "end_date": null,
     "latitude": null,
@@ -9964,7 +10309,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "e826dd7d-b40a-53fb-88ca-e2af297d1f40",
@@ -9979,6 +10325,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 081",
+    "sort_key": 154,
     "start_date": 1800,
     "end_date": 1850,
     "latitude": null,
@@ -10022,7 +10369,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "d35ea140-6436-50e0-a3c8-f37c54eabc12",
@@ -10037,6 +10385,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 080",
+    "sort_key": 153,
     "start_date": 1800,
     "end_date": 1850,
     "latitude": null,
@@ -10080,7 +10429,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "3ab9503a-ce96-572b-920f-f71d81fadf1c",
@@ -10095,6 +10445,7 @@
     "searchable": true,
     "owner_reference": "08/10/97",
     "mwnf_reference": "DZ 037",
+    "sort_key": 12,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -10138,7 +10489,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "44156a31-6bfc-5a44-9e81-6e02ec39aee7",
@@ -10153,6 +10505,7 @@
     "searchable": true,
     "owner_reference": "08/447/07",
     "mwnf_reference": "DZ 123",
+    "sort_key": 16,
     "start_date": 1880,
     "end_date": 1900,
     "latitude": null,
@@ -10196,7 +10549,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "6d50fc9a-40d7-5903-b14d-ddd9bf5e5e84",
@@ -10211,6 +10565,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 079",
+    "sort_key": 152,
     "start_date": 1840,
     "end_date": 1860,
     "latitude": null,
@@ -10254,7 +10609,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "7821de49-1833-5656-935a-de7859fecc1b",
@@ -10269,6 +10625,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 082",
+    "sort_key": 155,
     "start_date": 1840,
     "end_date": 1860,
     "latitude": null,
@@ -10311,7 +10668,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "9f97dfd5-8a30-53f7-9503-d00f973c94b8",
@@ -10326,6 +10684,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 078",
+    "sort_key": 151,
     "start_date": 1860,
     "end_date": 1870,
     "latitude": null,
@@ -10369,7 +10728,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "a11b1d80-b600-57d0-8847-691e4f4f087c",
@@ -10384,6 +10744,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "ET1 063",
+    "sort_key": 24,
     "start_date": null,
     "end_date": null,
     "latitude": null,
@@ -10414,7 +10775,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "3a20e143-6e36-5c47-8630-b7694a01419b",
@@ -10429,6 +10791,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 118",
+    "sort_key": 160,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -10468,7 +10831,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "002afab3-8b58-59e9-ba4f-1241146b156d",
@@ -10483,6 +10847,7 @@
     "searchable": true,
     "owner_reference": "72-514-01A",
     "mwnf_reference": "MO 075",
+    "sort_key": 187,
     "start_date": 1900,
     "end_date": 1920,
     "latitude": null,
@@ -10528,7 +10893,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "b01b920c-bd76-5e6a-b3c9-4e331c550bdd",
@@ -10543,6 +10909,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TR2 202",
+    "sort_key": 270,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -10604,7 +10971,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "83550dcd-d5fe-53bf-ba81-33534dbf86ed",
@@ -10619,6 +10987,7 @@
     "searchable": true,
     "owner_reference": "91,006",
     "mwnf_reference": "JO 018",
+    "sort_key": 119,
     "start_date": 1900,
     "end_date": 1910,
     "latitude": null,
@@ -10660,7 +11029,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "554cc278-49e0-58cd-8147-15ce5f2c7002",
@@ -10675,6 +11045,7 @@
     "searchable": true,
     "owner_reference": "19130208",
     "mwnf_reference": "UK 042",
+    "sort_key": 92,
     "start_date": 1865,
     "end_date": 1875,
     "latitude": null,
@@ -10719,7 +11090,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "7c628f29-8443-5e2e-8926-884729f02df3",
@@ -10734,6 +11106,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TR2 200",
+    "sort_key": 268,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -10774,7 +11147,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "6f8705b6-8b55-55ab-a02e-52dedab4e4de",
@@ -10789,6 +11163,7 @@
     "searchable": true,
     "owner_reference": "13873",
     "mwnf_reference": "MC 021",
+    "sort_key": 207,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -10830,7 +11205,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "559697cf-00f5-5873-897c-b461912bc4f6",
@@ -10845,6 +11221,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "PD 021",
+    "sort_key": 274,
     "start_date": null,
     "end_date": null,
     "latitude": null,
@@ -10875,7 +11252,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "f8c2bcec-57eb-5f11-8bfe-5d3461e46436",
@@ -10890,6 +11268,7 @@
     "searchable": true,
     "owner_reference": "MT010554",
     "mwnf_reference": "SP 110",
+    "sort_key": 39,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -10933,7 +11312,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "26bb48d2-0468-5e95-b709-f3f74817bef6",
@@ -10948,6 +11328,7 @@
     "searchable": true,
     "owner_reference": "13584",
     "mwnf_reference": "MC 017",
+    "sort_key": 203,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -11003,7 +11384,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "69f1c95c-2875-58ff-b85b-10d1c2d2ab83",
@@ -11018,6 +11400,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TN 106",
+    "sort_key": 237,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -11061,7 +11444,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "79fded3c-fc12-5fa3-bff4-6820a231b3e4",
@@ -11076,6 +11460,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TN 018",
+    "sort_key": 233,
     "start_date": 1800,
     "end_date": 1930,
     "latitude": null,
@@ -11118,7 +11503,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "c24b2a8b-d61e-51f2-ade4-e5034310c433",
@@ -11133,6 +11519,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "PD 031",
+    "sort_key": 283,
     "start_date": null,
     "end_date": null,
     "latitude": null,
@@ -11163,7 +11550,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "55519584-25f8-5377-bd87-8e67cbc0dc2c",
@@ -11178,6 +11566,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "QT 014",
+    "sort_key": 230,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -11220,7 +11609,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "d4e16ca8-9008-5f7c-8db0-95fb5e2ccff7",
@@ -11235,6 +11625,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "PD 030",
+    "sort_key": 282,
     "start_date": null,
     "end_date": null,
     "latitude": null,
@@ -11267,7 +11658,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "4b1cc99c-bdcc-51e9-bf03-770c80101277",
@@ -11282,6 +11674,7 @@
     "searchable": true,
     "owner_reference": "13305",
     "mwnf_reference": "MC 016",
+    "sort_key": 202,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -11321,7 +11714,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "14d25094-56e3-5812-add7-3c7c717c6829",
@@ -11336,6 +11730,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 139",
+    "sort_key": 181,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -11373,7 +11768,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "b6c8d2b1-5707-5296-9b1c-9568135cc1ad",
@@ -11388,6 +11784,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "PD 022",
+    "sort_key": 275,
     "start_date": null,
     "end_date": null,
     "latitude": null,
@@ -11418,7 +11815,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "c543fb08-2952-5ab3-ad2d-2483c3b72f18",
@@ -11433,6 +11831,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "ET1 065",
+    "sort_key": 25,
     "start_date": null,
     "end_date": null,
     "latitude": null,
@@ -11463,7 +11862,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "f5eca8aa-876e-503f-b619-df15835f81aa",
@@ -11478,6 +11878,7 @@
     "searchable": true,
     "owner_reference": "09/820/08",
     "mwnf_reference": "DZ 034",
+    "sort_key": 11,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -11523,7 +11924,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "cf7760c0-6a87-5a55-85b5-9801367d91fb",
@@ -11538,6 +11940,7 @@
     "searchable": true,
     "owner_reference": "MT008789",
     "mwnf_reference": "SP 104",
+    "sort_key": 34,
     "start_date": 1845,
     "end_date": 1855,
     "latitude": null,
@@ -11586,7 +11989,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "03fa93d0-4ba6-5345-9362-3c66f5efb5d1",
@@ -11601,6 +12005,7 @@
     "searchable": true,
     "owner_reference": "78",
     "mwnf_reference": "JO 039",
+    "sort_key": 135,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -11643,7 +12048,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "1f14a324-c1e9-5296-b0e9-2ac16800da16",
@@ -11658,6 +12064,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "QT 006",
+    "sort_key": 222,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -11709,7 +12116,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "4a606a35-6d83-50bc-b07e-59f19aa7840a",
@@ -11724,6 +12132,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "ET1 075",
+    "sort_key": 26,
     "start_date": 1865,
     "end_date": 1875,
     "latitude": null,
@@ -11752,7 +12161,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "6faa2e57-f95c-52d9-a61f-402154b53322",
@@ -11767,6 +12177,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "IT1 008",
+    "sort_key": 98,
     "start_date": 1900,
     "end_date": 1910,
     "latitude": null,
@@ -11811,7 +12222,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "4c7b394a-e1a0-5aff-b896-8caf9feaef32",
@@ -11826,6 +12238,7 @@
     "searchable": true,
     "owner_reference": "CR_0066",
     "mwnf_reference": "PT 102",
+    "sort_key": 217,
     "start_date": 1900,
     "end_date": 1910,
     "latitude": null,
@@ -11866,7 +12279,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "0fb21836-e5e1-51dd-ab52-da180f9f90b6",
@@ -11881,6 +12295,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 138",
+    "sort_key": 180,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -11920,7 +12335,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "f1858928-5bad-513c-bdc1-bfdf93efecdb",
@@ -11935,6 +12351,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "MO 052",
+    "sort_key": 183,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -11978,7 +12395,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "a2f41b51-30af-503a-a290-05cb553751f2",
@@ -11993,6 +12411,7 @@
     "searchable": true,
     "owner_reference": "77,127",
     "mwnf_reference": "JO 052",
+    "sort_key": 144,
     "start_date": 1900,
     "end_date": 1910,
     "latitude": null,
@@ -12052,7 +12471,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "e055e6ed-ffba-5b33-a42a-7f9060dc3802",
@@ -12067,6 +12487,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "IT1 078",
+    "sort_key": 103,
     "start_date": 1875,
     "end_date": 1885,
     "latitude": null,
@@ -12103,7 +12524,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "c1679a4a-eb18-5ec1-bd6f-8c176785d5ff",
@@ -12118,6 +12540,7 @@
     "searchable": true,
     "owner_reference": "75,079",
     "mwnf_reference": "JO 022",
+    "sort_key": 122,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -12163,7 +12586,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "6c5fc9c1-bb88-513e-a896-4dd682e2510a",
@@ -12178,6 +12602,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TR2 159",
+    "sort_key": 254,
     "start_date": 1885,
     "end_date": 1895,
     "latitude": null,
@@ -12214,7 +12639,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "70d8300c-308e-5b69-9c40-e4c3750f6ab8",
@@ -12229,6 +12655,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "MO 074",
+    "sort_key": 186,
     "start_date": 1905,
     "end_date": 1915,
     "latitude": null,
@@ -12269,7 +12696,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "a3af0451-b117-5a8d-94ef-bdab1061b00f",
@@ -12284,6 +12712,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "MO 072",
+    "sort_key": 185,
     "start_date": 1905,
     "end_date": 1915,
     "latitude": null,
@@ -12321,7 +12750,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "fec75bc0-970a-59f6-a9b2-f190dcd94f12",
@@ -12336,6 +12766,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "MO 071",
+    "sort_key": 184,
     "start_date": 1905,
     "end_date": 1915,
     "latitude": null,
@@ -12373,7 +12804,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "c88e4cac-7c3a-5acf-8cad-3a3c6bf1777f",
@@ -12388,6 +12820,7 @@
     "searchable": true,
     "owner_reference": "MNAFD1778",
     "mwnf_reference": "SP 010",
+    "sort_key": 30,
     "start_date": 1895,
     "end_date": 1910,
     "latitude": null,
@@ -12428,7 +12861,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "5c6bfb8e-5045-5559-8078-f4e37350944b",
@@ -12443,6 +12877,7 @@
     "searchable": true,
     "owner_reference": "SHM 2540-D.81",
     "mwnf_reference": "TR2 016",
+    "sort_key": 242,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -12481,7 +12916,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "696bbefe-4763-59bf-ad00-3b86378355df",
@@ -12496,6 +12932,7 @@
     "searchable": true,
     "owner_reference": "77,029",
     "mwnf_reference": "JO 051",
+    "sort_key": 143,
     "start_date": 1900,
     "end_date": 1910,
     "latitude": null,
@@ -12540,7 +12977,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "8c28d282-9632-5ae4-81b1-ed79c1035940",
@@ -12555,6 +12993,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "AT 038",
+    "sort_key": 4,
     "start_date": 1865,
     "end_date": 1875,
     "latitude": null,
@@ -12595,7 +13034,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "647bb6c0-14ae-506b-85c5-060226c34178",
@@ -12610,6 +13050,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TR2 197",
+    "sort_key": 265,
     "start_date": 1850,
     "end_date": 1900,
     "latitude": null,
@@ -12650,7 +13091,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "48a64aba-b279-5473-911b-51ced2c8a938",
@@ -12665,6 +13107,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TR2 122",
+    "sort_key": 251,
     "start_date": 1890,
     "end_date": 1910,
     "latitude": null,
@@ -12706,7 +13149,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "d9278f88-7c6f-5ba2-a99d-94b0d6496626",
@@ -12721,6 +13165,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TR2 132",
+    "sort_key": 253,
     "start_date": 1890,
     "end_date": 1910,
     "latitude": null,
@@ -12762,7 +13207,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "af7e1b24-5d7e-5856-900a-6365e01610ba",
@@ -12777,6 +13223,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TR2 124",
+    "sort_key": 252,
     "start_date": 1890,
     "end_date": 1910,
     "latitude": null,
@@ -12818,7 +13265,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "2c003611-f7ea-5e9d-9992-13b824dcddc9",
@@ -12833,6 +13281,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 124",
+    "sort_key": 167,
     "start_date": 1830,
     "end_date": 1910,
     "latitude": null,
@@ -12870,7 +13319,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "54877a94-0bd3-5eff-a7df-cba98f2e5ac9",
@@ -12885,6 +13335,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 119",
+    "sort_key": 161,
     "start_date": 1850,
     "end_date": 1930,
     "latitude": null,
@@ -12923,7 +13374,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "e396b7b2-cb07-51d7-86f1-b131b11dbfe2",
@@ -12938,6 +13390,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TR2 035",
+    "sort_key": 247,
     "start_date": 1865,
     "end_date": 1880,
     "latitude": null,
@@ -12977,7 +13430,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "96e36ed2-2da9-5b5a-b4bb-79b6897cf288",
@@ -12992,6 +13446,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 121",
+    "sort_key": 163,
     "start_date": 1800,
     "end_date": 1890,
     "latitude": null,
@@ -13030,7 +13485,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "5984df39-df0b-5179-8186-0d620e962e8c",
@@ -13045,6 +13501,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 122",
+    "sort_key": 164,
     "start_date": 1810,
     "end_date": 1885,
     "latitude": null,
@@ -13083,7 +13540,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "e71cbefd-c4b2-5e4b-a2b6-9dd7a89e735f",
@@ -13098,6 +13556,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 128",
+    "sort_key": 171,
     "start_date": 1810,
     "end_date": 1890,
     "latitude": null,
@@ -13136,7 +13595,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "62fc4abd-fdb1-5fd8-8b0f-3e89973ffd5d",
@@ -13151,6 +13611,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "PD 025",
+    "sort_key": 278,
     "start_date": null,
     "end_date": null,
     "latitude": null,
@@ -13181,7 +13642,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "f936f85a-a23f-55c1-ba78-3750eb672753",
@@ -13196,6 +13658,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 122",
+    "sort_key": 165,
     "start_date": 1830,
     "end_date": 1885,
     "latitude": null,
@@ -13235,7 +13698,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "bb79165c-62f8-5d78-900d-20714f825e4e",
@@ -13250,6 +13714,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "PD 028",
+    "sort_key": 280,
     "start_date": null,
     "end_date": null,
     "latitude": null,
@@ -13280,7 +13745,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "78ffdbad-67b9-5e33-ad6b-19aeeee48f10",
@@ -13295,6 +13761,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 133",
+    "sort_key": 175,
     "start_date": 1875,
     "end_date": 1920,
     "latitude": null,
@@ -13332,7 +13799,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "f7033496-607e-547b-91fa-2429e3eba90a",
@@ -13347,6 +13815,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 126",
+    "sort_key": 169,
     "start_date": 1810,
     "end_date": 1890,
     "latitude": null,
@@ -13384,7 +13853,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "5213376b-6aff-55de-afcc-32cf7bfb66d1",
@@ -13399,6 +13869,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "IT1 075",
+    "sort_key": 100,
     "start_date": 1880,
     "end_date": 1890,
     "latitude": null,
@@ -13437,7 +13908,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "d68fb94f-f627-54b5-a330-7d4a6b4992ab",
@@ -13452,6 +13924,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 129",
+    "sort_key": 172,
     "start_date": 1845,
     "end_date": 1900,
     "latitude": null,
@@ -13490,7 +13963,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "05d7791f-fc59-5e62-bfee-252400caeca3",
@@ -13505,6 +13979,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 120",
+    "sort_key": 162,
     "start_date": 1820,
     "end_date": 1910,
     "latitude": null,
@@ -13548,7 +14023,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "2e69a533-f8e1-5f1a-92fc-fc2a6fbcefa3",
@@ -13563,6 +14039,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 130",
+    "sort_key": 173,
     "start_date": 1865,
     "end_date": 1920,
     "latitude": null,
@@ -13602,7 +14079,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "5284ca06-d2a1-58f9-b56b-e749fc9d4c22",
@@ -13617,6 +14095,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 123",
+    "sort_key": 166,
     "start_date": 1840,
     "end_date": 1910,
     "latitude": null,
@@ -13657,7 +14136,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "997dbce0-9881-50bc-95f4-a36fa4a0fb35",
@@ -13672,6 +14152,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 125",
+    "sort_key": 168,
     "start_date": 1795,
     "end_date": 1875,
     "latitude": null,
@@ -13712,7 +14193,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "1ded3dd3-7a23-59f6-a90a-327c278ea1a9",
@@ -13727,6 +14209,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 127",
+    "sort_key": 170,
     "start_date": 1835,
     "end_date": 1910,
     "latitude": null,
@@ -13767,7 +14250,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "7482dc94-0a66-563c-a048-83788106efb4",
@@ -13782,6 +14266,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 131",
+    "sort_key": 174,
     "start_date": 1810,
     "end_date": 1890,
     "latitude": null,
@@ -13822,7 +14307,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "9a2b6628-fecf-51cc-8501-edcd12db0810",
@@ -13837,6 +14323,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 134",
+    "sort_key": 176,
     "start_date": 1870,
     "end_date": 1930,
     "latitude": null,
@@ -13875,7 +14362,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "9c1924a4-a7fb-5b06-b261-325af6945c40",
@@ -13890,6 +14378,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "PD 026",
+    "sort_key": 279,
     "start_date": null,
     "end_date": null,
     "latitude": null,
@@ -13920,7 +14409,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "4910bd38-cc21-5b54-81dc-f3e7ee09ef0a",
@@ -13935,6 +14425,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 116",
+    "sort_key": 158,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -13974,7 +14465,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "5384b8df-a79b-54a7-bdbf-0c4918314519",
@@ -13989,6 +14481,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 140",
+    "sort_key": 182,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -14028,7 +14521,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "45581720-95c0-55d1-9d51-2fee196507d7",
@@ -14043,6 +14537,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "ET1 084",
+    "sort_key": 27,
     "start_date": null,
     "end_date": null,
     "latitude": null,
@@ -14073,7 +14568,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "dff63501-6388-5281-9baf-bb1a3d253e7f",
@@ -14088,6 +14584,7 @@
     "searchable": true,
     "owner_reference": "72,198",
     "mwnf_reference": "JO 015",
+    "sort_key": 117,
     "start_date": 1900,
     "end_date": 1910,
     "latitude": null,
@@ -14128,7 +14625,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "7a673124-7bea-543e-8cdf-59c06cdc2216",
@@ -14143,6 +14641,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "IT1 077",
+    "sort_key": 102,
     "start_date": 1865,
     "end_date": 1875,
     "latitude": null,
@@ -14196,7 +14695,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "6361ef20-5b25-59b2-bd56-7f7ed9244291",
@@ -14211,6 +14711,7 @@
     "searchable": true,
     "owner_reference": "701",
     "mwnf_reference": "JO 047",
+    "sort_key": 141,
     "start_date": 1900,
     "end_date": 1910,
     "latitude": null,
@@ -14249,7 +14750,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "a7e91b00-f506-5aa7-8c37-6d1766ce2f71",
@@ -14264,6 +14766,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "ET1 086",
+    "sort_key": 28,
     "start_date": null,
     "end_date": null,
     "latitude": null,
@@ -14294,7 +14797,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "888046f7-3ef2-5941-9017-769431669b16",
@@ -14309,6 +14813,7 @@
     "searchable": true,
     "owner_reference": "72.108",
     "mwnf_reference": "JO 005",
+    "sort_key": 114,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -14348,7 +14853,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "8ccd3080-01c6-56b9-82eb-95127eef1d1d",
@@ -14363,6 +14869,7 @@
     "searchable": true,
     "owner_reference": "1975.383.3",
     "mwnf_reference": "US3 001",
+    "sort_key": 272,
     "start_date": 1900,
     "end_date": 1920,
     "latitude": null,
@@ -14407,7 +14914,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "2183a68a-715b-5bb8-90dd-50fb40a8968f",
@@ -14422,6 +14930,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 064",
+    "sort_key": 149,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -14465,7 +14974,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "7e8724de-fcac-5676-b6cf-6627209a6fcc",
@@ -14480,6 +14990,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "PD 057",
+    "sort_key": 293,
     "start_date": null,
     "end_date": null,
     "latitude": null,
@@ -14513,7 +15024,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "cc9708c7-7639-577d-908b-b4db3b0e057e",
@@ -14528,6 +15040,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "FR 182",
+    "sort_key": 63,
     "start_date": 1910,
     "end_date": 1920,
     "latitude": null,
@@ -14572,7 +15085,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "2f953756-84c0-5583-addd-4a04b14f482f",
@@ -14587,6 +15101,7 @@
     "searchable": true,
     "owner_reference": "MT005811",
     "mwnf_reference": "SP 106",
+    "sort_key": 36,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -14643,7 +15158,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "23edfc09-0c9b-59bb-960f-61e8838f93b3",
@@ -14658,6 +15174,7 @@
     "searchable": true,
     "owner_reference": "MT009286",
     "mwnf_reference": "SP 108",
+    "sort_key": 37,
     "start_date": 1850,
     "end_date": 1860,
     "latitude": null,
@@ -14702,7 +15219,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "4160c0f6-fb41-5587-96d2-e482623adff8",
@@ -14717,6 +15235,7 @@
     "searchable": true,
     "owner_reference": "MT104641",
     "mwnf_reference": "SP 109",
+    "sort_key": 38,
     "start_date": 1855,
     "end_date": 1865,
     "latitude": null,
@@ -14761,7 +15280,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "2d85c81f-8fff-5170-9719-df9f41dbd763",
@@ -14776,6 +15296,7 @@
     "searchable": true,
     "owner_reference": "1110",
     "mwnf_reference": "MC 018",
+    "sort_key": 204,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -14831,7 +15352,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "8951f6af-b5d8-564b-983b-9fd818e52be8",
@@ -14846,6 +15368,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 137",
+    "sort_key": 179,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -14890,7 +15413,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "00dfb034-7745-571e-9003-aff48bf346d0",
@@ -14905,6 +15429,7 @@
     "searchable": true,
     "owner_reference": "78,031",
     "mwnf_reference": "JO 043",
+    "sort_key": 138,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -14968,7 +15493,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "e3f48d7b-3bf0-5b73-ae59-24ec80351340",
@@ -14983,6 +15509,7 @@
     "searchable": true,
     "owner_reference": "inv. 23763",
     "mwnf_reference": "IT2 097",
+    "sort_key": 108,
     "start_date": 1790,
     "end_date": 1800,
     "latitude": null,
@@ -15024,7 +15551,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "ad65725a-43b5-5119-ab17-edebfab3d1ae",
@@ -15039,6 +15567,7 @@
     "searchable": true,
     "owner_reference": "As1991,01.1",
     "mwnf_reference": "UK 025",
+    "sort_key": 86,
     "start_date": 1790,
     "end_date": 1850,
     "latitude": null,
@@ -15084,7 +15613,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "7183dd7e-05a3-5979-8213-ecb804af08fd",
@@ -15099,6 +15629,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "PD 036",
+    "sort_key": 288,
     "start_date": null,
     "end_date": null,
     "latitude": null,
@@ -15131,7 +15662,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "02c23c32-bafe-5d35-af62-5391f4a033ad",
@@ -15146,6 +15678,7 @@
     "searchable": true,
     "owner_reference": "SM2006-357",
     "mwnf_reference": "UA 034",
+    "sort_key": 1,
     "start_date": 1845,
     "end_date": 1855,
     "latitude": null,
@@ -15188,7 +15721,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "c48fdc57-cd90-5cfb-9dc8-c9aa47d3cdb9",
@@ -15203,6 +15737,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "PD 037",
+    "sort_key": 289,
     "start_date": null,
     "end_date": null,
     "latitude": null,
@@ -15233,7 +15768,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "4be86fc9-7fe9-524a-8ea0-665de458829d",
@@ -15248,6 +15784,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "IT1 009",
+    "sort_key": 99,
     "start_date": 1900,
     "end_date": 1910,
     "latitude": null,
@@ -15288,7 +15825,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "cb0b7a18-495f-56e3-8c91-e65d57c357c8",
@@ -15303,6 +15841,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "PD 035",
+    "sort_key": 287,
     "start_date": null,
     "end_date": null,
     "latitude": null,
@@ -15333,7 +15872,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "127b03d6-cf31-58f7-a0b6-ebe35f0e2ec1",
@@ -15348,6 +15888,7 @@
     "searchable": false,
     "owner_reference": null,
     "mwnf_reference": "PD 033",
+    "sort_key": 285,
     "start_date": null,
     "end_date": null,
     "latitude": null,
@@ -15378,7 +15919,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "fc5492b4-b79e-5ab6-acf3-8e4d44f66cbc",
@@ -15393,6 +15935,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "IT1 076",
+    "sort_key": 101,
     "start_date": 1900,
     "end_date": 1910,
     "latitude": null,
@@ -15433,7 +15976,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "714736c9-97a7-5e87-b9d2-fc5d38aed09f",
@@ -15448,6 +15992,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 045",
+    "sort_key": 146,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -15536,7 +16081,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "f9ae9656-29ab-534b-a02c-90fe95d65205",
@@ -15551,6 +16097,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 048",
+    "sort_key": 148,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -15608,7 +16155,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "04c6becd-fdd7-5c20-9596-b48f8a6ce25a",
@@ -15623,6 +16171,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "MC 010",
+    "sort_key": 196,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -15677,7 +16226,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "84d4fca3-e4d2-596e-bea2-0a5eda7a5ccf",
@@ -15692,6 +16242,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 115",
+    "sort_key": 157,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -15736,7 +16287,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "92c6732e-264e-56fc-b2bd-43a71e310d3b",
@@ -15751,6 +16303,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 114",
+    "sort_key": 156,
     "start_date": 1885,
     "end_date": 1895,
     "latitude": null,
@@ -15792,7 +16345,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "61ff0f1e-695e-5970-a8a9-44151ef0e284",
@@ -15807,6 +16361,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 117",
+    "sort_key": 159,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -15849,7 +16404,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "60c41d82-4ce0-5ec0-9037-67792716aba8",
@@ -15864,6 +16420,7 @@
     "searchable": true,
     "owner_reference": "MT088387",
     "mwnf_reference": "SP 112",
+    "sort_key": 41,
     "start_date": 1905,
     "end_date": 1920,
     "latitude": null,
@@ -15909,7 +16466,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "df6c527d-f54f-5563-b918-6ec2da8e94f9",
@@ -15924,6 +16482,7 @@
     "searchable": true,
     "owner_reference": "MT088425",
     "mwnf_reference": "SP 115",
+    "sort_key": 44,
     "start_date": 1910,
     "end_date": 1925,
     "latitude": null,
@@ -15967,7 +16526,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "c2865a20-07ed-57a6-a434-0d7f2bfbe970",
@@ -15982,6 +16542,7 @@
     "searchable": true,
     "owner_reference": "MT088432",
     "mwnf_reference": "SP 116",
+    "sort_key": 45,
     "start_date": 1930,
     "end_date": 1940,
     "latitude": null,
@@ -16025,7 +16586,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "fa113d57-874f-5262-96a7-d769cd7f7fd8",
@@ -16040,6 +16602,7 @@
     "searchable": true,
     "owner_reference": "MT088393",
     "mwnf_reference": "SP 114",
+    "sort_key": 43,
     "start_date": 1930,
     "end_date": 1940,
     "latitude": null,
@@ -16084,7 +16647,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "aef7807d-0cef-5b06-ba3e-6be4aa40ba9c",
@@ -16099,6 +16663,7 @@
     "searchable": true,
     "owner_reference": "PETFOL-VH-284",
     "mwnf_reference": "FR 173",
+    "sort_key": 57,
     "start_date": 1885,
     "end_date": 1900,
     "latitude": null,
@@ -16149,7 +16714,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "59e91077-81f0-5cb2-9fc1-2e7eb98c95ab",
@@ -16164,6 +16730,7 @@
     "searchable": true,
     "owner_reference": "PETFOL-VH-284",
     "mwnf_reference": "FR 172",
+    "sort_key": 56,
     "start_date": 1885,
     "end_date": 1900,
     "latitude": null,
@@ -16214,7 +16781,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "dcf06086-9092-5d9d-bf04-d94e167662b6",
@@ -16229,6 +16797,7 @@
     "searchable": true,
     "owner_reference": "PETFOL-VH-284",
     "mwnf_reference": "FR 174",
+    "sort_key": 58,
     "start_date": 1885,
     "end_date": 1900,
     "latitude": null,
@@ -16279,7 +16848,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "522f2144-3034-5e4d-9bc3-6ef8c6f5ecd0",
@@ -16294,6 +16864,7 @@
     "searchable": true,
     "owner_reference": "71,15",
     "mwnf_reference": "JO 004",
+    "sort_key": 113,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -16339,7 +16910,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "08c133b3-6259-5695-84a5-63de2f4fdb57",
@@ -16354,6 +16926,7 @@
     "searchable": true,
     "owner_reference": "RESERVE4-NA-291",
     "mwnf_reference": "FR 122",
+    "sort_key": 50,
     "start_date": 1845,
     "end_date": 1860,
     "latitude": null,
@@ -16396,7 +16969,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "5714f381-6e11-56d5-9801-fef85803c128",
@@ -16411,6 +16985,7 @@
     "searchable": true,
     "owner_reference": "71.056",
     "mwnf_reference": "JO 001",
+    "sort_key": 110,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -16452,7 +17027,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "97603dc7-78b0-567d-995d-706683438f46",
@@ -16467,6 +17043,7 @@
     "searchable": true,
     "owner_reference": "71,103",
     "mwnf_reference": "JO 003",
+    "sort_key": 112,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -16513,7 +17090,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "11568132-d5af-54cf-9a3f-f663abfb4f5b",
@@ -16528,6 +17106,7 @@
     "searchable": true,
     "owner_reference": "72,278",
     "mwnf_reference": "JO 017",
+    "sort_key": 118,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -16569,7 +17148,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "5f40f57f-eab0-5e59-ab8b-a946c85ff75c",
@@ -16584,6 +17164,7 @@
     "searchable": true,
     "owner_reference": "Classeur 1 - 3",
     "mwnf_reference": "DZ 156",
+    "sort_key": 17,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -16621,7 +17202,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "557a3c2b-e69e-533d-a2c9-d263db2c8d12",
@@ -16636,6 +17218,7 @@
     "searchable": true,
     "owner_reference": "As1968,10.23",
     "mwnf_reference": "UK 027",
+    "sort_key": 88,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -16680,7 +17263,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "7145d9d7-3f20-55d9-a385-486cd31761ab",
@@ -16695,6 +17279,7 @@
     "searchable": true,
     "owner_reference": "13867",
     "mwnf_reference": "MC 020",
+    "sort_key": 206,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -16739,7 +17324,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "77fc77a2-454c-58fa-aa16-959029610bb1",
@@ -16754,6 +17340,7 @@
     "searchable": true,
     "owner_reference": "13868",
     "mwnf_reference": "MC 019",
+    "sort_key": 205,
     "start_date": 1890,
     "end_date": 1900,
     "latitude": null,
@@ -16798,7 +17385,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "5f944369-bc84-59f2-a3a6-21c5dda0f6fe",
@@ -16813,6 +17401,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "LB 068",
+    "sort_key": 150,
     "start_date": 1800,
     "end_date": 1900,
     "latitude": null,
@@ -16856,7 +17445,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "afe3b20f-d59e-5494-b4ec-e5a4b9544ad9",
@@ -16871,6 +17461,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TR2 201",
+    "sort_key": 269,
     "start_date": 1940,
     "end_date": 1950,
     "latitude": null,
@@ -16907,7 +17498,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "b6880f81-b97a-53a0-8afb-78259cca0821",
@@ -16922,6 +17514,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TR1 006",
+    "sort_key": 238,
     "start_date": 1850,
     "end_date": 1860,
     "latitude": null,
@@ -16954,7 +17547,8 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "640cbdc1-fd31-5fad-89d3-4deff3b9943f",
@@ -16969,6 +17563,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TN 032",
+    "sort_key": 235,
     "start_date": 1895,
     "end_date": 1905,
     "latitude": null,
@@ -17022,7 +17617,8 @@
     "languages": [
       "en",
       "fr"
-    ]
+    ],
+    "bibliography": null
   },
   {
     "id": "75e14725-44b8-5dc0-b587-1eba09b78832",
@@ -17037,6 +17633,7 @@
     "searchable": true,
     "owner_reference": null,
     "mwnf_reference": "TR2 006",
+    "sort_key": 241,
     "start_date": 1885,
     "end_date": 1895,
     "latitude": null,
@@ -17126,6 +17723,7 @@
     "media": [],
     "languages": [
       "en"
-    ]
+    ],
+    "bibliography": null
   }
 ]
