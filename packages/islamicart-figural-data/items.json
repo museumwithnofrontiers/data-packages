@@ -120,10 +120,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Manuscripts"
+        "id": "c8032017-c33f-55e1-a151-e29f5fc4d134",
+        "name": "Manuscripts",
+        "names": {
+          "ar": "مخطوطات",
+          "en": "Manuscripts",
+          "fr": "Manuscrits",
+          "es": "Manuscritos"
+        }
       }
     ],
     "media": [],
@@ -135,7 +149,6 @@
       "tr"
     ],
     "sort_key": 37,
-    "show_country": true,
     "export_filename": "object_68ecd47c-38f6-579b-9162-d8283100397d"
   },
   {
@@ -215,10 +228,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Archaeological Objects"
+        "id": "f38a24de-240c-5463-b14d-e1a5f826b32d",
+        "name": "Archaeological Objects",
+        "names": {
+          "ar": "قطع أثرية",
+          "en": "Archaeological Objects",
+          "fr": "Objets archéologiques",
+          "es": "Objetos arqueológicos"
+        }
       },
       {
-        "name": "Sculptures"
+        "id": "decbe529-2594-59e2-ba50-d15b9ea9381b",
+        "name": "Sculptures",
+        "names": {
+          "ar": "تماثيل منحوتات /منحوتات",
+          "en": "Sculptures",
+          "fr": "Sculptures",
+          "es": "Esculturas"
+        }
       }
     ],
     "media": [],
@@ -229,7 +256,6 @@
       "fr"
     ],
     "sort_key": 12,
-    "show_country": true,
     "export_filename": "object_2ce846c0-44cf-593b-a417-5ec441dd4212"
   },
   {
@@ -335,7 +361,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Ceramics"
+        "id": "2d8735bb-4fae-5cce-ac94-058edd1c9b0e",
+        "name": "Ceramics",
+        "names": {
+          "ar": "خزف",
+          "en": "Ceramics",
+          "fr": "Céramique",
+          "es": "Cerámica"
+        }
       }
     ],
     "media": [],
@@ -346,7 +379,6 @@
       "fr"
     ],
     "sort_key": 24,
-    "show_country": true,
     "export_filename": "object_a2dc11cb-45ba-5aad-a8e3-58331496893b"
   },
   {
@@ -431,10 +463,21 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "The Table Is Set"
+        "id": "e7ab71b7-4e32-5d7e-88bc-6dbffbaa4bb2",
+        "name": "The Table Is Set",
+        "names": {
+          "en": "The Table Is Set"
+        }
       },
       {
-        "name": "Ceramics"
+        "id": "2d8735bb-4fae-5cce-ac94-058edd1c9b0e",
+        "name": "Ceramics",
+        "names": {
+          "ar": "خزف",
+          "en": "Ceramics",
+          "fr": "Céramique",
+          "es": "Cerámica"
+        }
       }
     ],
     "media": [],
@@ -445,7 +488,6 @@
       "fr"
     ],
     "sort_key": 19,
-    "show_country": true,
     "export_filename": "object_3879f402-ef45-5009-af10-a145fd162aa2"
   },
   {
@@ -635,13 +677,31 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Arts in Dialogue"
+        "id": "0a393936-e887-535c-bf34-e7741e566c1d",
+        "name": "Arts in Dialogue",
+        "names": {
+          "en": "Arts in Dialogue"
+        }
       },
       {
-        "name": "Archaeological Objects"
+        "id": "f38a24de-240c-5463-b14d-e1a5f826b32d",
+        "name": "Archaeological Objects",
+        "names": {
+          "ar": "قطع أثرية",
+          "en": "Archaeological Objects",
+          "fr": "Objets archéologiques",
+          "es": "Objetos arqueológicos"
+        }
       },
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       }
     ],
     "media": [],
@@ -652,7 +712,6 @@
       "fr"
     ],
     "sort_key": 5,
-    "show_country": true,
     "export_filename": "object_17666a11-01b4-52c2-96f9-bcfc12f3f7f7"
   },
   {
@@ -747,7 +806,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       }
     ],
     "media": [],
@@ -759,7 +825,6 @@
       "tr"
     ],
     "sort_key": 30,
-    "show_country": true,
     "export_filename": "object_c045f1b5-fdc5-50a6-bd7c-b5339432531f"
   },
   {
@@ -839,7 +904,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Ivory"
+        "id": "f08b46b3-1d48-51a9-ab26-616b903fd6ea",
+        "name": "Ivory",
+        "names": {
+          "ar": "عاج",
+          "en": "Ivory",
+          "fr": "Ivoire",
+          "es": "Marfil"
+        }
       }
     ],
     "media": [],
@@ -850,7 +922,6 @@
       "fr"
     ],
     "sort_key": 20,
-    "show_country": true,
     "export_filename": "object_da060707-c3ba-5ef7-ae57-a5421512ca1b"
   },
   {
@@ -920,7 +991,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Ceramics"
+        "id": "2d8735bb-4fae-5cce-ac94-058edd1c9b0e",
+        "name": "Ceramics",
+        "names": {
+          "ar": "خزف",
+          "en": "Ceramics",
+          "fr": "Céramique",
+          "es": "Cerámica"
+        }
       }
     ],
     "media": [],
@@ -931,7 +1009,6 @@
       "fr"
     ],
     "sort_key": 22,
-    "show_country": true,
     "export_filename": "object_9e38c5ee-2be1-5810-be6d-783f681533c7"
   },
   {
@@ -1017,7 +1094,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Ceramics"
+        "id": "2d8735bb-4fae-5cce-ac94-058edd1c9b0e",
+        "name": "Ceramics",
+        "names": {
+          "ar": "خزف",
+          "en": "Ceramics",
+          "fr": "Céramique",
+          "es": "Cerámica"
+        }
       }
     ],
     "media": [],
@@ -1028,7 +1112,6 @@
       "fr"
     ],
     "sort_key": 36,
-    "show_country": true,
     "export_filename": "object_b4039c69-caaf-5330-a68e-4354845b82a9"
   },
   {
@@ -1113,7 +1196,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Ceramics"
+        "id": "2d8735bb-4fae-5cce-ac94-058edd1c9b0e",
+        "name": "Ceramics",
+        "names": {
+          "ar": "خزف",
+          "en": "Ceramics",
+          "fr": "Céramique",
+          "es": "Cerámica"
+        }
       }
     ],
     "media": [],
@@ -1124,7 +1214,6 @@
       "fr"
     ],
     "sort_key": 33,
-    "show_country": true,
     "export_filename": "object_8c95b79c-1630-52c9-b76b-3d50a79d2673"
   },
   {
@@ -1198,7 +1287,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Ceramics"
+        "id": "2d8735bb-4fae-5cce-ac94-058edd1c9b0e",
+        "name": "Ceramics",
+        "names": {
+          "ar": "خزف",
+          "en": "Ceramics",
+          "fr": "Céramique",
+          "es": "Cerámica"
+        }
       }
     ],
     "media": [],
@@ -1209,7 +1305,6 @@
       "fr"
     ],
     "sort_key": 35,
-    "show_country": true,
     "export_filename": "object_074a1fed-663f-52de-8637-7774fe3a0861"
   },
   {
@@ -1290,10 +1385,21 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "The Table Is Set"
+        "id": "e7ab71b7-4e32-5d7e-88bc-6dbffbaa4bb2",
+        "name": "The Table Is Set",
+        "names": {
+          "en": "The Table Is Set"
+        }
       },
       {
-        "name": "Glass"
+        "id": "44587d84-d4bb-5db4-8fd3-bdaf8bbcb30a",
+        "name": "Glass",
+        "names": {
+          "ar": "زجاج",
+          "en": "Glass",
+          "fr": "Verre",
+          "es": "Vidrio"
+        }
       }
     ],
     "media": [],
@@ -1304,7 +1410,6 @@
       "fr"
     ],
     "sort_key": 21,
-    "show_country": true,
     "export_filename": "object_e69c15fd-110a-59c2-9a6e-7ae708a7ea8e"
   },
   {
@@ -1394,10 +1499,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       }
     ],
     "media": [],
@@ -1408,7 +1527,6 @@
       "fr"
     ],
     "sort_key": 32,
-    "show_country": true,
     "export_filename": "object_21c42fcf-6ea0-5b03-806f-1c26bfd70692"
   },
   {
@@ -1564,10 +1682,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Architectural Elements"
+        "id": "7e6bf0d0-fc65-528e-a454-e02f4928bf91",
+        "name": "Architectural Elements",
+        "names": {
+          "ar": "عناصر معمارية",
+          "en": "Architectural Elements",
+          "fr": "Eléments architecturaux",
+          "es": "Elmentos arquitectónicos"
+        }
       },
       {
-        "name": "Sculptures"
+        "id": "decbe529-2594-59e2-ba50-d15b9ea9381b",
+        "name": "Sculptures",
+        "names": {
+          "ar": "تماثيل منحوتات /منحوتات",
+          "en": "Sculptures",
+          "fr": "Sculptures",
+          "es": "Esculturas"
+        }
       }
     ],
     "media": [],
@@ -1579,7 +1711,6 @@
       "tr"
     ],
     "sort_key": 28,
-    "show_country": true,
     "export_filename": "object_bf493827-b9c5-5274-9a0c-39fb761a93e1"
   },
   {
@@ -1665,7 +1796,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Mosaics"
+        "id": "37b58be3-f63e-515f-b0e6-1bdfa27095a4",
+        "name": "Mosaics",
+        "names": {
+          "ar": "فسيفساء",
+          "en": "Mosaics",
+          "fr": "Mosaïques",
+          "es": "Mosaicos"
+        }
       }
     ],
     "media": [],
@@ -1676,7 +1814,6 @@
       "fr"
     ],
     "sort_key": 1,
-    "show_country": true,
     "export_filename": "object_486238d7-a097-5c5c-aed4-3125d1f36409"
   },
   {
@@ -1770,13 +1907,31 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Water in Islam"
+        "id": "8635ee08-9015-5583-8d09-526c932e8d36",
+        "name": "Water in Islam",
+        "names": {
+          "en": "Water in Islam"
+        }
       },
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
-        "name": "Sculptures"
+        "id": "decbe529-2594-59e2-ba50-d15b9ea9381b",
+        "name": "Sculptures",
+        "names": {
+          "ar": "تماثيل منحوتات /منحوتات",
+          "en": "Sculptures",
+          "fr": "Sculptures",
+          "es": "Esculturas"
+        }
       }
     ],
     "media": [],
@@ -1787,7 +1942,6 @@
       "fr"
     ],
     "sort_key": 13,
-    "show_country": true,
     "export_filename": "object_fc0f934c-a60f-5984-b826-24611c304045"
   },
   {
@@ -1894,7 +2048,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Sculptures"
+        "id": "decbe529-2594-59e2-ba50-d15b9ea9381b",
+        "name": "Sculptures",
+        "names": {
+          "ar": "تماثيل منحوتات /منحوتات",
+          "en": "Sculptures",
+          "fr": "Sculptures",
+          "es": "Esculturas"
+        }
       }
     ],
     "media": [],
@@ -1906,7 +2067,6 @@
       "fr"
     ],
     "sort_key": 8,
-    "show_country": true,
     "export_filename": "object_d2379132-91f2-5a63-8508-ac615d5bf783"
   },
   {
@@ -2014,10 +2174,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Ceramics"
+        "id": "2d8735bb-4fae-5cce-ac94-058edd1c9b0e",
+        "name": "Ceramics",
+        "names": {
+          "ar": "خزف",
+          "en": "Ceramics",
+          "fr": "Céramique",
+          "es": "Cerámica"
+        }
       }
     ],
     "media": [],
@@ -2028,7 +2202,6 @@
       "fr"
     ],
     "sort_key": 17,
-    "show_country": true,
     "export_filename": "object_f5b2109e-d0d5-5d0d-bfe9-a0c8b044bdd8"
   },
   {
@@ -2130,10 +2303,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Archaeological Objects"
+        "id": "f38a24de-240c-5463-b14d-e1a5f826b32d",
+        "name": "Archaeological Objects",
+        "names": {
+          "ar": "قطع أثرية",
+          "en": "Archaeological Objects",
+          "fr": "Objets archéologiques",
+          "es": "Objetos arqueológicos"
+        }
       },
       {
-        "name": "Wall paintings and frescoes"
+        "id": "728038a5-a956-5e3c-8b81-1647e31437fd",
+        "name": "Wall paintings and frescoes",
+        "names": {
+          "ar": "لوحات جدارية و جصية",
+          "en": "Wall paintings and frescoes",
+          "fr": "Peintures murales et fresques",
+          "es": "Pinturas de pared y frescos"
+        }
       }
     ],
     "media": [],
@@ -2144,7 +2331,6 @@
       "fr"
     ],
     "sort_key": 2,
-    "show_country": true,
     "export_filename": "object_3a0eac5c-b039-57d4-9958-f23bbfce364b"
   },
   {
@@ -2230,10 +2416,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Archaeological Objects"
+        "id": "f38a24de-240c-5463-b14d-e1a5f826b32d",
+        "name": "Archaeological Objects",
+        "names": {
+          "ar": "قطع أثرية",
+          "en": "Archaeological Objects",
+          "fr": "Objets archéologiques",
+          "es": "Objetos arqueológicos"
+        }
       },
       {
-        "name": "Wall paintings and frescoes"
+        "id": "728038a5-a956-5e3c-8b81-1647e31437fd",
+        "name": "Wall paintings and frescoes",
+        "names": {
+          "ar": "لوحات جدارية و جصية",
+          "en": "Wall paintings and frescoes",
+          "fr": "Peintures murales et fresques",
+          "es": "Pinturas de pared y frescos"
+        }
       }
     ],
     "media": [],
@@ -2244,7 +2444,6 @@
       "fr"
     ],
     "sort_key": 3,
-    "show_country": true,
     "export_filename": "object_3ef00d87-7d99-5046-8489-348689e5698a"
   },
   {
@@ -2335,10 +2534,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Archaeological Objects"
+        "id": "f38a24de-240c-5463-b14d-e1a5f826b32d",
+        "name": "Archaeological Objects",
+        "names": {
+          "ar": "قطع أثرية",
+          "en": "Archaeological Objects",
+          "fr": "Objets archéologiques",
+          "es": "Objetos arqueológicos"
+        }
       },
       {
-        "name": "Wall paintings and frescoes"
+        "id": "728038a5-a956-5e3c-8b81-1647e31437fd",
+        "name": "Wall paintings and frescoes",
+        "names": {
+          "ar": "لوحات جدارية و جصية",
+          "en": "Wall paintings and frescoes",
+          "fr": "Peintures murales et fresques",
+          "es": "Pinturas de pared y frescos"
+        }
       }
     ],
     "media": [],
@@ -2349,7 +2562,6 @@
       "fr"
     ],
     "sort_key": 4,
-    "show_country": true,
     "export_filename": "object_952ab9d3-ae66-55d8-89bd-8e1f14d55203"
   },
   {
@@ -2424,10 +2636,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Archaeological Objects"
+        "id": "f38a24de-240c-5463-b14d-e1a5f826b32d",
+        "name": "Archaeological Objects",
+        "names": {
+          "ar": "قطع أثرية",
+          "en": "Archaeological Objects",
+          "fr": "Objets archéologiques",
+          "es": "Objetos arqueológicos"
+        }
       },
       {
-        "name": "Sculptures"
+        "id": "decbe529-2594-59e2-ba50-d15b9ea9381b",
+        "name": "Sculptures",
+        "names": {
+          "ar": "تماثيل منحوتات /منحوتات",
+          "en": "Sculptures",
+          "fr": "Sculptures",
+          "es": "Esculturas"
+        }
       }
     ],
     "media": [],
@@ -2438,7 +2664,6 @@
       "fr"
     ],
     "sort_key": 14,
-    "show_country": true,
     "export_filename": "object_f5c68eab-37f6-5a2c-b181-f87cfef70a15"
   },
   {
@@ -2536,7 +2761,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Ivory"
+        "id": "f08b46b3-1d48-51a9-ab26-616b903fd6ea",
+        "name": "Ivory",
+        "names": {
+          "ar": "عاج",
+          "en": "Ivory",
+          "fr": "Ivoire",
+          "es": "Marfil"
+        }
       }
     ],
     "media": [],
@@ -2547,7 +2779,6 @@
       "fr"
     ],
     "sort_key": 26,
-    "show_country": true,
     "export_filename": "object_5fabc79b-2bbf-5e74-8917-7452b05d2dd5"
   },
   {
@@ -2650,10 +2881,21 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "The Table Is Set"
+        "id": "e7ab71b7-4e32-5d7e-88bc-6dbffbaa4bb2",
+        "name": "The Table Is Set",
+        "names": {
+          "en": "The Table Is Set"
+        }
       },
       {
-        "name": "Ceramics"
+        "id": "2d8735bb-4fae-5cce-ac94-058edd1c9b0e",
+        "name": "Ceramics",
+        "names": {
+          "ar": "خزف",
+          "en": "Ceramics",
+          "fr": "Céramique",
+          "es": "Cerámica"
+        }
       }
     ],
     "media": [],
@@ -2664,7 +2906,6 @@
       "fr"
     ],
     "sort_key": 18,
-    "show_country": true,
     "export_filename": "object_f182ff55-9430-5024-a039-37fa558855a8"
   },
   {
@@ -2748,7 +2989,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Sculptures"
+        "id": "decbe529-2594-59e2-ba50-d15b9ea9381b",
+        "name": "Sculptures",
+        "names": {
+          "ar": "تماثيل منحوتات /منحوتات",
+          "en": "Sculptures",
+          "fr": "Sculptures",
+          "es": "Esculturas"
+        }
       }
     ],
     "media": [],
@@ -2760,7 +3008,6 @@
       "fr"
     ],
     "sort_key": 9,
-    "show_country": true,
     "export_filename": "object_4c2db764-43bb-574c-9e09-b5f486e451c3"
   },
   {
@@ -2868,10 +3115,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Archaeological Objects"
+        "id": "f38a24de-240c-5463-b14d-e1a5f826b32d",
+        "name": "Archaeological Objects",
+        "names": {
+          "ar": "قطع أثرية",
+          "en": "Archaeological Objects",
+          "fr": "Objets archéologiques",
+          "es": "Objetos arqueológicos"
+        }
       },
       {
-        "name": "Sculptures"
+        "id": "decbe529-2594-59e2-ba50-d15b9ea9381b",
+        "name": "Sculptures",
+        "names": {
+          "ar": "تماثيل منحوتات /منحوتات",
+          "en": "Sculptures",
+          "fr": "Sculptures",
+          "es": "Esculturas"
+        }
       }
     ],
     "media": [],
@@ -2882,7 +3143,6 @@
       "fr"
     ],
     "sort_key": 6,
-    "show_country": true,
     "export_filename": "object_94369548-7782-52b0-adae-f3a0d1f1caf6"
   },
   {
@@ -2980,7 +3240,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Ivory"
+        "id": "f08b46b3-1d48-51a9-ab26-616b903fd6ea",
+        "name": "Ivory",
+        "names": {
+          "ar": "عاج",
+          "en": "Ivory",
+          "fr": "Ivoire",
+          "es": "Marfil"
+        }
       }
     ],
     "media": [],
@@ -2992,7 +3259,6 @@
       "pt"
     ],
     "sort_key": 11,
-    "show_country": true,
     "export_filename": "object_be324a5a-63a0-50d4-ac98-af5bb7d7c6f1"
   },
   {
@@ -3055,7 +3321,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Paintings"
+        "id": "1fc8e6d4-c8c9-55d3-9f11-5d456fadc8df",
+        "name": "Paintings",
+        "names": {
+          "ar": "لوحات",
+          "en": "Paintings",
+          "fr": "Peinture",
+          "es": "Pinturas"
+        }
       }
     ],
     "media": [],
@@ -3066,7 +3339,6 @@
       "fr"
     ],
     "sort_key": 27,
-    "show_country": true,
     "export_filename": "object_bfab383a-8a92-580d-828e-595be606bc38"
   },
   {
@@ -3132,7 +3404,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Archaeological Objects"
+        "id": "f38a24de-240c-5463-b14d-e1a5f826b32d",
+        "name": "Archaeological Objects",
+        "names": {
+          "ar": "قطع أثرية",
+          "en": "Archaeological Objects",
+          "fr": "Objets archéologiques",
+          "es": "Objetos arqueológicos"
+        }
       }
     ],
     "media": [],
@@ -3143,7 +3422,6 @@
       "fr"
     ],
     "sort_key": 15,
-    "show_country": true,
     "export_filename": "object_fcbd9f29-7966-5d95-9485-7fe900be4b80"
   },
   {
@@ -3224,10 +3502,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Portraits"
+        "id": "cccc9580-27c1-5e98-bb29-1bc60602153f",
+        "name": "Portraits",
+        "names": {
+          "ar": "صور شخصية (بورتريه)",
+          "en": "Portraits",
+          "fr": "Portraits",
+          "es": "Retratos"
+        }
       }
     ],
     "media": [],
@@ -3238,7 +3530,6 @@
       "fr"
     ],
     "sort_key": 34,
-    "show_country": true,
     "export_filename": "object_ed505641-7fab-598f-a27b-c58fb38cc49e"
   },
   {
@@ -3331,10 +3622,21 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "The Table Is Set"
+        "id": "e7ab71b7-4e32-5d7e-88bc-6dbffbaa4bb2",
+        "name": "The Table Is Set",
+        "names": {
+          "en": "The Table Is Set"
+        }
       },
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       }
     ],
     "media": [],
@@ -3345,7 +3647,6 @@
       "fr"
     ],
     "sort_key": 7,
-    "show_country": true,
     "export_filename": "object_315346db-710f-5c89-a554-c7db806dc960"
   },
   {
@@ -3417,10 +3718,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
-        "name": "Sculptures"
+        "id": "decbe529-2594-59e2-ba50-d15b9ea9381b",
+        "name": "Sculptures",
+        "names": {
+          "ar": "تماثيل منحوتات /منحوتات",
+          "en": "Sculptures",
+          "fr": "Sculptures",
+          "es": "Esculturas"
+        }
       }
     ],
     "media": [],
@@ -3431,7 +3746,6 @@
       "fr"
     ],
     "sort_key": 16,
-    "show_country": true,
     "export_filename": "object_308e03ea-6946-5a0c-a2aa-392943b0f903"
   },
   {
@@ -3502,7 +3816,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Ceramics"
+        "id": "2d8735bb-4fae-5cce-ac94-058edd1c9b0e",
+        "name": "Ceramics",
+        "names": {
+          "ar": "خزف",
+          "en": "Ceramics",
+          "fr": "Céramique",
+          "es": "Cerámica"
+        }
       }
     ],
     "media": [],
@@ -3513,7 +3834,6 @@
       "fr"
     ],
     "sort_key": 23,
-    "show_country": true,
     "export_filename": "object_ba9c5104-c11e-5d1f-8a1e-ba20fb2ab406"
   },
   {
@@ -3586,7 +3906,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Ceramics"
+        "id": "2d8735bb-4fae-5cce-ac94-058edd1c9b0e",
+        "name": "Ceramics",
+        "names": {
+          "ar": "خزف",
+          "en": "Ceramics",
+          "fr": "Céramique",
+          "es": "Cerámica"
+        }
       }
     ],
     "media": [],
@@ -3598,7 +3925,6 @@
       "it"
     ],
     "sort_key": 31,
-    "show_country": true,
     "export_filename": "object_d209c356-064a-548c-bf26-d4da707c6cfc"
   },
   {
@@ -3710,7 +4036,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Furniture and woodwork"
+        "id": "9c91beb2-7546-52ba-b5a0-4bcb9c406959",
+        "name": "Furniture and woodwork",
+        "names": {
+          "ar": "أثاث و أعمال خشبية",
+          "en": "Furniture and woodwork",
+          "fr": "Meubles et boiseries",
+          "es": "Muebles y carpintería"
+        }
       }
     ],
     "media": [],
@@ -3721,7 +4054,6 @@
       "fr"
     ],
     "sort_key": 10,
-    "show_country": true,
     "export_filename": "object_bf0840a4-cd98-55b6-a59b-9fb15a8371a3"
   },
   {
@@ -3963,7 +4295,11 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "The Table Is Set"
+        "id": "e7ab71b7-4e32-5d7e-88bc-6dbffbaa4bb2",
+        "name": "The Table Is Set",
+        "names": {
+          "en": "The Table Is Set"
+        }
       }
     ],
     "media": [],
@@ -3975,7 +4311,6 @@
       "it"
     ],
     "sort_key": 25,
-    "show_country": true,
     "export_filename": "monument_17d6e18b-8628-5642-bf1b-3e753e6d63d6"
   },
   {
@@ -4073,7 +4408,6 @@
       "fr"
     ],
     "sort_key": 29,
-    "show_country": true,
     "export_filename": "monument_e1e587a5-e3ec-54cd-a541-b98bd284ead1"
   }
 ]
