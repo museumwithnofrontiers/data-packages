@@ -19,62 +19,74 @@
     {
       "code": "ar",
       "id": "ara",
-      "name": "العربية"
+      "name": "العربية",
+      "locale": "ara"
     },
     {
       "code": "cs",
       "id": "ces",
-      "name": "čeština"
+      "name": "čeština",
+      "locale": "ces"
     },
     {
       "code": "de",
       "id": "deu",
-      "name": "Deutsch"
+      "name": "Deutsch",
+      "locale": "deu"
     },
     {
       "code": "el",
       "id": "ell",
-      "name": "Ελληνικά"
+      "name": "Ελληνικά",
+      "locale": "ell"
     },
     {
       "code": "en",
       "id": "eng",
-      "name": "English"
+      "name": "English",
+      "locale": "eng"
     },
     {
       "code": "es",
       "id": "spa",
-      "name": "español"
+      "name": "español",
+      "locale": "spa"
     },
     {
       "code": "fr",
       "id": "fra",
-      "name": "français"
+      "name": "français",
+      "locale": "fra"
     },
     {
       "code": "he",
       "id": "heb",
-      "name": "עברית"
+      "name": "עברית",
+      "locale": "heb"
     },
     {
       "code": "it",
       "id": "ita",
-      "name": "italiano"
+      "name": "italiano",
+      "locale": "ita"
     },
     {
       "code": "pt",
       "id": "por",
-      "name": "português"
+      "name": "português",
+      "locale": "por"
     },
     {
       "code": "sv",
       "id": "swe",
-      "name": "svenska"
+      "name": "svenska",
+      "locale": "swe"
     },
     {
       "code": "tr",
       "id": "tur",
-      "name": "Türkçe"
+      "name": "Türkçe",
+      "locale": "tur"
     }
   ],
   "counts": {
@@ -105,82 +117,82 @@
     {
       "file": "documents/0.ndjson",
       "documents": 594,
-      "sha256": "e79ce53af240baf9d13e94096d55f9f3553c635ca02b6cfb674de8b53c75b9f4"
+      "sha256": "677894e7ac5cddb1e77dc7313e5827f6a763a222685e44f72801ece94b412d96"
     },
     {
       "file": "documents/1.ndjson",
       "documents": 581,
-      "sha256": "103d2696a695ee2485549c980022c6f923a87be25e294365ad1b728c40551b49"
+      "sha256": "a888cba88197a50486e272ae7f313d1cf90d18b23b217b7ad5d0dd6d644f6d94"
     },
     {
       "file": "documents/2.ndjson",
       "documents": 568,
-      "sha256": "2a81a27d068520ad090dd9305cf7a37e3e17f8e5ab3c6c6cf3c7c98fdcc70ffb"
+      "sha256": "77a75937b86f9a1a21016bc6dadaa7f2079b9c9adf455ea22ce23b481bdd3152"
     },
     {
       "file": "documents/3.ndjson",
       "documents": 578,
-      "sha256": "d9cfc08eb978dc8aaf23f7ab38c425e557c57b476488b41c24a703d8ae60edc6"
+      "sha256": "21a3fed578ed7824c8a349b8a24487391779189bf6c64ceee68a9752ebd38ac5"
     },
     {
       "file": "documents/4.ndjson",
       "documents": 594,
-      "sha256": "bfbe18f9b6edf7a7b4e0fecf5a4a576412e0f6d170b44ccf0b1170527f91d296"
+      "sha256": "bc94bb047e707562dd437ec66b5789c7310a7e97e3411afdc0397c4edf39af3e"
     },
     {
       "file": "documents/5.ndjson",
       "documents": 622,
-      "sha256": "17318ab49b3754405dee3f9b89bad2df19913f0c9d422012d5793f998e0ce7f5"
+      "sha256": "6719876d14c0627e62fcd64cc4e5f1ba37be189eacc843763f5456e2cf04f767"
     },
     {
       "file": "documents/6.ndjson",
       "documents": 616,
-      "sha256": "c1459043265595be965ba8a0eb393974bf4dc32a6e6f7fadd74b96775c503429"
+      "sha256": "1193fa07baa93d2d19a9fb13fbcb62abd69a435586916e54a1cb820ca18bf856"
     },
     {
       "file": "documents/7.ndjson",
       "documents": 538,
-      "sha256": "7b3796c6291cb68d3d272eca8660ef35c6231bd631adbcd90b099ecc443e3472"
+      "sha256": "d6eb541d9728e6ead26d4033bcbcdf91f845366d9bd36755fa191b5da74a32d4"
     },
     {
       "file": "documents/8.ndjson",
       "documents": 656,
-      "sha256": "5c1fbf0c59d345aa84e69adba2076b54cefcaee4b48c948e6be7c582039fbf5b"
+      "sha256": "e1f8238ff67eda7c252a77eb0b890629726e648bc1f8426c6f24444e868d809f"
     },
     {
       "file": "documents/9.ndjson",
       "documents": 594,
-      "sha256": "79be71af0c15b5c19b31c927b5c5c15c8a4258b1129fc1864bf54ac745bd987b"
+      "sha256": "9176f0b98993ab87a6db5f8e7d94bb0c0c71ec2f55955c6e46da154be8714469"
     },
     {
       "file": "documents/a.ndjson",
       "documents": 583,
-      "sha256": "b9df1f4cfed831c9a7d8bb4354ee5af1531052faf9da49f223ee7b90bc52d154"
+      "sha256": "f8b51fe07c4ae53fe22c2a21097a2510cfc7264b27b06db25262bc7b9d8a6667"
     },
     {
       "file": "documents/b.ndjson",
       "documents": 602,
-      "sha256": "dc17cdd3855814d3496caf5a6a52735ca217a0927652bd9293b63608a384e4ca"
+      "sha256": "17009878a1b527d4ad8383a74c4b93a07e3ce4957f69e8efd238955f867174f8"
     },
     {
       "file": "documents/c.ndjson",
       "documents": 550,
-      "sha256": "1f69e9c57e2f656c53f6bdc99df402c724bebc4657343144d66fcc421631ad7c"
+      "sha256": "ae329c0f17f4257dda4a44edbe9fee11d4cb7c715cfb7044dcf1f513269d9e09"
     },
     {
       "file": "documents/d.ndjson",
       "documents": 549,
-      "sha256": "e2b342277e39ed8529a4b41fbf2410bafdbcd96422ad0dfaf58abd77c0b53449"
+      "sha256": "e416a6b57b2b8511fcbaaca3d0c166d5ba69efb06e29bc7cdece9078dccc4ac0"
     },
     {
       "file": "documents/e.ndjson",
       "documents": 605,
-      "sha256": "644dcabe42ecd09886fda8f78c1e18789f31de5ec88ed52ebf2e3468f8236c0e"
+      "sha256": "31f3e202fc07dcbfe6460d58374c5b54f2d6294edbbd43bad37e9cf3c00277f5"
     },
     {
       "file": "documents/f.ndjson",
       "documents": 575,
-      "sha256": "be7851e08c69d14baeac1d35fa44f0172f902bdd2a8e04491be04ad57d1dccd8"
+      "sha256": "0e1078b96079bb2d3a0d0edcbd8bb5c26374f73c98ddf751010703782e972c68"
     }
   ]
 }
