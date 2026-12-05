@@ -37,6 +37,55 @@
       "fr": "Découvrir l'Art Baroque",
       "it": "Discover Baroque Art",
       "pt": "Discover Baroque Art"
+    },
+    "period": {
+      "start": 1500,
+      "end": 1800,
+      "step": 25
+    },
+    "timeline": {
+      "countries": [
+        "cze",
+        "deu",
+        "hrv",
+        "hun",
+        "ita",
+        "prt"
+      ],
+      "countries_with_objects": [
+        "cze",
+        "deu",
+        "hrv",
+        "hun",
+        "ita",
+        "prt"
+      ],
+      "years": {
+        "cze": [
+          400,
+          1918
+        ],
+        "deu": [
+          500,
+          1919
+        ],
+        "hrv": [
+          553,
+          1920
+        ],
+        "hun": [
+          670,
+          1920
+        ],
+        "ita": [
+          527,
+          1922
+        ],
+        "prt": [
+          555,
+          1911
+        ]
+      }
     }
   },
   "languages": [
