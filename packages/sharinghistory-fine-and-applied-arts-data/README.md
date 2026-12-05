@@ -1,6 +1,6 @@
 # @museumwnf/sharinghistory-fine-and-applied-arts-data
 
-Static data export — projects: awe.
+Static data export — projects: sharinghistory.
 
 ## Installation
 

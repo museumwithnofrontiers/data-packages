@@ -1,6 +1,6 @@
 # @museumwnf/sharinghistory-music-literature-dance-and-fashion-data
 
-Static data export — projects: awe.
+Static data export — projects: sharinghistory.
 
 ## Installation
 

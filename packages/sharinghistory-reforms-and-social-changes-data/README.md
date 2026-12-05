@@ -1,6 +1,6 @@
 # @museumwnf/sharinghistory-reforms-and-social-changes-data
 
-Static data export — projects: awe.
+Static data export — projects: sharinghistory.
 
 ## Installation
 
