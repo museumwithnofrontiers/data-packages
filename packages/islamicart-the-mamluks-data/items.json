@@ -124,10 +124,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Manuscripts"
+        "id": "c8032017-c33f-55e1-a151-e29f5fc4d134",
+        "name": "Manuscripts",
+        "names": {
+          "ar": "مخطوطات",
+          "en": "Manuscripts",
+          "fr": "Manuscrits",
+          "es": "Manuscritos"
+        }
       }
     ],
     "media": [],
@@ -138,7 +152,6 @@
       "fr"
     ],
     "sort_key": 54,
-    "show_country": false,
     "export_filename": "object_dc5f0937-d5aa-54f6-ab26-c328b079d9bf"
   },
   {
@@ -227,10 +240,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Furniture and woodwork"
+        "id": "9c91beb2-7546-52ba-b5a0-4bcb9c406959",
+        "name": "Furniture and woodwork",
+        "names": {
+          "ar": "أثاث و أعمال خشبية",
+          "en": "Furniture and woodwork",
+          "fr": "Meubles et boiseries",
+          "es": "Muebles y carpintería"
+        }
       }
     ],
     "media": [],
@@ -241,7 +268,6 @@
       "fr"
     ],
     "sort_key": 46,
-    "show_country": true,
     "export_filename": "object_d37a1bc2-10db-5fb2-9a7c-831f2a1d6997"
   },
   {
@@ -334,13 +360,31 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Water in Islam"
+        "id": "8635ee08-9015-5583-8d09-526c932e8d36",
+        "name": "Water in Islam",
+        "names": {
+          "en": "Water in Islam"
+        }
       },
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       }
     ],
     "media": [],
@@ -351,7 +395,6 @@
       "fr"
     ],
     "sort_key": 17,
-    "show_country": true,
     "export_filename": "object_d5f6e50a-98c0-5ed7-8aca-8f6313966465"
   },
   {
@@ -451,7 +494,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Leatherwork"
+        "id": "4716e71f-dab6-558c-a08e-b28114a24fff",
+        "name": "Leatherwork",
+        "names": {
+          "ar": "أعمال جلدية",
+          "en": "Leatherwork",
+          "fr": "Maroquinerie",
+          "es": "Marroquinería"
+        }
       }
     ],
     "media": [],
@@ -462,7 +512,6 @@
       "fr"
     ],
     "sort_key": 67,
-    "show_country": true,
     "export_filename": "object_d4475f08-ea5a-5e67-84a3-3e7f04581e4b"
   },
   {
@@ -573,7 +622,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Glass"
+        "id": "44587d84-d4bb-5db4-8fd3-bdaf8bbcb30a",
+        "name": "Glass",
+        "names": {
+          "ar": "زجاج",
+          "en": "Glass",
+          "fr": "Verre",
+          "es": "Vidrio"
+        }
       }
     ],
     "media": [],
@@ -584,7 +640,6 @@
       "fr"
     ],
     "sort_key": 8,
-    "show_country": true,
     "export_filename": "object_f49a881b-465e-552f-97b1-6bfcba915e82"
   },
   {
@@ -676,7 +731,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Glass"
+        "id": "44587d84-d4bb-5db4-8fd3-bdaf8bbcb30a",
+        "name": "Glass",
+        "names": {
+          "ar": "زجاج",
+          "en": "Glass",
+          "fr": "Verre",
+          "es": "Vidrio"
+        }
       }
     ],
     "media": [
@@ -696,7 +758,6 @@
       "fr"
     ],
     "sort_key": 13,
-    "show_country": true,
     "export_filename": "object_bdd605c9-b2d9-57fb-8063-869eda526bd5"
   },
   {
@@ -820,10 +881,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Glass"
+        "id": "44587d84-d4bb-5db4-8fd3-bdaf8bbcb30a",
+        "name": "Glass",
+        "names": {
+          "ar": "زجاج",
+          "en": "Glass",
+          "fr": "Verre",
+          "es": "Vidrio"
+        }
       }
     ],
     "media": [],
@@ -835,7 +910,6 @@
       "pt"
     ],
     "sort_key": 30,
-    "show_country": true,
     "export_filename": "object_41e2c44a-687b-5a33-a465-b90fb6356433"
   },
   {
@@ -905,10 +979,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Ceramics"
+        "id": "2d8735bb-4fae-5cce-ac94-058edd1c9b0e",
+        "name": "Ceramics",
+        "names": {
+          "ar": "خزف",
+          "en": "Ceramics",
+          "fr": "Céramique",
+          "es": "Cerámica"
+        }
       }
     ],
     "media": [],
@@ -919,7 +1007,6 @@
       "fr"
     ],
     "sort_key": 29,
-    "show_country": true,
     "export_filename": "object_e1bda161-d9ba-562d-9078-9d5793a2b451"
   },
   {
@@ -1056,13 +1143,31 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Water in Islam"
+        "id": "8635ee08-9015-5583-8d09-526c932e8d36",
+        "name": "Water in Islam",
+        "names": {
+          "en": "Water in Islam"
+        }
       },
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       }
     ],
     "media": [],
@@ -1074,7 +1179,6 @@
       "it"
     ],
     "sort_key": 28,
-    "show_country": true,
     "export_filename": "object_54e4dfd7-48fc-5972-94f5-cea81c315201"
   },
   {
@@ -1192,10 +1296,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       }
     ],
     "media": [],
@@ -1206,7 +1324,6 @@
       "fr"
     ],
     "sort_key": 15,
-    "show_country": true,
     "export_filename": "object_9febac67-8cd1-54f6-9ba1-89627a2c4d62"
   },
   {
@@ -1338,13 +1455,34 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Arms and Armoury"
+        "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       },
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       }
     ],
     "media": [],
@@ -1355,7 +1493,6 @@
       "fr"
     ],
     "sort_key": 10,
-    "show_country": true,
     "export_filename": "object_f30819fe-fb4c-5ec9-a552-17d8231b324a"
   },
   {
@@ -1455,7 +1592,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Furniture and woodwork"
+        "id": "9c91beb2-7546-52ba-b5a0-4bcb9c406959",
+        "name": "Furniture and woodwork",
+        "names": {
+          "ar": "أثاث و أعمال خشبية",
+          "en": "Furniture and woodwork",
+          "fr": "Meubles et boiseries",
+          "es": "Muebles y carpintería"
+        }
       }
     ],
     "media": [],
@@ -1466,7 +1610,6 @@
       "fr"
     ],
     "sort_key": 20,
-    "show_country": true,
     "export_filename": "object_dfe32ab1-3f2d-5b86-a9eb-e9b6f8d8f2a4"
   },
   {
@@ -1655,10 +1798,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Furniture and woodwork"
+        "id": "9c91beb2-7546-52ba-b5a0-4bcb9c406959",
+        "name": "Furniture and woodwork",
+        "names": {
+          "ar": "أثاث و أعمال خشبية",
+          "en": "Furniture and woodwork",
+          "fr": "Meubles et boiseries",
+          "es": "Muebles y carpintería"
+        }
       }
     ],
     "media": [],
@@ -1669,7 +1826,6 @@
       "fr"
     ],
     "sort_key": 61,
-    "show_country": false,
     "export_filename": "object_e1a05d50-90fe-5598-b556-5c2fb0929803"
   },
   {
@@ -1749,7 +1905,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Ceramics"
+        "id": "2d8735bb-4fae-5cce-ac94-058edd1c9b0e",
+        "name": "Ceramics",
+        "names": {
+          "ar": "خزف",
+          "en": "Ceramics",
+          "fr": "Céramique",
+          "es": "Cerámica"
+        }
       }
     ],
     "media": [],
@@ -1760,7 +1923,6 @@
       "fr"
     ],
     "sort_key": 40,
-    "show_country": true,
     "export_filename": "object_92d942fe-2bc5-5d4f-9f93-e15c911e7d1c"
   },
   {
@@ -1889,7 +2051,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Ceramics"
+        "id": "2d8735bb-4fae-5cce-ac94-058edd1c9b0e",
+        "name": "Ceramics",
+        "names": {
+          "ar": "خزف",
+          "en": "Ceramics",
+          "fr": "Céramique",
+          "es": "Cerámica"
+        }
       }
     ],
     "media": [],
@@ -1900,7 +2069,6 @@
       "fr"
     ],
     "sort_key": 7,
-    "show_country": true,
     "export_filename": "object_a16c230e-422f-5bde-8b7a-803161b630d9"
   },
   {
@@ -1983,7 +2151,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       }
     ],
     "media": [],
@@ -1994,7 +2169,6 @@
       "fr"
     ],
     "sort_key": 52,
-    "show_country": true,
     "export_filename": "object_675a1412-80d3-5ceb-be97-76ef1b5412e4"
   },
   {
@@ -2112,7 +2286,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Manuscripts"
+        "id": "c8032017-c33f-55e1-a151-e29f5fc4d134",
+        "name": "Manuscripts",
+        "names": {
+          "ar": "مخطوطات",
+          "en": "Manuscripts",
+          "fr": "Manuscrits",
+          "es": "Manuscritos"
+        }
       }
     ],
     "media": [],
@@ -2123,7 +2304,6 @@
       "fr"
     ],
     "sort_key": 47,
-    "show_country": false,
     "export_filename": "object_c1a3ba49-902b-5949-8d97-4621638aa6cb"
   },
   {
@@ -2203,7 +2383,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Ceramics"
+        "id": "2d8735bb-4fae-5cce-ac94-058edd1c9b0e",
+        "name": "Ceramics",
+        "names": {
+          "ar": "خزف",
+          "en": "Ceramics",
+          "fr": "Céramique",
+          "es": "Cerámica"
+        }
       }
     ],
     "media": [],
@@ -2214,7 +2401,6 @@
       "fr"
     ],
     "sort_key": 50,
-    "show_country": true,
     "export_filename": "object_fb606a6f-b8ec-56c9-b78e-78a4d174a94c"
   },
   {
@@ -2298,13 +2484,34 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
-        "name": "Musical instruments"
+        "id": "c6c119d5-13c9-58c9-b0c4-fb412854b0f2",
+        "name": "Musical instruments",
+        "names": {
+          "ar": "آلات موسيقية",
+          "en": "Musical instruments",
+          "fr": "Instruments de musique",
+          "es": "Instrumentos musicales"
+        }
       }
     ],
     "media": [],
@@ -2315,7 +2522,6 @@
       "fr"
     ],
     "sort_key": 34,
-    "show_country": true,
     "export_filename": "object_f0a22720-4486-5cd9-b830-526d7c53d494"
   },
   {
@@ -2454,13 +2660,34 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
-        "name": "Religious life"
+        "id": "5a36f0a4-1bbb-57ed-9450-4535e888784a",
+        "name": "Religious life",
+        "names": {
+          "ar": "الحياة الدينية",
+          "en": "Religious life",
+          "fr": "Vie religieuse",
+          "es": "Vida religiosa"
+        }
       }
     ],
     "media": [],
@@ -2471,7 +2698,6 @@
       "fr"
     ],
     "sort_key": 42,
-    "show_country": true,
     "export_filename": "object_92b6403f-d36a-550d-b953-dceb45d22cf5"
   },
   {
@@ -2552,7 +2778,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Ivory"
+        "id": "f08b46b3-1d48-51a9-ab26-616b903fd6ea",
+        "name": "Ivory",
+        "names": {
+          "ar": "عاج",
+          "en": "Ivory",
+          "fr": "Ivoire",
+          "es": "Marfil"
+        }
       }
     ],
     "media": [],
@@ -2563,7 +2796,6 @@
       "fr"
     ],
     "sort_key": 21,
-    "show_country": true,
     "export_filename": "object_d7236dce-568e-5d36-8503-8a239f068eea"
   },
   {
@@ -2645,10 +2877,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       }
     ],
     "media": [],
@@ -2659,7 +2905,6 @@
       "fr"
     ],
     "sort_key": 51,
-    "show_country": true,
     "export_filename": "object_d6242eaa-ac06-5d04-8911-4ba4cf7ef4f6"
   },
   {
@@ -2789,10 +3034,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Manuscripts"
+        "id": "c8032017-c33f-55e1-a151-e29f5fc4d134",
+        "name": "Manuscripts",
+        "names": {
+          "ar": "مخطوطات",
+          "en": "Manuscripts",
+          "fr": "Manuscrits",
+          "es": "Manuscritos"
+        }
       }
     ],
     "media": [],
@@ -2803,7 +3062,6 @@
       "fr"
     ],
     "sort_key": 41,
-    "show_country": true,
     "export_filename": "object_d4fac3f2-aef5-5d9c-92ce-6e04c206f021"
   },
   {
@@ -2906,7 +3164,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Manuscripts"
+        "id": "c8032017-c33f-55e1-a151-e29f5fc4d134",
+        "name": "Manuscripts",
+        "names": {
+          "ar": "مخطوطات",
+          "en": "Manuscripts",
+          "fr": "Manuscrits",
+          "es": "Manuscritos"
+        }
       }
     ],
     "media": [],
@@ -2917,7 +3182,6 @@
       "fr"
     ],
     "sort_key": 4,
-    "show_country": true,
     "export_filename": "object_42aad0c1-ac08-52ed-b98e-35a070c4bdeb"
   },
   {
@@ -3056,10 +3320,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Funerary objects"
+        "id": "05deed77-faa1-5204-91d5-d10a4868760c",
+        "name": "Funerary objects",
+        "names": {
+          "ar": "قطع جنائزية",
+          "en": "Funerary objects",
+          "fr": "Objets funéraires",
+          "es": "Objetos funerarios"
+        }
       }
     ],
     "media": [],
@@ -3071,7 +3349,6 @@
       "tr"
     ],
     "sort_key": 64,
-    "show_country": true,
     "export_filename": "object_d433bf50-3272-569f-a940-5a05965ceb20"
   },
   {
@@ -3202,10 +3479,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Sculptures"
+        "id": "decbe529-2594-59e2-ba50-d15b9ea9381b",
+        "name": "Sculptures",
+        "names": {
+          "ar": "تماثيل منحوتات /منحوتات",
+          "en": "Sculptures",
+          "fr": "Sculptures",
+          "es": "Esculturas"
+        }
       }
     ],
     "media": [],
@@ -3216,7 +3507,6 @@
       "fr"
     ],
     "sort_key": 22,
-    "show_country": true,
     "export_filename": "object_9f13783f-37c2-5e26-9fc8-82aec3de2188"
   },
   {
@@ -3323,10 +3613,21 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "The Table Is Set"
+        "id": "e7ab71b7-4e32-5d7e-88bc-6dbffbaa4bb2",
+        "name": "The Table Is Set",
+        "names": {
+          "en": "The Table Is Set"
+        }
       },
       {
-        "name": "Manuscripts"
+        "id": "c8032017-c33f-55e1-a151-e29f5fc4d134",
+        "name": "Manuscripts",
+        "names": {
+          "ar": "مخطوطات",
+          "en": "Manuscripts",
+          "fr": "Manuscrits",
+          "es": "Manuscritos"
+        }
       }
     ],
     "media": [],
@@ -3337,7 +3638,6 @@
       "fr"
     ],
     "sort_key": 48,
-    "show_country": true,
     "export_filename": "object_5d530e40-18f0-5e71-b689-999b1ed68ae4"
   },
   {
@@ -3441,13 +3741,34 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Furniture and woodwork"
+        "id": "9c91beb2-7546-52ba-b5a0-4bcb9c406959",
+        "name": "Furniture and woodwork",
+        "names": {
+          "ar": "أثاث و أعمال خشبية",
+          "en": "Furniture and woodwork",
+          "fr": "Meubles et boiseries",
+          "es": "Muebles y carpintería"
+        }
       },
       {
-        "name": "Religious life"
+        "id": "5a36f0a4-1bbb-57ed-9450-4535e888784a",
+        "name": "Religious life",
+        "names": {
+          "ar": "الحياة الدينية",
+          "en": "Religious life",
+          "fr": "Vie religieuse",
+          "es": "Vida religiosa"
+        }
       }
     ],
     "media": [],
@@ -3458,7 +3779,6 @@
       "fr"
     ],
     "sort_key": 60,
-    "show_country": true,
     "export_filename": "object_dfeaa5f1-63bf-55dd-a784-98bce952f149"
   },
   {
@@ -3558,10 +3878,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Glass"
+        "id": "44587d84-d4bb-5db4-8fd3-bdaf8bbcb30a",
+        "name": "Glass",
+        "names": {
+          "ar": "زجاج",
+          "en": "Glass",
+          "fr": "Verre",
+          "es": "Vidrio"
+        }
       }
     ],
     "media": [],
@@ -3573,7 +3907,6 @@
       "tr"
     ],
     "sort_key": 37,
-    "show_country": true,
     "export_filename": "object_01b9cadc-1da9-5e4c-8402-8fb4c0c6b2b9"
   },
   {
@@ -3668,13 +4001,34 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Glass"
+        "id": "44587d84-d4bb-5db4-8fd3-bdaf8bbcb30a",
+        "name": "Glass",
+        "names": {
+          "ar": "زجاج",
+          "en": "Glass",
+          "fr": "Verre",
+          "es": "Vidrio"
+        }
       },
       {
-        "name": "Religious life"
+        "id": "5a36f0a4-1bbb-57ed-9450-4535e888784a",
+        "name": "Religious life",
+        "names": {
+          "ar": "الحياة الدينية",
+          "en": "Religious life",
+          "fr": "Vie religieuse",
+          "es": "Vida religiosa"
+        }
       }
     ],
     "media": [],
@@ -3686,7 +4040,6 @@
       "fr"
     ],
     "sort_key": 19,
-    "show_country": true,
     "export_filename": "object_4b8ffd8e-ec58-5468-9e97-3c950ff7e6c9"
   },
   {
@@ -3795,13 +4148,34 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Glass"
+        "id": "44587d84-d4bb-5db4-8fd3-bdaf8bbcb30a",
+        "name": "Glass",
+        "names": {
+          "ar": "زجاج",
+          "en": "Glass",
+          "fr": "Verre",
+          "es": "Vidrio"
+        }
       },
       {
-        "name": "Religious life"
+        "id": "5a36f0a4-1bbb-57ed-9450-4535e888784a",
+        "name": "Religious life",
+        "names": {
+          "ar": "الحياة الدينية",
+          "en": "Religious life",
+          "fr": "Vie religieuse",
+          "es": "Vida religiosa"
+        }
       }
     ],
     "media": [],
@@ -3813,7 +4187,6 @@
       "pt"
     ],
     "sort_key": 31,
-    "show_country": true,
     "export_filename": "object_96998c67-dbae-5a23-8da5-21ca0231218d"
   },
   {
@@ -3899,7 +4272,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Architectural Elements"
+        "id": "7e6bf0d0-fc65-528e-a454-e02f4928bf91",
+        "name": "Architectural Elements",
+        "names": {
+          "ar": "عناصر معمارية",
+          "en": "Architectural Elements",
+          "fr": "Eléments architecturaux",
+          "es": "Elmentos arquitectónicos"
+        }
       }
     ],
     "media": [],
@@ -3911,7 +4291,6 @@
       "fr"
     ],
     "sort_key": 69,
-    "show_country": true,
     "export_filename": "object_2629b350-95bd-5146-a57b-012dc58189ed"
   },
   {
@@ -4001,10 +4380,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Manuscripts"
+        "id": "c8032017-c33f-55e1-a151-e29f5fc4d134",
+        "name": "Manuscripts",
+        "names": {
+          "ar": "مخطوطات",
+          "en": "Manuscripts",
+          "fr": "Manuscrits",
+          "es": "Manuscritos"
+        }
       }
     ],
     "media": [],
@@ -4015,7 +4408,6 @@
       "fr"
     ],
     "sort_key": 49,
-    "show_country": true,
     "export_filename": "object_5afb9d0a-a173-5509-83ce-e5ce7f4da179"
   },
   {
@@ -4102,10 +4494,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       }
     ],
     "media": [],
@@ -4116,7 +4522,6 @@
       "fr"
     ],
     "sort_key": 39,
-    "show_country": true,
     "export_filename": "object_54e3a0d3-6ecd-5314-a088-45db5e7956cd"
   },
   {
@@ -4255,10 +4660,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       }
     ],
     "media": [],
@@ -4269,7 +4688,6 @@
       "fr"
     ],
     "sort_key": 16,
-    "show_country": true,
     "export_filename": "object_82623a18-7533-59e9-b6b9-13cb371445c3"
   },
   {
@@ -4391,13 +4809,31 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "The Table Is Set"
+        "id": "e7ab71b7-4e32-5d7e-88bc-6dbffbaa4bb2",
+        "name": "The Table Is Set",
+        "names": {
+          "en": "The Table Is Set"
+        }
       },
       {
-        "name": "Archaeological Objects"
+        "id": "f38a24de-240c-5463-b14d-e1a5f826b32d",
+        "name": "Archaeological Objects",
+        "names": {
+          "ar": "قطع أثرية",
+          "en": "Archaeological Objects",
+          "fr": "Objets archéologiques",
+          "es": "Objetos arqueológicos"
+        }
       },
       {
-        "name": "Ceramics"
+        "id": "2d8735bb-4fae-5cce-ac94-058edd1c9b0e",
+        "name": "Ceramics",
+        "names": {
+          "ar": "خزف",
+          "en": "Ceramics",
+          "fr": "Céramique",
+          "es": "Cerámica"
+        }
       }
     ],
     "media": [],
@@ -4408,7 +4844,6 @@
       "fr"
     ],
     "sort_key": 36,
-    "show_country": true,
     "export_filename": "object_f03adf8f-d5b8-514b-88b4-1fa35cd992e2"
   },
   {
@@ -4487,10 +4922,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Textiles"
+        "id": "03bb8011-e888-5310-8a5e-e58f63ccf810",
+        "name": "Textiles",
+        "names": {
+          "ar": "أقمشة",
+          "en": "Textiles",
+          "fr": "Textiles",
+          "es": "Textiles"
+        }
       }
     ],
     "media": [],
@@ -4501,7 +4950,6 @@
       "fr"
     ],
     "sort_key": 23,
-    "show_country": true,
     "export_filename": "object_4a45199e-3af5-504d-9932-a1e4ed67dc93"
   },
   {
@@ -4591,10 +5039,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Manuscripts"
+        "id": "c8032017-c33f-55e1-a151-e29f5fc4d134",
+        "name": "Manuscripts",
+        "names": {
+          "ar": "مخطوطات",
+          "en": "Manuscripts",
+          "fr": "Manuscrits",
+          "es": "Manuscritos"
+        }
       }
     ],
     "media": [],
@@ -4605,7 +5067,6 @@
       "fr"
     ],
     "sort_key": 35,
-    "show_country": true,
     "export_filename": "object_54e60e87-a0d4-5416-b5e8-03ace6751eca"
   },
   {
@@ -4757,10 +5218,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Manuscripts"
+        "id": "c8032017-c33f-55e1-a151-e29f5fc4d134",
+        "name": "Manuscripts",
+        "names": {
+          "ar": "مخطوطات",
+          "en": "Manuscripts",
+          "fr": "Manuscrits",
+          "es": "Manuscritos"
+        }
       }
     ],
     "media": [],
@@ -4771,7 +5246,6 @@
       "fr"
     ],
     "sort_key": 55,
-    "show_country": true,
     "export_filename": "object_ad9d8415-0b17-5ab2-bb81-d214aedc3c9e"
   },
   {
@@ -4902,10 +5376,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Manuscripts"
+        "id": "c8032017-c33f-55e1-a151-e29f5fc4d134",
+        "name": "Manuscripts",
+        "names": {
+          "ar": "مخطوطات",
+          "en": "Manuscripts",
+          "fr": "Manuscrits",
+          "es": "Manuscritos"
+        }
       }
     ],
     "media": [],
@@ -4917,7 +5405,6 @@
       "tr"
     ],
     "sort_key": 38,
-    "show_country": true,
     "export_filename": "object_e499d19d-1cd3-574e-b40c-b7a8dc83a218"
   },
   {
@@ -5049,10 +5536,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Arms and Armoury"
+        "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       },
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       }
     ],
     "media": [],
@@ -5063,7 +5564,6 @@
       "fr"
     ],
     "sort_key": 9,
-    "show_country": true,
     "export_filename": "object_d5394661-4645-57e7-b329-fa21ef1c08fd"
   },
   {
@@ -5177,13 +5677,31 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "The Table Is Set"
+        "id": "e7ab71b7-4e32-5d7e-88bc-6dbffbaa4bb2",
+        "name": "The Table Is Set",
+        "names": {
+          "en": "The Table Is Set"
+        }
       },
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       }
     ],
     "media": [],
@@ -5195,7 +5713,6 @@
       "fr"
     ],
     "sort_key": 14,
-    "show_country": true,
     "export_filename": "object_2fe554a9-e532-5b15-814f-963ca40c1b1c"
   },
   {
@@ -5261,10 +5778,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Glass"
+        "id": "44587d84-d4bb-5db4-8fd3-bdaf8bbcb30a",
+        "name": "Glass",
+        "names": {
+          "ar": "زجاج",
+          "en": "Glass",
+          "fr": "Verre",
+          "es": "Vidrio"
+        }
       }
     ],
     "media": [],
@@ -5275,7 +5806,6 @@
       "fr"
     ],
     "sort_key": 18,
-    "show_country": true,
     "export_filename": "object_ba9d80ab-9947-55e8-bd84-8062ba4f2798"
   },
   {
@@ -5368,10 +5898,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Glass"
+        "id": "44587d84-d4bb-5db4-8fd3-bdaf8bbcb30a",
+        "name": "Glass",
+        "names": {
+          "ar": "زجاج",
+          "en": "Glass",
+          "fr": "Verre",
+          "es": "Vidrio"
+        }
       }
     ],
     "media": [],
@@ -5382,7 +5926,6 @@
       "fr"
     ],
     "sort_key": 25,
-    "show_country": true,
     "export_filename": "object_c0244871-45bb-595e-94f1-b3c8fd4920b7"
   },
   {
@@ -5478,10 +6021,21 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "The Table Is Set"
+        "id": "e7ab71b7-4e32-5d7e-88bc-6dbffbaa4bb2",
+        "name": "The Table Is Set",
+        "names": {
+          "en": "The Table Is Set"
+        }
       },
       {
-        "name": "Sculptures"
+        "id": "decbe529-2594-59e2-ba50-d15b9ea9381b",
+        "name": "Sculptures",
+        "names": {
+          "ar": "تماثيل منحوتات /منحوتات",
+          "en": "Sculptures",
+          "fr": "Sculptures",
+          "es": "Esculturas"
+        }
       }
     ],
     "media": [],
@@ -5492,7 +6046,6 @@
       "fr"
     ],
     "sort_key": 68,
-    "show_country": true,
     "export_filename": "object_115adb41-ded2-5669-b97c-a902df406833"
   },
   {
@@ -5561,7 +6114,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Ceramics"
+        "id": "2d8735bb-4fae-5cce-ac94-058edd1c9b0e",
+        "name": "Ceramics",
+        "names": {
+          "ar": "خزف",
+          "en": "Ceramics",
+          "fr": "Céramique",
+          "es": "Cerámica"
+        }
       }
     ],
     "media": [],
@@ -5572,7 +6132,6 @@
       "fr"
     ],
     "sort_key": 27,
-    "show_country": true,
     "export_filename": "object_568ea72c-15dd-54c9-b0ee-2ca218f47449"
   },
   {
@@ -5692,13 +6251,34 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Arms and Armoury"
+        "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       },
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       }
     ],
     "media": [],
@@ -5709,7 +6289,6 @@
       "fr"
     ],
     "sort_key": 65,
-    "show_country": true,
     "export_filename": "object_42a95db0-705d-5ebb-926f-d8bab4c95c82"
   },
   {
@@ -5797,7 +6376,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       }
     ],
     "media": [],
@@ -5808,7 +6394,6 @@
       "fr"
     ],
     "sort_key": 45,
-    "show_country": true,
     "export_filename": "object_f464f05d-ba18-530f-b41b-07c96cc843ee"
   },
   {
@@ -5942,7 +6527,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Ivory"
+        "id": "f08b46b3-1d48-51a9-ab26-616b903fd6ea",
+        "name": "Ivory",
+        "names": {
+          "ar": "عاج",
+          "en": "Ivory",
+          "fr": "Ivoire",
+          "es": "Marfil"
+        }
       }
     ],
     "media": [],
@@ -5953,7 +6545,6 @@
       "fr"
     ],
     "sort_key": 26,
-    "show_country": true,
     "export_filename": "object_d3e97cb9-b719-5030-a1ad-fcf4a66357e9"
   },
   {
@@ -6024,13 +6615,34 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
-        "name": "Weights and measures"
+        "id": "911715e0-bf81-5aa4-b8f0-ba3b59c392bd",
+        "name": "Weights and measures",
+        "names": {
+          "ar": "أوزان و مقاييس",
+          "en": "Weights and measures",
+          "fr": "Poids et mesures",
+          "es": "Pesos y medidas"
+        }
       }
     ],
     "media": [],
@@ -6041,7 +6653,6 @@
       "fr"
     ],
     "sort_key": 53,
-    "show_country": true,
     "export_filename": "object_bc013c86-0f26-5f80-ae32-0ad8f6ccb5e5"
   },
   {
@@ -6207,7 +6818,11 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "The Table Is Set"
+        "id": "e7ab71b7-4e32-5d7e-88bc-6dbffbaa4bb2",
+        "name": "The Table Is Set",
+        "names": {
+          "en": "The Table Is Set"
+        }
       }
     ],
     "media": [],
@@ -6218,7 +6833,6 @@
       "fr"
     ],
     "sort_key": 57,
-    "show_country": true,
     "export_filename": "monument_e0b9788f-2138-5261-bd75-1329e810829d"
   },
   {
@@ -6438,7 +7052,11 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Water in Islam"
+        "id": "8635ee08-9015-5583-8d09-526c932e8d36",
+        "name": "Water in Islam",
+        "names": {
+          "en": "Water in Islam"
+        }
       }
     ],
     "media": [],
@@ -6449,7 +7067,6 @@
       "fr"
     ],
     "sort_key": 62,
-    "show_country": false,
     "export_filename": "monument_b35cbc07-d87d-5f89-b803-e7930fc1b57b"
   },
   {
@@ -6594,7 +7211,6 @@
       "fr"
     ],
     "sort_key": 6,
-    "show_country": true,
     "export_filename": "monument_4150a4e5-e339-5229-a33a-a26b868c4c5e"
   },
   {
@@ -6750,7 +7366,6 @@
       "fr"
     ],
     "sort_key": 24,
-    "show_country": true,
     "export_filename": "monument_5c7d6a0f-7525-553c-97f2-764565e9a905"
   },
   {
@@ -6913,7 +7528,6 @@
       "fr"
     ],
     "sort_key": 1,
-    "show_country": true,
     "export_filename": "monument_06a78daa-be7f-5db5-908f-e05f2ebfb0b5"
   },
   {
@@ -7073,7 +7687,6 @@
       "fr"
     ],
     "sort_key": 58,
-    "show_country": true,
     "export_filename": "monument_93fcd379-1558-5fc1-bb67-2850f4814fa0"
   },
   {
@@ -7284,7 +7897,6 @@
       "fr"
     ],
     "sort_key": 11,
-    "show_country": true,
     "export_filename": "monument_34df1c16-bb7b-5506-b850-656c4bb0f8aa"
   },
   {
@@ -7434,7 +8046,11 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Water in Islam"
+        "id": "8635ee08-9015-5583-8d09-526c932e8d36",
+        "name": "Water in Islam",
+        "names": {
+          "en": "Water in Islam"
+        }
       }
     ],
     "media": [],
@@ -7445,7 +8061,6 @@
       "fr"
     ],
     "sort_key": 2,
-    "show_country": false,
     "export_filename": "monument_5afe91bf-fea8-55d3-82ee-a8b6233aab07"
   },
   {
@@ -7599,7 +8214,6 @@
       "fr"
     ],
     "sort_key": 3,
-    "show_country": true,
     "export_filename": "monument_23643565-2f67-5fbb-a44a-abd9cfd3771f"
   },
   {
@@ -7819,7 +8433,6 @@
       "fr"
     ],
     "sort_key": 63,
-    "show_country": false,
     "export_filename": "monument_a000ebdb-1681-52a6-a40c-e080d3566746"
   },
   {
@@ -7999,7 +8612,6 @@
       "fr"
     ],
     "sort_key": 56,
-    "show_country": true,
     "export_filename": "monument_6715407f-b342-563a-93a9-19999a803271"
   },
   {
@@ -8122,7 +8734,6 @@
       "fr"
     ],
     "sort_key": 44,
-    "show_country": true,
     "export_filename": "monument_9c99c966-ce63-54c0-ab28-822914e17003"
   },
   {
@@ -8372,7 +8983,6 @@
       "fr"
     ],
     "sort_key": 12,
-    "show_country": true,
     "export_filename": "monument_4e4e72ee-c59e-5dac-bbc4-668eefd07742"
   },
   {
@@ -8641,7 +9251,6 @@
       "fr"
     ],
     "sort_key": 43,
-    "show_country": true,
     "export_filename": "monument_51f8fa23-51c6-5b98-a17b-e786e16768ed"
   },
   {
@@ -8867,7 +9476,11 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Water in Islam"
+        "id": "8635ee08-9015-5583-8d09-526c932e8d36",
+        "name": "Water in Islam",
+        "names": {
+          "en": "Water in Islam"
+        }
       }
     ],
     "media": [],
@@ -8878,7 +9491,6 @@
       "fr"
     ],
     "sort_key": 59,
-    "show_country": true,
     "export_filename": "monument_1757e7cf-1d29-556c-9e11-f2696aaa848e"
   },
   {
@@ -9063,7 +9675,6 @@
       "fr"
     ],
     "sort_key": 32,
-    "show_country": false,
     "export_filename": "monument_fa6d29c2-c6f8-50f2-8dc0-8cb061d97188"
   },
   {
@@ -9242,10 +9853,18 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Arts in Dialogue"
+        "id": "0a393936-e887-535c-bf34-e7741e566c1d",
+        "name": "Arts in Dialogue",
+        "names": {
+          "en": "Arts in Dialogue"
+        }
       },
       {
-        "name": "The Hijaz Railway"
+        "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       }
     ],
     "media": [],
@@ -9256,7 +9875,6 @@
       "fr"
     ],
     "sort_key": 33,
-    "show_country": false,
     "export_filename": "monument_bea26544-aced-52fd-b07c-079721229f74"
   },
   {
@@ -9403,7 +10021,6 @@
       "fr"
     ],
     "sort_key": 5,
-    "show_country": true,
     "export_filename": "monument_b20793d5-1141-55aa-a80e-ab4725d92f81"
   },
   {
@@ -9562,7 +10179,11 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "The Table Is Set"
+        "id": "e7ab71b7-4e32-5d7e-88bc-6dbffbaa4bb2",
+        "name": "The Table Is Set",
+        "names": {
+          "en": "The Table Is Set"
+        }
       }
     ],
     "media": [],
@@ -9573,7 +10194,6 @@
       "fr"
     ],
     "sort_key": 66,
-    "show_country": true,
     "export_filename": "monument_dba5d352-7562-5547-8859-795834833d9c"
   }
 ]

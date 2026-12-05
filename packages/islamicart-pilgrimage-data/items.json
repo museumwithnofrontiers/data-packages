@@ -156,13 +156,34 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Manuscripts"
+        "id": "c8032017-c33f-55e1-a151-e29f5fc4d134",
+        "name": "Manuscripts",
+        "names": {
+          "ar": "مخطوطات",
+          "en": "Manuscripts",
+          "fr": "Manuscrits",
+          "es": "Manuscritos"
+        }
       },
       {
-        "name": "Paintings"
+        "id": "1fc8e6d4-c8c9-55d3-9f11-5d456fadc8df",
+        "name": "Paintings",
+        "names": {
+          "ar": "لوحات",
+          "en": "Paintings",
+          "fr": "Peinture",
+          "es": "Pinturas"
+        }
       }
     ],
     "media": [],
@@ -174,7 +195,6 @@
       "tr"
     ],
     "sort_key": 39,
-    "show_country": true,
     "export_filename": "object_66dee6a2-095c-5e95-9ab7-3051179223bf"
   },
   {
@@ -277,7 +297,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Ceramics"
+        "id": "2d8735bb-4fae-5cce-ac94-058edd1c9b0e",
+        "name": "Ceramics",
+        "names": {
+          "ar": "خزف",
+          "en": "Ceramics",
+          "fr": "Céramique",
+          "es": "Cerámica"
+        }
       }
     ],
     "media": [],
@@ -288,7 +315,6 @@
       "fr"
     ],
     "sort_key": 25,
-    "show_country": true,
     "export_filename": "object_1e8c52f2-59ae-5930-b434-948802ee9220"
   },
   {
@@ -405,7 +431,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Scientific objects"
+        "id": "500eb08d-ca5d-5483-9b2c-5d57ef2ed72e",
+        "name": "Scientific objects",
+        "names": {
+          "ar": "قطع علمية",
+          "en": "Scientific objects",
+          "fr": "Objets scientifiques",
+          "es": "Objetos científicos"
+        }
       }
     ],
     "media": [],
@@ -416,7 +449,6 @@
       "fr"
     ],
     "sort_key": 10,
-    "show_country": true,
     "export_filename": "object_ff3db0a2-4bc7-576e-bbd7-b0882e3ea217"
   },
   {
@@ -508,7 +540,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Scientific objects"
+        "id": "500eb08d-ca5d-5483-9b2c-5d57ef2ed72e",
+        "name": "Scientific objects",
+        "names": {
+          "ar": "قطع علمية",
+          "en": "Scientific objects",
+          "fr": "Objets scientifiques",
+          "es": "Objetos científicos"
+        }
       }
     ],
     "media": [],
@@ -519,7 +558,6 @@
       "fr"
     ],
     "sort_key": 12,
-    "show_country": true,
     "export_filename": "object_070ed0d9-7748-52d3-bd7e-202fe737f430"
   },
   {
@@ -685,10 +723,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Landscapes"
+        "id": "a2313f76-4eef-542a-9570-c97b2bd331f2",
+        "name": "Landscapes",
+        "names": {
+          "ar": "مناظر طبيعية",
+          "en": "Landscapes",
+          "fr": "Paysages",
+          "es": "Paisajes"
+        }
       },
       {
-        "name": "Scientific objects"
+        "id": "500eb08d-ca5d-5483-9b2c-5d57ef2ed72e",
+        "name": "Scientific objects",
+        "names": {
+          "ar": "قطع علمية",
+          "en": "Scientific objects",
+          "fr": "Objets scientifiques",
+          "es": "Objetos científicos"
+        }
       }
     ],
     "media": [],
@@ -700,7 +752,6 @@
       "tr"
     ],
     "sort_key": 48,
-    "show_country": true,
     "export_filename": "object_026dea32-9637-5a90-8cb3-ddf63a376262"
   },
   {
@@ -800,7 +851,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Ceramics"
+        "id": "2d8735bb-4fae-5cce-ac94-058edd1c9b0e",
+        "name": "Ceramics",
+        "names": {
+          "ar": "خزف",
+          "en": "Ceramics",
+          "fr": "Céramique",
+          "es": "Cerámica"
+        }
       }
     ],
     "media": [],
@@ -811,7 +869,6 @@
       "fr"
     ],
     "sort_key": 44,
-    "show_country": true,
     "export_filename": "object_e6753434-4415-5658-ba03-7a1cf0ec79f4"
   },
   {
@@ -902,10 +959,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Communication and Transportation"
+        "id": "609a1a94-54d6-55be-bb31-215bc58ad178",
+        "name": "Communication and Transportation",
+        "names": {
+          "ar": "الاتصال و النقل",
+          "en": "Communication and Transportation",
+          "fr": "Communication et transport",
+          "es": "Comunicación y transporte"
+        }
       }
     ],
     "media": [],
@@ -917,7 +988,6 @@
       "tr"
     ],
     "sort_key": 7,
-    "show_country": true,
     "export_filename": "object_f542a798-8c47-5278-ad25-50059baf16a0"
   },
   {
@@ -1040,10 +1110,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Archaeological Objects"
+        "id": "f38a24de-240c-5463-b14d-e1a5f826b32d",
+        "name": "Archaeological Objects",
+        "names": {
+          "ar": "قطع أثرية",
+          "en": "Archaeological Objects",
+          "fr": "Objets archéologiques",
+          "es": "Objetos arqueológicos"
+        }
       },
       {
-        "name": "Coins and Medals"
+        "id": "80c45a07-c4a2-5ddb-acad-8a2515210c35",
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "media": [],
@@ -1054,7 +1138,6 @@
       "fr"
     ],
     "sort_key": 9,
-    "show_country": true,
     "export_filename": "object_0ee82313-3b00-5065-9b57-8b032c634961"
   },
   {
@@ -1147,10 +1230,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       }
     ],
     "media": [],
@@ -1161,7 +1258,6 @@
       "fr"
     ],
     "sort_key": 30,
-    "show_country": false,
     "export_filename": "object_a65b9f90-12e9-50e4-9065-9d1274ef0a10"
   },
   {
@@ -1334,13 +1430,34 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
-        "name": "Religious life"
+        "id": "5a36f0a4-1bbb-57ed-9450-4535e888784a",
+        "name": "Religious life",
+        "names": {
+          "ar": "الحياة الدينية",
+          "en": "Religious life",
+          "fr": "Vie religieuse",
+          "es": "Vida religiosa"
+        }
       }
     ],
     "media": [],
@@ -1351,7 +1468,6 @@
       "fr"
     ],
     "sort_key": 28,
-    "show_country": true,
     "export_filename": "object_92b6403f-d36a-550d-b953-dceb45d22cf5"
   },
   {
@@ -1572,13 +1688,34 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Furniture and woodwork"
+        "id": "9c91beb2-7546-52ba-b5a0-4bcb9c406959",
+        "name": "Furniture and woodwork",
+        "names": {
+          "ar": "أثاث و أعمال خشبية",
+          "en": "Furniture and woodwork",
+          "fr": "Meubles et boiseries",
+          "es": "Muebles y carpintería"
+        }
       },
       {
-        "name": "Manuscripts"
+        "id": "c8032017-c33f-55e1-a151-e29f5fc4d134",
+        "name": "Manuscripts",
+        "names": {
+          "ar": "مخطوطات",
+          "en": "Manuscripts",
+          "fr": "Manuscrits",
+          "es": "Manuscritos"
+        }
       }
     ],
     "media": [],
@@ -1589,7 +1726,6 @@
       "fr"
     ],
     "sort_key": 26,
-    "show_country": false,
     "export_filename": "object_eeadc3f4-cf85-5e38-bce5-3c6d8631b78c"
   },
   {
@@ -1720,7 +1856,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       }
     ],
     "media": [],
@@ -1731,7 +1874,6 @@
       "fr"
     ],
     "sort_key": 14,
-    "show_country": false,
     "export_filename": "object_a0123f90-172b-59e1-9291-e46637556232"
   },
   {
@@ -1846,10 +1988,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Manuscripts"
+        "id": "c8032017-c33f-55e1-a151-e29f5fc4d134",
+        "name": "Manuscripts",
+        "names": {
+          "ar": "مخطوطات",
+          "en": "Manuscripts",
+          "fr": "Manuscrits",
+          "es": "Manuscritos"
+        }
       }
     ],
     "media": [],
@@ -1861,7 +2017,6 @@
       "fr"
     ],
     "sort_key": 37,
-    "show_country": true,
     "export_filename": "object_a0e649a0-0f53-5503-9c38-d0a4035fdc34"
   },
   {
@@ -1939,10 +2094,21 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Water in Islam"
+        "id": "8635ee08-9015-5583-8d09-526c932e8d36",
+        "name": "Water in Islam",
+        "names": {
+          "en": "Water in Islam"
+        }
       },
       {
-        "name": "Paintings"
+        "id": "1fc8e6d4-c8c9-55d3-9f11-5d456fadc8df",
+        "name": "Paintings",
+        "names": {
+          "ar": "لوحات",
+          "en": "Paintings",
+          "fr": "Peinture",
+          "es": "Pinturas"
+        }
       }
     ],
     "media": [],
@@ -1953,7 +2119,6 @@
       "fr"
     ],
     "sort_key": 45,
-    "show_country": true,
     "export_filename": "object_85fb094d-1ff0-508b-bb75-cfcae0c77625"
   },
   {
@@ -2084,10 +2249,21 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "The Table Is Set"
+        "id": "e7ab71b7-4e32-5d7e-88bc-6dbffbaa4bb2",
+        "name": "The Table Is Set",
+        "names": {
+          "en": "The Table Is Set"
+        }
       },
       {
-        "name": "Glass"
+        "id": "44587d84-d4bb-5db4-8fd3-bdaf8bbcb30a",
+        "name": "Glass",
+        "names": {
+          "ar": "زجاج",
+          "en": "Glass",
+          "fr": "Verre",
+          "es": "Vidrio"
+        }
       }
     ],
     "media": [],
@@ -2098,7 +2274,6 @@
       "fr"
     ],
     "sort_key": 22,
-    "show_country": true,
     "export_filename": "object_5e68b14d-8eb3-5454-8d3b-cd5efa2239df"
   },
   {
@@ -2216,7 +2391,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Ceramics"
+        "id": "2d8735bb-4fae-5cce-ac94-058edd1c9b0e",
+        "name": "Ceramics",
+        "names": {
+          "ar": "خزف",
+          "en": "Ceramics",
+          "fr": "Céramique",
+          "es": "Cerámica"
+        }
       }
     ],
     "media": [],
@@ -2227,7 +2409,6 @@
       "fr"
     ],
     "sort_key": 27,
-    "show_country": true,
     "export_filename": "object_a422b89c-541c-5d0c-b8ef-5292227a2201"
   },
   {
@@ -2390,16 +2571,41 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Water in Islam"
+        "id": "8635ee08-9015-5583-8d09-526c932e8d36",
+        "name": "Water in Islam",
+        "names": {
+          "en": "Water in Islam"
+        }
       },
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Manuscripts"
+        "id": "c8032017-c33f-55e1-a151-e29f5fc4d134",
+        "name": "Manuscripts",
+        "names": {
+          "ar": "مخطوطات",
+          "en": "Manuscripts",
+          "fr": "Manuscrits",
+          "es": "Manuscritos"
+        }
       },
       {
-        "name": "Prints and drawings"
+        "id": "c8d09b12-07f0-5cb6-830f-c358b43751be",
+        "name": "Prints and drawings",
+        "names": {
+          "ar": "طبعات ورسوم",
+          "en": "Prints and drawings",
+          "fr": "Estampes et dessins",
+          "es": "Impresiones y dibujos"
+        }
       }
     ],
     "media": [],
@@ -2411,7 +2617,6 @@
       "tr"
     ],
     "sort_key": 20,
-    "show_country": true,
     "export_filename": "object_23e8db58-0148-5dc3-98b4-98cb5313ba16"
   },
   {
@@ -2506,7 +2711,14 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Scientific objects"
+        "id": "500eb08d-ca5d-5483-9b2c-5d57ef2ed72e",
+        "name": "Scientific objects",
+        "names": {
+          "ar": "قطع علمية",
+          "en": "Scientific objects",
+          "fr": "Objets scientifiques",
+          "es": "Objetos científicos"
+        }
       }
     ],
     "media": [],
@@ -2517,7 +2729,6 @@
       "fr"
     ],
     "sort_key": 21,
-    "show_country": true,
     "export_filename": "object_de4802a1-86e2-5973-8765-e8cc4ee04f98"
   },
   {
@@ -2596,10 +2807,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Carpets"
+        "id": "743fd119-f663-54ae-b92a-933fc1fdbfd8",
+        "name": "Carpets",
+        "names": {
+          "ar": "سجاد",
+          "en": "Carpets",
+          "fr": "Tapis",
+          "es": "Tapices"
+        }
       },
       {
-        "name": "Religious life"
+        "id": "5a36f0a4-1bbb-57ed-9450-4535e888784a",
+        "name": "Religious life",
+        "names": {
+          "ar": "الحياة الدينية",
+          "en": "Religious life",
+          "fr": "Vie religieuse",
+          "es": "Vida religiosa"
+        }
       }
     ],
     "media": [],
@@ -2610,7 +2835,6 @@
       "fr"
     ],
     "sort_key": 47,
-    "show_country": true,
     "export_filename": "object_1a476191-4d4c-570a-ab3c-a49e3f98f66c"
   },
   {
@@ -2694,10 +2918,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Carpets"
+        "id": "743fd119-f663-54ae-b92a-933fc1fdbfd8",
+        "name": "Carpets",
+        "names": {
+          "ar": "سجاد",
+          "en": "Carpets",
+          "fr": "Tapis",
+          "es": "Tapices"
+        }
       },
       {
-        "name": "Religious life"
+        "id": "5a36f0a4-1bbb-57ed-9450-4535e888784a",
+        "name": "Religious life",
+        "names": {
+          "ar": "الحياة الدينية",
+          "en": "Religious life",
+          "fr": "Vie religieuse",
+          "es": "Vida religiosa"
+        }
       }
     ],
     "media": [],
@@ -2708,7 +2946,6 @@
       "fr"
     ],
     "sort_key": 50,
-    "show_country": true,
     "export_filename": "object_d0bee2a2-2f3b-5679-b3ad-433e3664ca0a"
   },
   {
@@ -2788,13 +3025,32 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "The Use of Colours in Art"
+        "id": "3854e510-66bb-5f9a-a6b8-dd1193551c88",
+        "name": "The Use of Colours in Art",
+        "names": {
+          "de": "Die Verwendung von Farben in der Kunst",
+          "en": "The Use of Colours in Art"
+        }
       },
       {
-        "name": "Carpets"
+        "id": "743fd119-f663-54ae-b92a-933fc1fdbfd8",
+        "name": "Carpets",
+        "names": {
+          "ar": "سجاد",
+          "en": "Carpets",
+          "fr": "Tapis",
+          "es": "Tapices"
+        }
       },
       {
-        "name": "Religious life"
+        "id": "5a36f0a4-1bbb-57ed-9450-4535e888784a",
+        "name": "Religious life",
+        "names": {
+          "ar": "الحياة الدينية",
+          "en": "Religious life",
+          "fr": "Vie religieuse",
+          "es": "Vida religiosa"
+        }
       }
     ],
     "media": [],
@@ -2805,7 +3061,6 @@
       "fr"
     ],
     "sort_key": 49,
-    "show_country": true,
     "export_filename": "object_998a912b-36fb-51e9-9d23-92392129a07c"
   },
   {
@@ -2940,10 +3195,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
-        "name": "Religious life"
+        "id": "5a36f0a4-1bbb-57ed-9450-4535e888784a",
+        "name": "Religious life",
+        "names": {
+          "ar": "الحياة الدينية",
+          "en": "Religious life",
+          "fr": "Vie religieuse",
+          "es": "Vida religiosa"
+        }
       }
     ],
     "media": [],
@@ -2954,7 +3223,6 @@
       "fr"
     ],
     "sort_key": 51,
-    "show_country": false,
     "export_filename": "object_5b39f275-54df-59e1-af9d-1758c033e5d5"
   },
   {
@@ -3095,10 +3363,24 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Metalwork"
+        "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
-        "name": "Religious life"
+        "id": "5a36f0a4-1bbb-57ed-9450-4535e888784a",
+        "name": "Religious life",
+        "names": {
+          "ar": "الحياة الدينية",
+          "en": "Religious life",
+          "fr": "Vie religieuse",
+          "es": "Vida religiosa"
+        }
       }
     ],
     "media": [],
@@ -3109,7 +3391,6 @@
       "fr"
     ],
     "sort_key": 52,
-    "show_country": false,
     "export_filename": "object_53de341b-560c-5d23-b886-5d480f725f2c"
   },
   {
@@ -3190,13 +3471,34 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Funerary objects"
+        "id": "05deed77-faa1-5204-91d5-d10a4868760c",
+        "name": "Funerary objects",
+        "names": {
+          "ar": "قطع جنائزية",
+          "en": "Funerary objects",
+          "fr": "Objets funéraires",
+          "es": "Objetos funerarios"
+        }
       },
       {
-        "name": "Textiles"
+        "id": "03bb8011-e888-5310-8a5e-e58f63ccf810",
+        "name": "Textiles",
+        "names": {
+          "ar": "أقمشة",
+          "en": "Textiles",
+          "fr": "Textiles",
+          "es": "Textiles"
+        }
       }
     ],
     "media": [],
@@ -3207,7 +3509,6 @@
       "fr"
     ],
     "sort_key": 41,
-    "show_country": true,
     "export_filename": "object_461e1b34-d976-5ed9-8d53-d69810250d6c"
   },
   {
@@ -3292,13 +3593,34 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Calligraphy"
+        "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
-        "name": "Funerary objects"
+        "id": "05deed77-faa1-5204-91d5-d10a4868760c",
+        "name": "Funerary objects",
+        "names": {
+          "ar": "قطع جنائزية",
+          "en": "Funerary objects",
+          "fr": "Objets funéraires",
+          "es": "Objetos funerarios"
+        }
       },
       {
-        "name": "Textiles"
+        "id": "03bb8011-e888-5310-8a5e-e58f63ccf810",
+        "name": "Textiles",
+        "names": {
+          "ar": "أقمشة",
+          "en": "Textiles",
+          "fr": "Textiles",
+          "es": "Textiles"
+        }
       }
     ],
     "media": [],
@@ -3309,7 +3631,6 @@
       "fr"
     ],
     "sort_key": 46,
-    "show_country": true,
     "export_filename": "object_c27af56e-a4e0-51fb-a73b-60b44f2b7999"
   },
   {
@@ -3559,7 +3880,11 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "The Table Is Set"
+        "id": "e7ab71b7-4e32-5d7e-88bc-6dbffbaa4bb2",
+        "name": "The Table Is Set",
+        "names": {
+          "en": "The Table Is Set"
+        }
       }
     ],
     "media": [],
@@ -3570,7 +3895,6 @@
       "fr"
     ],
     "sort_key": 36,
-    "show_country": false,
     "export_filename": "monument_bdeda37e-0f4a-5fd6-ad87-d9dacdb11131"
   },
   {
@@ -3674,7 +3998,6 @@
       "fr"
     ],
     "sort_key": 40,
-    "show_country": false,
     "export_filename": "monument_f7659710-c4d1-5ed6-87b1-2c8bdcfaa1e1"
   },
   {
@@ -3789,7 +4112,11 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Water in Islam"
+        "id": "8635ee08-9015-5583-8d09-526c932e8d36",
+        "name": "Water in Islam",
+        "names": {
+          "en": "Water in Islam"
+        }
       }
     ],
     "media": [],
@@ -3800,7 +4127,6 @@
       "fr"
     ],
     "sort_key": 33,
-    "show_country": false,
     "export_filename": "monument_cb8f8517-5780-5bcc-bee9-849860cd610e"
   },
   {
@@ -4022,10 +4348,18 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Arts in Dialogue"
+        "id": "0a393936-e887-535c-bf34-e7741e566c1d",
+        "name": "Arts in Dialogue",
+        "names": {
+          "en": "Arts in Dialogue"
+        }
       },
       {
-        "name": "The Hijaz Railway"
+        "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       }
     ],
     "media": [],
@@ -4036,7 +4370,6 @@
       "fr"
     ],
     "sort_key": 4,
-    "show_country": false,
     "export_filename": "monument_e67f38ec-fa2d-5d97-b5a7-c6d7c6f6bd23"
   },
   {
@@ -4218,7 +4551,6 @@
       "fr"
     ],
     "sort_key": 2,
-    "show_country": true,
     "export_filename": "monument_06a78daa-be7f-5db5-908f-e05f2ebfb0b5"
   },
   {
@@ -4376,7 +4708,11 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "The Hijaz Railway"
+        "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       }
     ],
     "media": [],
@@ -4387,7 +4723,6 @@
       "fr"
     ],
     "sort_key": 15,
-    "show_country": false,
     "export_filename": "monument_74efc106-e576-5569-bfb1-3b51d81c8622"
   },
   {
@@ -4554,7 +4889,11 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "The Hijaz Railway"
+        "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       }
     ],
     "media": [],
@@ -4565,7 +4904,6 @@
       "fr"
     ],
     "sort_key": 1,
-    "show_country": true,
     "export_filename": "monument_3b905371-82f4-562e-9ed1-808c1a7eff1f"
   },
   {
@@ -4717,7 +5055,11 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "The Hijaz Railway"
+        "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       }
     ],
     "media": [],
@@ -4728,7 +5070,6 @@
       "fr"
     ],
     "sort_key": 16,
-    "show_country": false,
     "export_filename": "monument_6c402e37-2b9b-5950-a717-adb9b30770b5"
   },
   {
@@ -4917,7 +5258,11 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "The Hijaz Railway"
+        "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       }
     ],
     "media": [
@@ -4936,7 +5281,6 @@
       "fr"
     ],
     "sort_key": 8,
-    "show_country": true,
     "export_filename": "monument_44db66ac-94d1-513a-affd-eaec477e9022"
   },
   {
@@ -5222,7 +5566,6 @@
       "fr"
     ],
     "sort_key": 11,
-    "show_country": true,
     "export_filename": "monument_bd0502e7-8e93-5eae-9634-c4fcfe027590"
   },
   {
@@ -5550,13 +5893,26 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Arts in Dialogue"
+        "id": "0a393936-e887-535c-bf34-e7741e566c1d",
+        "name": "Arts in Dialogue",
+        "names": {
+          "en": "Arts in Dialogue"
+        }
       },
       {
-        "name": "The Hijaz Railway"
+        "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       },
       {
-        "name": "The Use of Colours in Art"
+        "id": "3854e510-66bb-5f9a-a6b8-dd1193551c88",
+        "name": "The Use of Colours in Art",
+        "names": {
+          "de": "Die Verwendung von Farben in der Kunst",
+          "en": "The Use of Colours in Art"
+        }
       }
     ],
     "media": [],
@@ -5567,7 +5923,6 @@
       "fr"
     ],
     "sort_key": 5,
-    "show_country": false,
     "export_filename": "monument_912b204e-c92a-58e3-8cab-b04e1caa9f7e"
   },
   {
@@ -5780,7 +6135,11 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "The Hijaz Railway"
+        "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       }
     ],
     "media": [],
@@ -5791,7 +6150,6 @@
       "fr"
     ],
     "sort_key": 13,
-    "show_country": true,
     "export_filename": "monument_19003bf4-70f4-5b4f-9cbc-901f2ae697ef"
   },
   {
@@ -5954,7 +6312,11 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "Water in Islam"
+        "id": "8635ee08-9015-5583-8d09-526c932e8d36",
+        "name": "Water in Islam",
+        "names": {
+          "en": "Water in Islam"
+        }
       }
     ],
     "media": [],
@@ -5965,7 +6327,6 @@
       "fr"
     ],
     "sort_key": 3,
-    "show_country": false,
     "export_filename": "monument_5afe91bf-fea8-55d3-82ee-a8b6233aab07"
   },
   {
@@ -6118,7 +6479,6 @@
       "fr"
     ],
     "sort_key": 23,
-    "show_country": false,
     "export_filename": "monument_8724a3b4-5bc3-563e-8060-000c6b3e01bf"
   },
   {
@@ -6222,7 +6582,6 @@
       "fr"
     ],
     "sort_key": 17,
-    "show_country": false,
     "export_filename": "monument_a94d6e26-81d2-5650-b785-1ad7d1e3be12"
   },
   {
@@ -6322,7 +6681,6 @@
       "fr"
     ],
     "sort_key": 29,
-    "show_country": true,
     "export_filename": "monument_4dcb82b4-7bfd-5da7-932f-7b81314a4d12"
   },
   {
@@ -6557,7 +6915,11 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "The Hijaz Railway"
+        "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       }
     ],
     "media": [],
@@ -6568,7 +6930,6 @@
       "fr"
     ],
     "sort_key": 34,
-    "show_country": true,
     "export_filename": "monument_1998f916-ba83-52b2-8f1d-49d4257dccba"
   },
   {
@@ -6692,7 +7053,6 @@
       "fr"
     ],
     "sort_key": 19,
-    "show_country": false,
     "export_filename": "monument_fe0665ae-557f-5721-993c-8b5887d08251"
   },
   {
@@ -6806,7 +7166,6 @@
       "fr"
     ],
     "sort_key": 24,
-    "show_country": false,
     "export_filename": "monument_55a9a6bc-439c-5d96-9801-d84c4d57c26f"
   },
   {
@@ -7044,7 +7403,6 @@
       "fr"
     ],
     "sort_key": 43,
-    "show_country": true,
     "export_filename": "monument_e7c13aac-cce7-53cb-a7a9-27eb4a31cda9"
   },
   {
@@ -7385,7 +7743,6 @@
       "tr"
     ],
     "sort_key": 38,
-    "show_country": true,
     "export_filename": "monument_73a186bf-c916-5473-94f8-30aa969e3624"
   },
   {
@@ -7577,7 +7934,6 @@
       "fr"
     ],
     "sort_key": 35,
-    "show_country": true,
     "export_filename": "monument_34344960-90a1-56d8-ab23-52de9332f9bd"
   },
   {
@@ -8509,7 +8865,6 @@
       "tr"
     ],
     "sort_key": 32,
-    "show_country": true,
     "export_filename": "monument_32434888-ecb9-5b5b-bdc6-bc81ab4851b0"
   },
   {
@@ -8638,7 +8993,6 @@
       "fr"
     ],
     "sort_key": 18,
-    "show_country": true,
     "export_filename": "monument_b20793d5-1141-55aa-a80e-ab4725d92f81"
   },
   {
@@ -8800,7 +9154,11 @@
     "artist_names": [],
     "thg_galleries": [
       {
-        "name": "The Hijaz Railway"
+        "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       }
     ],
     "media": [],
@@ -8811,7 +9169,6 @@
       "fr"
     ],
     "sort_key": 6,
-    "show_country": false,
     "export_filename": "monument_255a30b7-9af1-50e4-83b8-9d9471ebd490"
   },
   {
@@ -8969,7 +9326,6 @@
       "fr"
     ],
     "sort_key": 31,
-    "show_country": true,
     "export_filename": "monument_e8a8501f-19e5-5494-af52-177609f85cd8"
   },
   {
@@ -9076,7 +9432,6 @@
       "fr"
     ],
     "sort_key": 42,
-    "show_country": false,
     "export_filename": "monument_498f1612-ae40-5357-872b-5ea4aaf0dae3"
   }
 ]
