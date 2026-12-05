@@ -1,5 +1,5 @@
 {
-  "schema": "mwnf.search/1",
+  "schema": "mwnf.search/2",
   "name": "@museumwnf/search-data",
   "languages": [
     "ar",
@@ -111,88 +111,88 @@
       "sv": 4,
       "tr": 146
     },
-    "sites": 90
+    "sites": 89
   },
   "shards": [
     {
       "file": "documents/0.ndjson",
       "documents": 594,
-      "sha256": "677894e7ac5cddb1e77dc7313e5827f6a763a222685e44f72801ece94b412d96"
+      "sha256": "efd8c685bf36815fd7bf563a5541afc7248c8e8da8c7f7e996564e8e25bea717"
     },
     {
       "file": "documents/1.ndjson",
       "documents": 581,
-      "sha256": "a888cba88197a50486e272ae7f313d1cf90d18b23b217b7ad5d0dd6d644f6d94"
+      "sha256": "be621baf1304e3c78dbe9a416ba04fa372806851cf3895aa2a0aea13a781cdb2"
     },
     {
       "file": "documents/2.ndjson",
       "documents": 568,
-      "sha256": "77a75937b86f9a1a21016bc6dadaa7f2079b9c9adf455ea22ce23b481bdd3152"
+      "sha256": "a23a041ed0e3da32aa12814ea7de4a1b9e3e0a014d51773847c13ff4bbc44b03"
     },
     {
       "file": "documents/3.ndjson",
       "documents": 578,
-      "sha256": "21a3fed578ed7824c8a349b8a24487391779189bf6c64ceee68a9752ebd38ac5"
+      "sha256": "4cd7f8df8ca2d9c2e9460fd91ea44c741b02aca1c4bbadb99523728dbe95ca64"
     },
     {
       "file": "documents/4.ndjson",
       "documents": 594,
-      "sha256": "bc94bb047e707562dd437ec66b5789c7310a7e97e3411afdc0397c4edf39af3e"
+      "sha256": "e7344cf13f43bc71034312c4c46661275a85374c8f1dcb493935707ff318e817"
     },
     {
       "file": "documents/5.ndjson",
       "documents": 622,
-      "sha256": "6719876d14c0627e62fcd64cc4e5f1ba37be189eacc843763f5456e2cf04f767"
+      "sha256": "8deda7102f384b1a656165b709a85f83d1b1db0eec009d2d4baff1bcb10d8d8e"
     },
     {
       "file": "documents/6.ndjson",
       "documents": 616,
-      "sha256": "1193fa07baa93d2d19a9fb13fbcb62abd69a435586916e54a1cb820ca18bf856"
+      "sha256": "7b43e4dde69195a8953f691b04b1e2eca2edfd0565d72a16d9b3d795267cb177"
     },
     {
       "file": "documents/7.ndjson",
       "documents": 538,
-      "sha256": "d6eb541d9728e6ead26d4033bcbcdf91f845366d9bd36755fa191b5da74a32d4"
+      "sha256": "f5accad39373e34252de8f5bb3bccd008687abeba8368e696f6cdb242f063710"
     },
     {
       "file": "documents/8.ndjson",
       "documents": 656,
-      "sha256": "e1f8238ff67eda7c252a77eb0b890629726e648bc1f8426c6f24444e868d809f"
+      "sha256": "59a9c85a941a11d048c377c84a05c010c872768f7ae921828af1f5eefd28bc2b"
     },
     {
       "file": "documents/9.ndjson",
       "documents": 594,
-      "sha256": "9176f0b98993ab87a6db5f8e7d94bb0c0c71ec2f55955c6e46da154be8714469"
+      "sha256": "1cec916e644a8ae0f6696af6c3bda219dff3af8f9f07d311288cfbbf9d7fe490"
     },
     {
       "file": "documents/a.ndjson",
       "documents": 583,
-      "sha256": "f8b51fe07c4ae53fe22c2a21097a2510cfc7264b27b06db25262bc7b9d8a6667"
+      "sha256": "a80466fd74bb434814c9c510235f4c2954dcbe644635014af89ff2f082a6b486"
     },
     {
       "file": "documents/b.ndjson",
       "documents": 602,
-      "sha256": "17009878a1b527d4ad8383a74c4b93a07e3ce4957f69e8efd238955f867174f8"
+      "sha256": "eaa8a0dbbf5f6ce867841f6bcad0e170e5c092326242da232580395e755ef1fb"
     },
     {
       "file": "documents/c.ndjson",
       "documents": 550,
-      "sha256": "ae329c0f17f4257dda4a44edbe9fee11d4cb7c715cfb7044dcf1f513269d9e09"
+      "sha256": "612fbfdbf4c8efa759d2dbd235e200f67ccfc2f4de11bef3fa89ff9c754f7f76"
     },
     {
       "file": "documents/d.ndjson",
       "documents": 549,
-      "sha256": "e416a6b57b2b8511fcbaaca3d0c166d5ba69efb06e29bc7cdece9078dccc4ac0"
+      "sha256": "0bc6421d31c1f954c55eadc1c1d17a3597e3fb5d18c9ec1bb649fd360b4184c5"
     },
     {
       "file": "documents/e.ndjson",
       "documents": 605,
-      "sha256": "31f3e202fc07dcbfe6460d58374c5b54f2d6294edbbd43bad37e9cf3c00277f5"
+      "sha256": "58a7381dc72f4cd023ff324e79b396ed02a4840c7f4913434832ec2509c5b7ab"
     },
     {
       "file": "documents/f.ndjson",
       "documents": 575,
-      "sha256": "0e1078b96079bb2d3a0d0edcbd8bb5c26374f73c98ddf751010703782e972c68"
+      "sha256": "3ea6e10eb570cdb8cc61d29ed4815f4bf6535fa644f7e8da30ad96c5f0e7bcbd"
     }
   ]
 }

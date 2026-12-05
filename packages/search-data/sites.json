@@ -1,5 +1,5 @@
 {
-  "schema": "mwnf.search/1",
+  "schema": "mwnf.search/2",
   "sites": [
     {
       "slug": "amulets",
@@ -151,14 +151,6 @@
       "kind": "gallery",
       "parent": null,
       "origin": "https://museumwithnofrontiers.github.io/coins-medals",
-      "item_path": "/item/:id"
-    },
-    {
-      "slug": "comics-library",
-      "name": "The Comics Library",
-      "kind": "collection",
-      "parent": null,
-      "origin": "https://museumwithnofrontiers.github.io/comics-library",
       "item_path": "/item/:id"
     },
     {

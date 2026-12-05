@@ -1,19 +1,21 @@
 {
   "name": "@museumwnf/search-data",
-  "version": "1.2.0",
+  "version": "2.0.0",
   "type": "module",
   "private": false,
-  "description": "Search payload of the MWNF inventory (mwnf.search/1): every item a site shows, for the global search",
+  "description": "Search payload of the MWNF inventory (mwnf.search/2): every item a site shows, for the global search",
   "license": "SEE LICENSE IN LICENSE.md",
   "main": "./manifest.json",
   "exports": {
     ".": "./manifest.json",
     "./*.json": "./*.json",
-    "./documents/*": "./documents/*"
+    "./documents/*": "./documents/*",
+    "./filters/*": "./filters/*"
   },
   "files": [
     "*.json",
     "documents/*.ndjson",
+    "filters/*.json",
     "README.md"
   ],
   "engines": {
