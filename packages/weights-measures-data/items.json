@@ -92,7 +92,13 @@
         "site": "ceramics",
         "url": "https://museumwithnofrontiers.github.io/ceramics/#/",
         "item_url": "https://museumwithnofrontiers.github.io/ceramics/#/item/676840b7-fa48-530f-8796-1f2f216489c5",
-        "name": "Ceramics"
+        "name": "Ceramics",
+        "names": {
+          "ar": "خزف",
+          "en": "Ceramics",
+          "fr": "Céramique",
+          "es": "Cerámica"
+        }
       },
       {
         "id": "911715e0-bf81-5aa4-b8f0-ba3b59c392bd",
@@ -103,7 +109,13 @@
         "site": "weights-measures",
         "url": "https://museumwithnofrontiers.github.io/weights-measures/#/",
         "item_url": "https://museumwithnofrontiers.github.io/weights-measures/#/item/676840b7-fa48-530f-8796-1f2f216489c5",
-        "name": "Weights and measures"
+        "name": "Weights and measures",
+        "names": {
+          "ar": "أوزان و مقاييس",
+          "en": "Weights and measures",
+          "fr": "Poids et mesures",
+          "es": "Pesos y medidas"
+        }
       },
       {
         "id": "a2313f76-4eef-542a-9570-c97b2bd331f2",
@@ -114,7 +126,13 @@
         "site": "landscapes",
         "url": "https://museumwithnofrontiers.github.io/landscapes/#/",
         "item_url": "https://museumwithnofrontiers.github.io/landscapes/#/item/676840b7-fa48-530f-8796-1f2f216489c5",
-        "name": "Landscapes"
+        "name": "Landscapes",
+        "names": {
+          "ar": "مناظر طبيعية",
+          "en": "Landscapes",
+          "fr": "Paysages",
+          "es": "Paisajes"
+        }
       }
     ],
     "exhibition_references": [
@@ -251,7 +269,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/fa8521f5-5b5a-5099-8913-7567fa1ba0ab",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "911715e0-bf81-5aa4-b8f0-ba3b59c392bd",
@@ -262,7 +286,13 @@
         "site": "weights-measures",
         "url": "https://museumwithnofrontiers.github.io/weights-measures/#/",
         "item_url": "https://museumwithnofrontiers.github.io/weights-measures/#/item/fa8521f5-5b5a-5099-8913-7567fa1ba0ab",
-        "name": "Weights and measures"
+        "name": "Weights and measures",
+        "names": {
+          "ar": "أوزان و مقاييس",
+          "en": "Weights and measures",
+          "fr": "Poids et mesures",
+          "es": "Pesos y medidas"
+        }
       }
     ],
     "exhibition_references": [
@@ -368,7 +398,13 @@
         "site": "weights-measures",
         "url": "https://museumwithnofrontiers.github.io/weights-measures/#/",
         "item_url": "https://museumwithnofrontiers.github.io/weights-measures/#/item/0703f771-513c-549f-8e72-02d81616e8d9",
-        "name": "Weights and measures"
+        "name": "Weights and measures",
+        "names": {
+          "ar": "أوزان و مقاييس",
+          "en": "Weights and measures",
+          "fr": "Poids et mesures",
+          "es": "Pesos y medidas"
+        }
       },
       {
         "id": "9c91beb2-7546-52ba-b5a0-4bcb9c406959",
@@ -379,7 +415,13 @@
         "site": "woodwork",
         "url": "https://museumwithnofrontiers.github.io/woodwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/woodwork/#/item/0703f771-513c-549f-8e72-02d81616e8d9",
-        "name": "Furniture and woodwork"
+        "name": "Furniture and woodwork",
+        "names": {
+          "ar": "أثاث و أعمال خشبية",
+          "en": "Furniture and woodwork",
+          "fr": "Meubles et boiseries",
+          "es": "Muebles y carpintería"
+        }
       }
     ],
     "exhibition_references": [
@@ -469,6 +511,23 @@
     "related_items": [],
     "gallery_references": [
       {
+        "id": "743fd119-f663-54ae-b92a-933fc1fdbfd8",
+        "backward_compatibility": "mwnf3_thematic_gallery:thg_gallery:9",
+        "kind": "gallery",
+        "slug": "carpets",
+        "legacy_host": "https://carpets.museumwnf.org",
+        "site": "carpets",
+        "url": "https://museumwithnofrontiers.github.io/carpets/#/",
+        "item_url": "https://museumwithnofrontiers.github.io/carpets/#/item/ef21b96c-da0c-528c-bc8d-e3d1e18531f7",
+        "name": "Carpets",
+        "names": {
+          "ar": "سجاد",
+          "en": "Carpets",
+          "fr": "Tapis",
+          "es": "Tapices"
+        }
+      },
+      {
         "id": "911715e0-bf81-5aa4-b8f0-ba3b59c392bd",
         "backward_compatibility": "mwnf3_thematic_gallery:thg_gallery:41",
         "kind": "gallery",
@@ -477,7 +536,13 @@
         "site": "weights-measures",
         "url": "https://museumwithnofrontiers.github.io/weights-measures/#/",
         "item_url": "https://museumwithnofrontiers.github.io/weights-measures/#/item/ef21b96c-da0c-528c-bc8d-e3d1e18531f7",
-        "name": "Weights and measures"
+        "name": "Weights and measures",
+        "names": {
+          "ar": "أوزان و مقاييس",
+          "en": "Weights and measures",
+          "fr": "Poids et mesures",
+          "es": "Pesos y medidas"
+        }
       },
       {
         "id": "f38a24de-240c-5463-b14d-e1a5f826b32d",
@@ -488,7 +553,13 @@
         "site": "archaeology",
         "url": "https://museumwithnofrontiers.github.io/archaeology/#/",
         "item_url": "https://museumwithnofrontiers.github.io/archaeology/#/item/ef21b96c-da0c-528c-bc8d-e3d1e18531f7",
-        "name": "Archaeological Objects"
+        "name": "Archaeological Objects",
+        "names": {
+          "ar": "قطع أثرية",
+          "en": "Archaeological Objects",
+          "fr": "Objets archéologiques",
+          "es": "Objetos arqueológicos"
+        }
       }
     ],
     "exhibition_references": [],
@@ -564,7 +635,13 @@
         "site": "weights-measures",
         "url": "https://museumwithnofrontiers.github.io/weights-measures/#/",
         "item_url": "https://museumwithnofrontiers.github.io/weights-measures/#/item/8c4d3b2b-b470-5f35-bed2-4232604f8bca",
-        "name": "Weights and measures"
+        "name": "Weights and measures",
+        "names": {
+          "ar": "أوزان و مقاييس",
+          "en": "Weights and measures",
+          "fr": "Poids et mesures",
+          "es": "Pesos y medidas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -575,7 +652,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/8c4d3b2b-b470-5f35-bed2-4232604f8bca",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -644,18 +727,18 @@
     "media": [],
     "related_items": [
       {
-        "id": "32f51c73-db81-5e08-a00e-f89af413a9e1",
+        "id": "86ba73c0-7a63-5e24-ac7d-4ed99ca1aa85",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:11",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01:33",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": true,
         "justifications": {},
         "url": null
       },
       {
-        "id": "aab7756a-7fbc-5383-97de-198c2614e471",
+        "id": "32f51c73-db81-5e08-a00e-f89af413a9e1",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:it:Mus01:24",
+        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:11",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": true,
         "justifications": {},
@@ -671,9 +754,9 @@
         "url": null
       },
       {
-        "id": "86ba73c0-7a63-5e24-ac7d-4ed99ca1aa85",
+        "id": "aab7756a-7fbc-5383-97de-198c2614e471",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01:33",
+        "backward_compatibility": "mwnf3:objects:ISL:it:Mus01:24",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": true,
         "justifications": {},
@@ -690,7 +773,13 @@
         "site": "glass",
         "url": "https://museumwithnofrontiers.github.io/glass/#/",
         "item_url": "https://museumwithnofrontiers.github.io/glass/#/item/4d56acb6-f968-5add-bfc8-034bceab6cd0",
-        "name": "Glass"
+        "name": "Glass",
+        "names": {
+          "ar": "زجاج",
+          "en": "Glass",
+          "fr": "Verre",
+          "es": "Vidrio"
+        }
       },
       {
         "id": "911715e0-bf81-5aa4-b8f0-ba3b59c392bd",
@@ -701,7 +790,13 @@
         "site": "weights-measures",
         "url": "https://museumwithnofrontiers.github.io/weights-measures/#/",
         "item_url": "https://museumwithnofrontiers.github.io/weights-measures/#/item/4d56acb6-f968-5add-bfc8-034bceab6cd0",
-        "name": "Weights and measures"
+        "name": "Weights and measures",
+        "names": {
+          "ar": "أوزان و مقاييس",
+          "en": "Weights and measures",
+          "fr": "Poids et mesures",
+          "es": "Pesos y medidas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -770,18 +865,18 @@
     "media": [],
     "related_items": [
       {
-        "id": "32f51c73-db81-5e08-a00e-f89af413a9e1",
+        "id": "86ba73c0-7a63-5e24-ac7d-4ed99ca1aa85",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:11",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01:33",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": true,
         "justifications": {},
         "url": null
       },
       {
-        "id": "aab7756a-7fbc-5383-97de-198c2614e471",
+        "id": "32f51c73-db81-5e08-a00e-f89af413a9e1",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:it:Mus01:24",
+        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:11",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": true,
         "justifications": {},
@@ -797,9 +892,9 @@
         "url": null
       },
       {
-        "id": "86ba73c0-7a63-5e24-ac7d-4ed99ca1aa85",
+        "id": "aab7756a-7fbc-5383-97de-198c2614e471",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01:33",
+        "backward_compatibility": "mwnf3:objects:ISL:it:Mus01:24",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": true,
         "justifications": {},
@@ -816,7 +911,13 @@
         "site": "glass",
         "url": "https://museumwithnofrontiers.github.io/glass/#/",
         "item_url": "https://museumwithnofrontiers.github.io/glass/#/item/b0353cc2-2f07-5775-95f5-857ed2ba17a2",
-        "name": "Glass"
+        "name": "Glass",
+        "names": {
+          "ar": "زجاج",
+          "en": "Glass",
+          "fr": "Verre",
+          "es": "Vidrio"
+        }
       },
       {
         "id": "911715e0-bf81-5aa4-b8f0-ba3b59c392bd",
@@ -827,7 +928,13 @@
         "site": "weights-measures",
         "url": "https://museumwithnofrontiers.github.io/weights-measures/#/",
         "item_url": "https://museumwithnofrontiers.github.io/weights-measures/#/item/b0353cc2-2f07-5775-95f5-857ed2ba17a2",
-        "name": "Weights and measures"
+        "name": "Weights and measures",
+        "names": {
+          "ar": "أوزان و مقاييس",
+          "en": "Weights and measures",
+          "fr": "Poids et mesures",
+          "es": "Pesos y medidas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -897,28 +1004,6 @@
     "media": [],
     "related_items": [
       {
-        "id": "548ee63e-6bb4-531b-bdd0-c6728fff90d5",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:eg:Mon01:34",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "بُنيت هذه البوابة خلال فترة حُكم الخليفة الفاطمي المُنتصر بالله والذي ذُكر اسمه على إحدى هذه الأوزان الزجاجية.",
-          "en": "This gate was built during the rule of the Fatimid Caliph al-Mustansir bi Allah, whose name is on one of the glass weights.",
-          "fr": "Cette porte fut construite sous le règne du calife fatimide al-Moustansir bi Allah, et le nom figure sur l’un des poids en verre.",
-          "es": "Esta puerta fue construida durante el mandato del califa fatimí al-Mustansir bi Allah, cuyo nombre aparece una de la pesas de vidrio."
-        },
-        "names": {
-          "ar": "باب الفتوح.",
-          "en": "Bab al-Futuh.",
-          "fr": "Bab al-Foutouh.",
-          "es": "Bab al-Futuh."
-        },
-        "country_id": "egy",
-        "image": "https://inventory.metanull.eu/pub/6613c847-c6ae-5d13-abd3-88a6ad7b1b22.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/548ee63e-6bb4-531b-bdd0-c6728fff90d5"
-      },
-      {
         "id": "06a78daa-be7f-5db5-908f-e05f2ebfb0b5",
         "type": "monument",
         "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:12",
@@ -939,6 +1024,28 @@
         "country_id": "jor",
         "image": "https://inventory.metanull.eu/pub/04359e8b-10e7-5697-a806-02fe62d2901b.jpg",
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/06a78daa-be7f-5db5-908f-e05f2ebfb0b5"
+      },
+      {
+        "id": "548ee63e-6bb4-531b-bdd0-c6728fff90d5",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:eg:Mon01:34",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "بُنيت هذه البوابة خلال فترة حُكم الخليفة الفاطمي المُنتصر بالله والذي ذُكر اسمه على إحدى هذه الأوزان الزجاجية.",
+          "en": "This gate was built during the rule of the Fatimid Caliph al-Mustansir bi Allah, whose name is on one of the glass weights.",
+          "fr": "Cette porte fut construite sous le règne du calife fatimide al-Moustansir bi Allah, et le nom figure sur l’un des poids en verre.",
+          "es": "Esta puerta fue construida durante el mandato del califa fatimí al-Mustansir bi Allah, cuyo nombre aparece una de la pesas de vidrio."
+        },
+        "names": {
+          "ar": "باب الفتوح.",
+          "en": "Bab al-Futuh.",
+          "fr": "Bab al-Foutouh.",
+          "es": "Bab al-Futuh."
+        },
+        "country_id": "egy",
+        "image": "https://inventory.metanull.eu/pub/6613c847-c6ae-5d13-abd3-88a6ad7b1b22.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/548ee63e-6bb4-531b-bdd0-c6728fff90d5"
       },
       {
         "id": "18c15448-b023-55e4-944b-b20b8f98eb2e",
@@ -977,9 +1084,9 @@
         "url": null
       },
       {
-        "id": "aab7756a-7fbc-5383-97de-198c2614e471",
+        "id": "6a8ae693-2d75-5f78-8237-d88af864c11f",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:it:Mus01:24",
+        "backward_compatibility": "mwnf3:objects:ISL:it:Mus01:25",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": true,
         "justifications": {
@@ -991,9 +1098,9 @@
         "url": null
       },
       {
-        "id": "6a8ae693-2d75-5f78-8237-d88af864c11f",
+        "id": "aab7756a-7fbc-5383-97de-198c2614e471",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:it:Mus01:25",
+        "backward_compatibility": "mwnf3:objects:ISL:it:Mus01:24",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": true,
         "justifications": {
@@ -1029,7 +1136,13 @@
         "site": "glass",
         "url": "https://museumwithnofrontiers.github.io/glass/#/",
         "item_url": "https://museumwithnofrontiers.github.io/glass/#/item/86ba73c0-7a63-5e24-ac7d-4ed99ca1aa85",
-        "name": "Glass"
+        "name": "Glass",
+        "names": {
+          "ar": "زجاج",
+          "en": "Glass",
+          "fr": "Verre",
+          "es": "Vidrio"
+        }
       },
       {
         "id": "911715e0-bf81-5aa4-b8f0-ba3b59c392bd",
@@ -1040,7 +1153,13 @@
         "site": "weights-measures",
         "url": "https://museumwithnofrontiers.github.io/weights-measures/#/",
         "item_url": "https://museumwithnofrontiers.github.io/weights-measures/#/item/86ba73c0-7a63-5e24-ac7d-4ed99ca1aa85",
-        "name": "Weights and measures"
+        "name": "Weights and measures",
+        "names": {
+          "ar": "أوزان و مقاييس",
+          "en": "Weights and measures",
+          "fr": "Poids et mesures",
+          "es": "Pesos y medidas"
+        }
       }
     ],
     "exhibition_references": [
@@ -1156,6 +1275,23 @@
     "related_items": [],
     "gallery_references": [
       {
+        "id": "743fd119-f663-54ae-b92a-933fc1fdbfd8",
+        "backward_compatibility": "mwnf3_thematic_gallery:thg_gallery:9",
+        "kind": "gallery",
+        "slug": "carpets",
+        "legacy_host": "https://carpets.museumwnf.org",
+        "site": "carpets",
+        "url": "https://museumwithnofrontiers.github.io/carpets/#/",
+        "item_url": "https://museumwithnofrontiers.github.io/carpets/#/item/aecdf245-c267-5f1f-8bd4-3d182a56e623",
+        "name": "Carpets",
+        "names": {
+          "ar": "سجاد",
+          "en": "Carpets",
+          "fr": "Tapis",
+          "es": "Tapices"
+        }
+      },
+      {
         "id": "911715e0-bf81-5aa4-b8f0-ba3b59c392bd",
         "backward_compatibility": "mwnf3_thematic_gallery:thg_gallery:41",
         "kind": "gallery",
@@ -1164,7 +1300,13 @@
         "site": "weights-measures",
         "url": "https://museumwithnofrontiers.github.io/weights-measures/#/",
         "item_url": "https://museumwithnofrontiers.github.io/weights-measures/#/item/aecdf245-c267-5f1f-8bd4-3d182a56e623",
-        "name": "Weights and measures"
+        "name": "Weights and measures",
+        "names": {
+          "ar": "أوزان و مقاييس",
+          "en": "Weights and measures",
+          "fr": "Poids et mesures",
+          "es": "Pesos y medidas"
+        }
       },
       {
         "id": "f38a24de-240c-5463-b14d-e1a5f826b32d",
@@ -1175,7 +1317,13 @@
         "site": "archaeology",
         "url": "https://museumwithnofrontiers.github.io/archaeology/#/",
         "item_url": "https://museumwithnofrontiers.github.io/archaeology/#/item/aecdf245-c267-5f1f-8bd4-3d182a56e623",
-        "name": "Archaeological Objects"
+        "name": "Archaeological Objects",
+        "names": {
+          "ar": "قطع أثرية",
+          "en": "Archaeological Objects",
+          "fr": "Objets archéologiques",
+          "es": "Objetos arqueológicos"
+        }
       }
     ],
     "exhibition_references": [],
@@ -1251,7 +1399,13 @@
         "site": "glass",
         "url": "https://museumwithnofrontiers.github.io/glass/#/",
         "item_url": "https://museumwithnofrontiers.github.io/glass/#/item/e9ac8bfe-e5a8-566c-836f-41ec7b0ff65e",
-        "name": "Glass"
+        "name": "Glass",
+        "names": {
+          "ar": "زجاج",
+          "en": "Glass",
+          "fr": "Verre",
+          "es": "Vidrio"
+        }
       },
       {
         "id": "911715e0-bf81-5aa4-b8f0-ba3b59c392bd",
@@ -1262,7 +1416,13 @@
         "site": "weights-measures",
         "url": "https://museumwithnofrontiers.github.io/weights-measures/#/",
         "item_url": "https://museumwithnofrontiers.github.io/weights-measures/#/item/e9ac8bfe-e5a8-566c-836f-41ec7b0ff65e",
-        "name": "Weights and measures"
+        "name": "Weights and measures",
+        "names": {
+          "ar": "أوزان و مقاييس",
+          "en": "Weights and measures",
+          "fr": "Poids et mesures",
+          "es": "Pesos y medidas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -1359,7 +1519,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/13bd50fd-6740-5159-92f1-64ca153e073c",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "911715e0-bf81-5aa4-b8f0-ba3b59c392bd",
@@ -1370,7 +1536,13 @@
         "site": "weights-measures",
         "url": "https://museumwithnofrontiers.github.io/weights-measures/#/",
         "item_url": "https://museumwithnofrontiers.github.io/weights-measures/#/item/13bd50fd-6740-5159-92f1-64ca153e073c",
-        "name": "Weights and measures"
+        "name": "Weights and measures",
+        "names": {
+          "ar": "أوزان و مقاييس",
+          "en": "Weights and measures",
+          "fr": "Poids et mesures",
+          "es": "Pesos y medidas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -1381,7 +1553,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/13bd50fd-6740-5159-92f1-64ca153e073c",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
         "id": "e7ab71b7-4e32-5d7e-88bc-6dbffbaa4bb2",
@@ -1392,7 +1570,10 @@
         "site": "the-table-is-set",
         "url": "https://museumwithnofrontiers.github.io/the-table-is-set/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-table-is-set/#/item/13bd50fd-6740-5159-92f1-64ca153e073c",
-        "name": "The Table Is Set"
+        "name": "The Table Is Set",
+        "names": {
+          "en": "The Table Is Set"
+        }
       }
     ],
     "exhibition_references": [
@@ -1548,91 +1729,6 @@
     "media": [],
     "related_items": [
       {
-        "id": "a004a10d-3cdb-5c4d-b997-279f9d62f53d",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:dz:Mon01:4",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {},
-        "names": {
-          "ar": "موقع قلعة بني حماد.",
-          "en": "Site of Qal’at Bani Hammad.",
-          "fr": "Site de la Qalaa des Beni Hammad.",
-          "es": "Sitio arqueológico de la Qalaa de los Banu Hammad."
-        },
-        "country_id": "dza",
-        "image": "https://inventory.metanull.eu/pub/7d441eee-2750-52b9-97bb-dc57ad8f6144.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/a004a10d-3cdb-5c4d-b997-279f9d62f53d"
-      },
-      {
-        "id": "2c81a165-20bf-5026-b159-d29e5ef532b8",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:3",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {},
-        "names": {
-          "ar": "شاهدة قبر مُخلف بن عثمان.",
-          "en": "Funerary stele of Mukhlef ibn ‘Uthman.",
-          "fr": "Stèle funéraire de Mukhlef ben Othman.",
-          "es": "Estela funeraria de Mujlef ibn Uzman."
-        },
-        "country_id": "dza",
-        "image": "https://inventory.metanull.eu/pub/2712b228-0f4e-57c1-a140-d4a7c6dcf10d.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/2c81a165-20bf-5026-b159-d29e5ef532b8"
-      },
-      {
-        "id": "3b5f2dc7-2856-5500-bdbd-60cb4110286c",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:4",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {},
-        "names": {
-          "ar": "سراج زيت.",
-          "en": "Oil lamp.",
-          "fr": "Lampe à huile.",
-          "es": "Candil."
-        },
-        "country_id": "dza",
-        "image": "https://inventory.metanull.eu/pub/08753d9b-571b-5f21-8dc7-4fcc022383f3.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/3b5f2dc7-2856-5500-bdbd-60cb4110286c"
-      },
-      {
-        "id": "42ff53d4-9927-52e7-a2e9-d92b4322baa4",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:5",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {},
-        "names": {
-          "ar": "شاهدة قبر أبي بكر بن يوسف.",
-          "en": "Funerary stele of Abu Bakr ibn Yusuf.",
-          "fr": "Stèle funéraire d’Abi-Beker ben Youssouf.",
-          "es": "Estela funeraria de Abu Bakr ibn Yusuf."
-        },
-        "country_id": "dza",
-        "image": "https://inventory.metanull.eu/pub/c08daa02-2adc-5294-8fbd-a534c318a78f.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/42ff53d4-9927-52e7-a2e9-d92b4322baa4"
-      },
-      {
-        "id": "102b5a7a-7eb3-5088-8d91-c9be0bc5c5fa",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:8",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {},
-        "names": {
-          "ar": "أسد جالس.",
-          "en": "Sitting lion.",
-          "fr": "Lion assis.",
-          "es": "Figura de león sentado."
-        },
-        "country_id": "dza",
-        "image": "https://inventory.metanull.eu/pub/d353d6c0-48db-54c9-abd8-90329ad9947d.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/102b5a7a-7eb3-5088-8d91-c9be0bc5c5fa"
-      },
-      {
         "id": "839e8617-ca88-5db2-98b8-899baa6e04d1",
         "type": "object",
         "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:9",
@@ -1648,193 +1744,6 @@
         "country_id": "dza",
         "image": "https://inventory.metanull.eu/pub/50f60bbd-b7d5-5e39-87f4-181ff949142b.jpg",
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/839e8617-ca88-5db2-98b8-899baa6e04d1"
-      },
-      {
-        "id": "c4ac31eb-6f1b-5165-aa8c-6ca2a725eb94",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:12",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {},
-        "names": {
-          "ar": "عناصر شماسية.",
-          "en": "Elements of a shutter.",
-          "fr": "Eléments de claustra.",
-          "es": "Elementos de celosía."
-        },
-        "country_id": "dza",
-        "image": "https://inventory.metanull.eu/pub/b43e2fc8-bcc1-532b-ac90-5874f97cd502.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/c4ac31eb-6f1b-5165-aa8c-6ca2a725eb94"
-      },
-      {
-        "id": "5518987f-66ff-5665-9182-5ca8e89a0429",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:13",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {},
-        "names": {
-          "ar": "كوز.",
-          "en": "Small jug.",
-          "fr": "Cruchon.",
-          "es": "Jarro."
-        },
-        "country_id": "dza",
-        "image": "https://inventory.metanull.eu/pub/a015c575-9f07-559f-ab7e-05d38f4e40f9.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/5518987f-66ff-5665-9182-5ca8e89a0429"
-      },
-      {
-        "id": "26d6637f-84b8-536e-b789-91910110aa5a",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:15",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {},
-        "names": {
-          "ar": "فوهة فسقية.",
-          "en": "Fountain mouth.",
-          "fr": "Bouche de fontaine.",
-          "es": "Surtidor de fuente."
-        },
-        "country_id": "dza",
-        "image": "https://inventory.metanull.eu/pub/9f3a3fe2-7788-550c-b9fe-280d9a725bb1.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/26d6637f-84b8-536e-b789-91910110aa5a"
-      },
-      {
-        "id": "8c014da5-017c-55b6-8f07-95eca4b0b551",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:16",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {},
-        "names": {
-          "ar": "عنصر من مقرنصات (مقربص).",
-          "en": "Stalactite element (*muqarbas*).",
-          "fr": "Élément de stalactite (mouqarbas).",
-          "es": "Elemento arquitectónico (mocárabe)."
-        },
-        "country_id": "dza",
-        "image": "https://inventory.metanull.eu/pub/1ef619be-e5da-5024-8a24-8263078467a8.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/8c014da5-017c-55b6-8f07-95eca4b0b551"
-      },
-      {
-        "id": "a1ecccac-7c93-51a2-925d-06173dfe0ef5",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:17",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {},
-        "names": {
-          "ar": "شُرّافة.",
-          "en": "Merlon.",
-          "fr": "Merlon.",
-          "es": "Merlón."
-        },
-        "country_id": "dza",
-        "image": "https://inventory.metanull.eu/pub/82cc544e-c803-5678-a576-fe3af962be98.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/a1ecccac-7c93-51a2-925d-06173dfe0ef5"
-      },
-      {
-        "id": "2cc72222-bc92-577d-b037-11f94f619161",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:18",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {},
-        "names": {
-          "ar": "عنصران من تلبيس جداري.",
-          "en": "Two fragments of wall-cladding.",
-          "fr": "Deux éléments de revêtement mural.",
-          "es": "Dos azulejos de revestimiento mural."
-        },
-        "country_id": "dza",
-        "image": "https://inventory.metanull.eu/pub/30617f0f-3b92-5217-8e1e-cc6d171518d0.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/2cc72222-bc92-577d-b037-11f94f619161"
-      },
-      {
-        "id": "821bf5d1-f03e-5876-835a-d807cdb83a6e",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:19",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {},
-        "names": {
-          "ar": "وُريدة.",
-          "en": "Rosette.",
-          "fr": "Rosace.",
-          "es": "Rosetón."
-        },
-        "country_id": "dza",
-        "image": "https://inventory.metanull.eu/pub/d63c1369-0b0e-54b2-97b7-ecd516e05c17.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/821bf5d1-f03e-5876-835a-d807cdb83a6e"
-      },
-      {
-        "id": "468d72e0-71b1-5e62-aa9c-e37d8f31588f",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:22",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {},
-        "names": {
-          "ar": "ساكف",
-          "en": "Lintel.",
-          "fr": "Linteau.",
-          "es": "Dintel."
-        },
-        "country_id": "dza",
-        "image": "https://inventory.metanull.eu/pub/b09101b8-9a85-5d71-91c1-94420bd34d8b.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/468d72e0-71b1-5e62-aa9c-e37d8f31588f"
-      },
-      {
-        "id": "c9ec39c2-939a-5f52-a861-5f554111d598",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:23",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {},
-        "names": {
-          "ar": "عُميّد من قطعة واحدة.",
-          "en": "Monolithic column.",
-          "fr": "Colonnette monolithe.",
-          "es": "Columnita monolítica"
-        },
-        "country_id": "dza",
-        "image": "https://inventory.metanull.eu/pub/ea158326-40ec-545f-9fea-19c37917dd2c.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/c9ec39c2-939a-5f52-a861-5f554111d598"
-      },
-      {
-        "id": "9b8ab3ff-1008-5ce8-b032-994aad3a8bf4",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:38",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {},
-        "names": {
-          "ar": "فسقيّة.",
-          "en": "Fountain basin.",
-          "fr": "Vasque.",
-          "es": "Pila."
-        },
-        "country_id": "dza",
-        "image": "https://inventory.metanull.eu/pub/93c7bb8d-e139-55c8-9a39-ac9b3e5c1a87.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/9b8ab3ff-1008-5ce8-b032-994aad3a8bf4"
-      },
-      {
-        "id": "ab174424-adb1-5b57-8894-d4b10135d015",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:39",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {},
-        "names": {
-          "ar": "ركنيّة عقد.",
-          "en": "Cornerstone of an arch.",
-          "fr": "Écoinçon d’un arc.",
-          "es": "Albanega."
-        },
-        "country_id": "dza",
-        "image": "https://inventory.metanull.eu/pub/af1d8598-d239-5b7e-9c3e-55b9e28e154c.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/ab174424-adb1-5b57-8894-d4b10135d015"
       },
       {
         "id": "c5070245-7d2c-55a5-bf28-dc6513ffa7ed",
@@ -1854,21 +1763,72 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/c5070245-7d2c-55a5-bf28-dc6513ffa7ed"
       },
       {
-        "id": "621e7f00-7493-56e2-823c-2c4e19a49512",
+        "id": "ab174424-adb1-5b57-8894-d4b10135d015",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:41",
+        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:39",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {},
         "names": {
-          "ar": "قطع من الجبس.",
-          "en": "Fragments of plaster.",
-          "fr": "Fragments de plâtre.",
-          "es": "Fragmentos de yesería."
+          "ar": "ركنيّة عقد.",
+          "en": "Cornerstone of an arch.",
+          "fr": "Écoinçon d’un arc.",
+          "es": "Albanega."
         },
         "country_id": "dza",
-        "image": "https://inventory.metanull.eu/pub/0cbe0408-5061-5c8d-a2fe-4d94fdc1d735.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/621e7f00-7493-56e2-823c-2c4e19a49512"
+        "image": "https://inventory.metanull.eu/pub/af1d8598-d239-5b7e-9c3e-55b9e28e154c.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/ab174424-adb1-5b57-8894-d4b10135d015"
+      },
+      {
+        "id": "c4ac31eb-6f1b-5165-aa8c-6ca2a725eb94",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:12",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {},
+        "names": {
+          "ar": "عناصر شماسية.",
+          "en": "Elements of a shutter.",
+          "fr": "Eléments de claustra.",
+          "es": "Elementos de celosía."
+        },
+        "country_id": "dza",
+        "image": "https://inventory.metanull.eu/pub/b43e2fc8-bcc1-532b-ac90-5874f97cd502.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/c4ac31eb-6f1b-5165-aa8c-6ca2a725eb94"
+      },
+      {
+        "id": "9b8ab3ff-1008-5ce8-b032-994aad3a8bf4",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:38",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {},
+        "names": {
+          "ar": "فسقيّة.",
+          "en": "Fountain basin.",
+          "fr": "Vasque.",
+          "es": "Pila."
+        },
+        "country_id": "dza",
+        "image": "https://inventory.metanull.eu/pub/93c7bb8d-e139-55c8-9a39-ac9b3e5c1a87.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/9b8ab3ff-1008-5ce8-b032-994aad3a8bf4"
+      },
+      {
+        "id": "26d6637f-84b8-536e-b789-91910110aa5a",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:15",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {},
+        "names": {
+          "ar": "فوهة فسقية.",
+          "en": "Fountain mouth.",
+          "fr": "Bouche de fontaine.",
+          "es": "Surtidor de fuente."
+        },
+        "country_id": "dza",
+        "image": "https://inventory.metanull.eu/pub/9f3a3fe2-7788-550c-b9fe-280d9a725bb1.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/26d6637f-84b8-536e-b789-91910110aa5a"
       },
       {
         "id": "fa7b3b4f-6bf6-5a1a-84fd-8f70a066b1c8",
@@ -1888,6 +1848,23 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/fa7b3b4f-6bf6-5a1a-84fd-8f70a066b1c8"
       },
       {
+        "id": "621e7f00-7493-56e2-823c-2c4e19a49512",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:41",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {},
+        "names": {
+          "ar": "قطع من الجبس.",
+          "en": "Fragments of plaster.",
+          "fr": "Fragments de plâtre.",
+          "es": "Fragmentos de yesería."
+        },
+        "country_id": "dza",
+        "image": "https://inventory.metanull.eu/pub/0cbe0408-5061-5c8d-a2fe-4d94fdc1d735.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/621e7f00-7493-56e2-823c-2c4e19a49512"
+      },
+      {
         "id": "3d072f2e-a588-5c4d-be86-0d22f531c2a4",
         "type": "object",
         "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:50",
@@ -1903,6 +1880,210 @@
         "country_id": "dza",
         "image": "https://inventory.metanull.eu/pub/6c732d35-43b4-5306-9271-959d0dd88580.jpg",
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/3d072f2e-a588-5c4d-be86-0d22f531c2a4"
+      },
+      {
+        "id": "42ff53d4-9927-52e7-a2e9-d92b4322baa4",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:5",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {},
+        "names": {
+          "ar": "شاهدة قبر أبي بكر بن يوسف.",
+          "en": "Funerary stele of Abu Bakr ibn Yusuf.",
+          "fr": "Stèle funéraire d’Abi-Beker ben Youssouf.",
+          "es": "Estela funeraria de Abu Bakr ibn Yusuf."
+        },
+        "country_id": "dza",
+        "image": "https://inventory.metanull.eu/pub/c08daa02-2adc-5294-8fbd-a534c318a78f.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/42ff53d4-9927-52e7-a2e9-d92b4322baa4"
+      },
+      {
+        "id": "2c81a165-20bf-5026-b159-d29e5ef532b8",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:3",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {},
+        "names": {
+          "ar": "شاهدة قبر مُخلف بن عثمان.",
+          "en": "Funerary stele of Mukhlef ibn ‘Uthman.",
+          "fr": "Stèle funéraire de Mukhlef ben Othman.",
+          "es": "Estela funeraria de Mujlef ibn Uzman."
+        },
+        "country_id": "dza",
+        "image": "https://inventory.metanull.eu/pub/2712b228-0f4e-57c1-a140-d4a7c6dcf10d.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/2c81a165-20bf-5026-b159-d29e5ef532b8"
+      },
+      {
+        "id": "468d72e0-71b1-5e62-aa9c-e37d8f31588f",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:22",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {},
+        "names": {
+          "ar": "ساكف",
+          "en": "Lintel.",
+          "fr": "Linteau.",
+          "es": "Dintel."
+        },
+        "country_id": "dza",
+        "image": "https://inventory.metanull.eu/pub/b09101b8-9a85-5d71-91c1-94420bd34d8b.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/468d72e0-71b1-5e62-aa9c-e37d8f31588f"
+      },
+      {
+        "id": "a1ecccac-7c93-51a2-925d-06173dfe0ef5",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:17",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {},
+        "names": {
+          "ar": "شُرّافة.",
+          "en": "Merlon.",
+          "fr": "Merlon.",
+          "es": "Merlón."
+        },
+        "country_id": "dza",
+        "image": "https://inventory.metanull.eu/pub/82cc544e-c803-5678-a576-fe3af962be98.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/a1ecccac-7c93-51a2-925d-06173dfe0ef5"
+      },
+      {
+        "id": "c9ec39c2-939a-5f52-a861-5f554111d598",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:23",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {},
+        "names": {
+          "ar": "عُميّد من قطعة واحدة.",
+          "en": "Monolithic column.",
+          "fr": "Colonnette monolithe.",
+          "es": "Columnita monolítica"
+        },
+        "country_id": "dza",
+        "image": "https://inventory.metanull.eu/pub/ea158326-40ec-545f-9fea-19c37917dd2c.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/c9ec39c2-939a-5f52-a861-5f554111d598"
+      },
+      {
+        "id": "3b5f2dc7-2856-5500-bdbd-60cb4110286c",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:4",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {},
+        "names": {
+          "ar": "سراج زيت.",
+          "en": "Oil lamp.",
+          "fr": "Lampe à huile.",
+          "es": "Candil."
+        },
+        "country_id": "dza",
+        "image": "https://inventory.metanull.eu/pub/08753d9b-571b-5f21-8dc7-4fcc022383f3.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/3b5f2dc7-2856-5500-bdbd-60cb4110286c"
+      },
+      {
+        "id": "821bf5d1-f03e-5876-835a-d807cdb83a6e",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:19",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {},
+        "names": {
+          "ar": "وُريدة.",
+          "en": "Rosette.",
+          "fr": "Rosace.",
+          "es": "Rosetón."
+        },
+        "country_id": "dza",
+        "image": "https://inventory.metanull.eu/pub/d63c1369-0b0e-54b2-97b7-ecd516e05c17.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/821bf5d1-f03e-5876-835a-d807cdb83a6e"
+      },
+      {
+        "id": "a004a10d-3cdb-5c4d-b997-279f9d62f53d",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:dz:Mon01:4",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {},
+        "names": {
+          "ar": "موقع قلعة بني حماد.",
+          "en": "Site of Qal’at Bani Hammad.",
+          "fr": "Site de la Qalaa des Beni Hammad.",
+          "es": "Sitio arqueológico de la Qalaa de los Banu Hammad."
+        },
+        "country_id": "dza",
+        "image": "https://inventory.metanull.eu/pub/7d441eee-2750-52b9-97bb-dc57ad8f6144.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/a004a10d-3cdb-5c4d-b997-279f9d62f53d"
+      },
+      {
+        "id": "102b5a7a-7eb3-5088-8d91-c9be0bc5c5fa",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:8",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {},
+        "names": {
+          "ar": "أسد جالس.",
+          "en": "Sitting lion.",
+          "fr": "Lion assis.",
+          "es": "Figura de león sentado."
+        },
+        "country_id": "dza",
+        "image": "https://inventory.metanull.eu/pub/d353d6c0-48db-54c9-abd8-90329ad9947d.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/102b5a7a-7eb3-5088-8d91-c9be0bc5c5fa"
+      },
+      {
+        "id": "5518987f-66ff-5665-9182-5ca8e89a0429",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:13",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {},
+        "names": {
+          "ar": "كوز.",
+          "en": "Small jug.",
+          "fr": "Cruchon.",
+          "es": "Jarro."
+        },
+        "country_id": "dza",
+        "image": "https://inventory.metanull.eu/pub/a015c575-9f07-559f-ab7e-05d38f4e40f9.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/5518987f-66ff-5665-9182-5ca8e89a0429"
+      },
+      {
+        "id": "8c014da5-017c-55b6-8f07-95eca4b0b551",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:16",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {},
+        "names": {
+          "ar": "عنصر من مقرنصات (مقربص).",
+          "en": "Stalactite element (*muqarbas*).",
+          "fr": "Élément de stalactite (mouqarbas).",
+          "es": "Elemento arquitectónico (mocárabe)."
+        },
+        "country_id": "dza",
+        "image": "https://inventory.metanull.eu/pub/1ef619be-e5da-5024-8a24-8263078467a8.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/8c014da5-017c-55b6-8f07-95eca4b0b551"
+      },
+      {
+        "id": "2cc72222-bc92-577d-b037-11f94f619161",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:18",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {},
+        "names": {
+          "ar": "عنصران من تلبيس جداري.",
+          "en": "Two fragments of wall-cladding.",
+          "fr": "Deux éléments de revêtement mural.",
+          "es": "Dos azulejos de revestimiento mural."
+        },
+        "country_id": "dza",
+        "image": "https://inventory.metanull.eu/pub/30617f0f-3b92-5217-8e1e-cc6d171518d0.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/2cc72222-bc92-577d-b037-11f94f619161"
       }
     ],
     "gallery_references": [
@@ -1915,7 +2096,13 @@
         "site": "glass",
         "url": "https://museumwithnofrontiers.github.io/glass/#/",
         "item_url": "https://museumwithnofrontiers.github.io/glass/#/item/32f51c73-db81-5e08-a00e-f89af413a9e1",
-        "name": "Glass"
+        "name": "Glass",
+        "names": {
+          "ar": "زجاج",
+          "en": "Glass",
+          "fr": "Verre",
+          "es": "Vidrio"
+        }
       },
       {
         "id": "911715e0-bf81-5aa4-b8f0-ba3b59c392bd",
@@ -1926,7 +2113,13 @@
         "site": "weights-measures",
         "url": "https://museumwithnofrontiers.github.io/weights-measures/#/",
         "item_url": "https://museumwithnofrontiers.github.io/weights-measures/#/item/32f51c73-db81-5e08-a00e-f89af413a9e1",
-        "name": "Weights and measures"
+        "name": "Weights and measures",
+        "names": {
+          "ar": "أوزان و مقاييس",
+          "en": "Weights and measures",
+          "fr": "Poids et mesures",
+          "es": "Pesos y medidas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -2028,7 +2221,10 @@
         "site": "precious-stones",
         "url": "https://museumwithnofrontiers.github.io/precious-stones/#/",
         "item_url": "https://museumwithnofrontiers.github.io/precious-stones/#/item/7b5dfa6d-5872-5368-aeb3-65783684e2ef",
-        "name": "Precious Stones"
+        "name": "Precious Stones",
+        "names": {
+          "en": "Precious Stones"
+        }
       },
       {
         "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
@@ -2039,7 +2235,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/7b5dfa6d-5872-5368-aeb3-65783684e2ef",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "911715e0-bf81-5aa4-b8f0-ba3b59c392bd",
@@ -2050,7 +2252,13 @@
         "site": "weights-measures",
         "url": "https://museumwithnofrontiers.github.io/weights-measures/#/",
         "item_url": "https://museumwithnofrontiers.github.io/weights-measures/#/item/7b5dfa6d-5872-5368-aeb3-65783684e2ef",
-        "name": "Weights and measures"
+        "name": "Weights and measures",
+        "names": {
+          "ar": "أوزان و مقاييس",
+          "en": "Weights and measures",
+          "fr": "Poids et mesures",
+          "es": "Pesos y medidas"
+        }
       }
     ],
     "exhibition_references": [
@@ -2181,7 +2389,10 @@
         "site": "precious-stones",
         "url": "https://museumwithnofrontiers.github.io/precious-stones/#/",
         "item_url": "https://museumwithnofrontiers.github.io/precious-stones/#/item/5a0832a0-d80b-5889-9b46-4a7e7fdf77f8",
-        "name": "Precious Stones"
+        "name": "Precious Stones",
+        "names": {
+          "en": "Precious Stones"
+        }
       },
       {
         "id": "7a233a08-8cc7-5372-98a7-a3ba85059928",
@@ -2192,7 +2403,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/5a0832a0-d80b-5889-9b46-4a7e7fdf77f8",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "911715e0-bf81-5aa4-b8f0-ba3b59c392bd",
@@ -2203,7 +2420,13 @@
         "site": "weights-measures",
         "url": "https://museumwithnofrontiers.github.io/weights-measures/#/",
         "item_url": "https://museumwithnofrontiers.github.io/weights-measures/#/item/5a0832a0-d80b-5889-9b46-4a7e7fdf77f8",
-        "name": "Weights and measures"
+        "name": "Weights and measures",
+        "names": {
+          "ar": "أوزان و مقاييس",
+          "en": "Weights and measures",
+          "fr": "Poids et mesures",
+          "es": "Pesos y medidas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -2286,7 +2509,10 @@
         "site": "precious-stones",
         "url": "https://museumwithnofrontiers.github.io/precious-stones/#/",
         "item_url": "https://museumwithnofrontiers.github.io/precious-stones/#/item/4c67ed2f-ee8b-5b76-827e-611ac07238ea",
-        "name": "Precious Stones"
+        "name": "Precious Stones",
+        "names": {
+          "en": "Precious Stones"
+        }
       },
       {
         "id": "911715e0-bf81-5aa4-b8f0-ba3b59c392bd",
@@ -2297,7 +2523,13 @@
         "site": "weights-measures",
         "url": "https://museumwithnofrontiers.github.io/weights-measures/#/",
         "item_url": "https://museumwithnofrontiers.github.io/weights-measures/#/item/4c67ed2f-ee8b-5b76-827e-611ac07238ea",
-        "name": "Weights and measures"
+        "name": "Weights and measures",
+        "names": {
+          "ar": "أوزان و مقاييس",
+          "en": "Weights and measures",
+          "fr": "Poids et mesures",
+          "es": "Pesos y medidas"
+        }
       },
       {
         "id": "9c91beb2-7546-52ba-b5a0-4bcb9c406959",
@@ -2308,7 +2540,13 @@
         "site": "woodwork",
         "url": "https://museumwithnofrontiers.github.io/woodwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/woodwork/#/item/4c67ed2f-ee8b-5b76-827e-611ac07238ea",
-        "name": "Furniture and woodwork"
+        "name": "Furniture and woodwork",
+        "names": {
+          "ar": "أثاث و أعمال خشبية",
+          "en": "Furniture and woodwork",
+          "fr": "Meubles et boiseries",
+          "es": "Muebles y carpintería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -2392,7 +2630,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/83c3fe83-79b0-588d-a540-cb63c72ac1b4",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "911715e0-bf81-5aa4-b8f0-ba3b59c392bd",
@@ -2403,7 +2647,13 @@
         "site": "weights-measures",
         "url": "https://museumwithnofrontiers.github.io/weights-measures/#/",
         "item_url": "https://museumwithnofrontiers.github.io/weights-measures/#/item/83c3fe83-79b0-588d-a540-cb63c72ac1b4",
-        "name": "Weights and measures"
+        "name": "Weights and measures",
+        "names": {
+          "ar": "أوزان و مقاييس",
+          "en": "Weights and measures",
+          "fr": "Poids et mesures",
+          "es": "Pesos y medidas"
+        }
       }
     ],
     "exhibition_references": [
@@ -2508,7 +2758,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/4e0af093-1857-5b9b-90ef-f325bd3f29d4",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "911715e0-bf81-5aa4-b8f0-ba3b59c392bd",
@@ -2519,7 +2775,13 @@
         "site": "weights-measures",
         "url": "https://museumwithnofrontiers.github.io/weights-measures/#/",
         "item_url": "https://museumwithnofrontiers.github.io/weights-measures/#/item/4e0af093-1857-5b9b-90ef-f325bd3f29d4",
-        "name": "Weights and measures"
+        "name": "Weights and measures",
+        "names": {
+          "ar": "أوزان و مقاييس",
+          "en": "Weights and measures",
+          "fr": "Poids et mesures",
+          "es": "Pesos y medidas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -2590,36 +2852,6 @@
     "media": [],
     "related_items": [
       {
-        "id": "aab7756a-7fbc-5383-97de-198c2614e471",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:it:Mus01:24",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "كلتا الوزنتان الزجاجيتان من العصر الفاطمي في مصر.",
-          "en": "Both glass weights are from the Fatimid era in Egypt.",
-          "fr": "Jetons en verre d’époque fatimide, provenant d’Égypte.",
-          "it": "I gettoni in vetro provengono entrambi dall’Egitto e sono di epoca fatimide.",
-          "es": "Ambas pesas monetarias provienen de la era fatimí en Egipto."
-        },
-        "url": null
-      },
-      {
-        "id": "86ba73c0-7a63-5e24-ac7d-4ed99ca1aa85",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01:33",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "هذه الأوزان ربما أتت من مصر  وهي تحمل اسم الخليفة الفاطمي المنتصر.",
-          "en": "These weights probably also came from Egypt and they bear the name of the Fatimid caliph Al-Mustansir.",
-          "fr": "Les jetons comme le poids proviennent probablement d’Égypte, et portent le nom du calife fatimide al-Moustansir.",
-          "it": "I gettoni giordani provengono probabilmente dall’Egitto, come l’esemplare italiano, e recano il nome del califfo fatimide Al-Mustansir.",
-          "es": "Estas pesas monetarias probablemente provienen también de Egipto y portan el mismo nombre del califa fatimí Al-Mustansir."
-        },
-        "url": null
-      },
-      {
         "id": "4d56acb6-f968-5add-bfc8-034bceab6cd0",
         "type": "object",
         "backward_compatibility": "mwnf3:objects:ISL:uk:Mus04:18",
@@ -2648,6 +2880,36 @@
           "es": "Ambas pesas monetarias provienen de la era fatimí en Egipto."
         },
         "url": null
+      },
+      {
+        "id": "86ba73c0-7a63-5e24-ac7d-4ed99ca1aa85",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01:33",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "هذه الأوزان ربما أتت من مصر  وهي تحمل اسم الخليفة الفاطمي المنتصر.",
+          "en": "These weights probably also came from Egypt and they bear the name of the Fatimid caliph Al-Mustansir.",
+          "fr": "Les jetons comme le poids proviennent probablement d’Égypte, et portent le nom du calife fatimide al-Moustansir.",
+          "it": "I gettoni giordani provengono probabilmente dall’Egitto, come l’esemplare italiano, e recano il nome del califfo fatimide Al-Mustansir.",
+          "es": "Estas pesas monetarias probablemente provienen también de Egipto y portan el mismo nombre del califa fatimí Al-Mustansir."
+        },
+        "url": null
+      },
+      {
+        "id": "aab7756a-7fbc-5383-97de-198c2614e471",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:it:Mus01:24",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "كلتا الوزنتان الزجاجيتان من العصر الفاطمي في مصر.",
+          "en": "Both glass weights are from the Fatimid era in Egypt.",
+          "fr": "Jetons en verre d’époque fatimide, provenant d’Égypte.",
+          "it": "I gettoni in vetro provengono entrambi dall’Egitto e sono di epoca fatimide.",
+          "es": "Ambas pesas monetarias provienen de la era fatimí en Egipto."
+        },
+        "url": null
       }
     ],
     "gallery_references": [
@@ -2660,7 +2922,13 @@
         "site": "glass",
         "url": "https://museumwithnofrontiers.github.io/glass/#/",
         "item_url": "https://museumwithnofrontiers.github.io/glass/#/item/6a8ae693-2d75-5f78-8237-d88af864c11f",
-        "name": "Glass"
+        "name": "Glass",
+        "names": {
+          "ar": "زجاج",
+          "en": "Glass",
+          "fr": "Verre",
+          "es": "Vidrio"
+        }
       },
       {
         "id": "911715e0-bf81-5aa4-b8f0-ba3b59c392bd",
@@ -2671,7 +2939,13 @@
         "site": "weights-measures",
         "url": "https://museumwithnofrontiers.github.io/weights-measures/#/",
         "item_url": "https://museumwithnofrontiers.github.io/weights-measures/#/item/6a8ae693-2d75-5f78-8237-d88af864c11f",
-        "name": "Weights and measures"
+        "name": "Weights and measures",
+        "names": {
+          "ar": "أوزان و مقاييس",
+          "en": "Weights and measures",
+          "fr": "Poids et mesures",
+          "es": "Pesos y medidas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -2746,36 +3020,6 @@
     "media": [],
     "related_items": [
       {
-        "id": "6a8ae693-2d75-5f78-8237-d88af864c11f",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:it:Mus01:25",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "كلتا الوزنتان الزجاجيتان من العصر الفاطمي في مصر.",
-          "en": "Both glass weights are from the Fatimid era in Egypt.",
-          "fr": "Jetons en verre d’époque fatimide, de même provenance (Égypte).",
-          "it": "Gettoni in vetro di epoca fatimide, rapportabili l’uno all’altro per via della loro provenienza,l’Egitto.",
-          "es": "Ambas pesas monetarias provienen de la era fatimí en Egipto."
-        },
-        "url": null
-      },
-      {
-        "id": "86ba73c0-7a63-5e24-ac7d-4ed99ca1aa85",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01:33",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "هذه الأوزان ربما أتت من مصر  وهي تحمل اسم الخليفة الفاطمي المنتصر.",
-          "en": "These weights probably also came from Egypt and they bear the name of the Fatimid caliph Al-Mustansir.",
-          "fr": "Les jetons comme le poids proviennent probablement d’Égypte, et portent le nom du calife fatimide al-Moustansir.",
-          "it": "I gettoni giordani provengono probabilmente dall’Egitto, come l’esemplare italiano, e recano il nome del califfo fatimide Al-Mustansir.",
-          "es": "Estas pesas monetarias probablemente provienen también de Egipto y portan el mismo nombre del califa fatimí Al-Mustansir."
-        },
-        "url": null
-      },
-      {
         "id": "4d56acb6-f968-5add-bfc8-034bceab6cd0",
         "type": "object",
         "backward_compatibility": "mwnf3:objects:ISL:uk:Mus04:18",
@@ -2804,6 +3048,36 @@
           "es": "Ambas pesas monetarias provienen de la era fatimí en Egipto."
         },
         "url": null
+      },
+      {
+        "id": "86ba73c0-7a63-5e24-ac7d-4ed99ca1aa85",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01:33",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "هذه الأوزان ربما أتت من مصر  وهي تحمل اسم الخليفة الفاطمي المنتصر.",
+          "en": "These weights probably also came from Egypt and they bear the name of the Fatimid caliph Al-Mustansir.",
+          "fr": "Les jetons comme le poids proviennent probablement d’Égypte, et portent le nom du calife fatimide al-Moustansir.",
+          "it": "I gettoni giordani provengono probabilmente dall’Egitto, come l’esemplare italiano, e recano il nome del califfo fatimide Al-Mustansir.",
+          "es": "Estas pesas monetarias probablemente provienen también de Egipto y portan el mismo nombre del califa fatimí Al-Mustansir."
+        },
+        "url": null
+      },
+      {
+        "id": "6a8ae693-2d75-5f78-8237-d88af864c11f",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:it:Mus01:25",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "كلتا الوزنتان الزجاجيتان من العصر الفاطمي في مصر.",
+          "en": "Both glass weights are from the Fatimid era in Egypt.",
+          "fr": "Jetons en verre d’époque fatimide, de même provenance (Égypte).",
+          "it": "Gettoni in vetro di epoca fatimide, rapportabili l’uno all’altro per via della loro provenienza,l’Egitto.",
+          "es": "Ambas pesas monetarias provienen de la era fatimí en Egipto."
+        },
+        "url": null
       }
     ],
     "gallery_references": [
@@ -2816,7 +3090,13 @@
         "site": "glass",
         "url": "https://museumwithnofrontiers.github.io/glass/#/",
         "item_url": "https://museumwithnofrontiers.github.io/glass/#/item/aab7756a-7fbc-5383-97de-198c2614e471",
-        "name": "Glass"
+        "name": "Glass",
+        "names": {
+          "ar": "زجاج",
+          "en": "Glass",
+          "fr": "Verre",
+          "es": "Vidrio"
+        }
       },
       {
         "id": "911715e0-bf81-5aa4-b8f0-ba3b59c392bd",
@@ -2827,7 +3107,13 @@
         "site": "weights-measures",
         "url": "https://museumwithnofrontiers.github.io/weights-measures/#/",
         "item_url": "https://museumwithnofrontiers.github.io/weights-measures/#/item/aab7756a-7fbc-5383-97de-198c2614e471",
-        "name": "Weights and measures"
+        "name": "Weights and measures",
+        "names": {
+          "ar": "أوزان و مقاييس",
+          "en": "Weights and measures",
+          "fr": "Poids et mesures",
+          "es": "Pesos y medidas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -2838,7 +3124,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/aab7756a-7fbc-5383-97de-198c2614e471",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [
@@ -2951,7 +3243,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/0c6f934e-a89f-5201-8884-4f5cd43e4cba",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "911715e0-bf81-5aa4-b8f0-ba3b59c392bd",
@@ -2962,7 +3260,13 @@
         "site": "weights-measures",
         "url": "https://museumwithnofrontiers.github.io/weights-measures/#/",
         "item_url": "https://museumwithnofrontiers.github.io/weights-measures/#/item/0c6f934e-a89f-5201-8884-4f5cd43e4cba",
-        "name": "Weights and measures"
+        "name": "Weights and measures",
+        "names": {
+          "ar": "أوزان و مقاييس",
+          "en": "Weights and measures",
+          "fr": "Poids et mesures",
+          "es": "Pesos y medidas"
+        }
       }
     ],
     "exhibition_references": [
@@ -3069,7 +3373,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/bc013c86-0f26-5f80-ae32-0ad8f6ccb5e5",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "911715e0-bf81-5aa4-b8f0-ba3b59c392bd",
@@ -3080,7 +3390,13 @@
         "site": "weights-measures",
         "url": "https://museumwithnofrontiers.github.io/weights-measures/#/",
         "item_url": "https://museumwithnofrontiers.github.io/weights-measures/#/item/bc013c86-0f26-5f80-ae32-0ad8f6ccb5e5",
-        "name": "Weights and measures"
+        "name": "Weights and measures",
+        "names": {
+          "ar": "أوزان و مقاييس",
+          "en": "Weights and measures",
+          "fr": "Poids et mesures",
+          "es": "Pesos y medidas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -3091,7 +3407,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/bc013c86-0f26-5f80-ae32-0ad8f6ccb5e5",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [
@@ -3211,7 +3533,13 @@
         "site": "weights-measures",
         "url": "https://museumwithnofrontiers.github.io/weights-measures/#/",
         "item_url": "https://museumwithnofrontiers.github.io/weights-measures/#/item/08ca3301-2cfe-53a2-95e4-689994740410",
-        "name": "Weights and measures"
+        "name": "Weights and measures",
+        "names": {
+          "ar": "أوزان و مقاييس",
+          "en": "Weights and measures",
+          "fr": "Poids et mesures",
+          "es": "Pesos y medidas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -3276,28 +3604,6 @@
     "media": [],
     "related_items": [
       {
-        "id": "93203c86-42c5-54ef-86ab-b477e11842f8",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:eg:Mon01:22",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "استخدم التجار هذه الأوزان في الخانات.",
-          "en": "Merchant would have used weights in the caravanserai.",
-          "fr": "Les commerçants utilisaient des poids au caravansérail.",
-          "es": "Es posible que los comerciantes utilizaran pesas en el caravasar."
-        },
-        "names": {
-          "ar": "وكالة بازرعة.",
-          "en": "Wikala (*caravanserai*) of Bazar’a.",
-          "fr": "Wikala (caravansérail) de Bazar’a.",
-          "es": "Caravasar *(wikala)* de Bazara."
-        },
-        "country_id": "egy",
-        "image": "https://inventory.metanull.eu/pub/5a362e73-7821-50f5-8b10-ae71a6ee6783.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/93203c86-42c5-54ef-86ab-b477e11842f8"
-      },
-      {
         "id": "06a78daa-be7f-5db5-908f-e05f2ebfb0b5",
         "type": "monument",
         "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:12",
@@ -3318,93 +3624,6 @@
         "country_id": "jor",
         "image": "https://inventory.metanull.eu/pub/04359e8b-10e7-5697-a806-02fe62d2901b.jpg",
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/06a78daa-be7f-5db5-908f-e05f2ebfb0b5"
-      },
-      {
-        "id": "7708dbf7-ffa5-54f1-857f-9c7cdcd9258f",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:16",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "كانت تُستخدم الأوزان لقياس المنتجات داخل مصنع الصابون.",
-          "en": "Weights would have been used to weigh the products in the soap factory.",
-          "fr": "Des poids étaient utilisés pour peser les articles à la fabrique de savon.",
-          "es": "Es posible que se utilizaran las pesas para pesar productos en la jabonería."
-        },
-        "names": {
-          "ar": "مصبنة طوقان.",
-          "en": "Tuqan Soap Factory.",
-          "fr": "Manufacture de savon de la famille Touqan.",
-          "es": "Jabonería de la familia Tuqan."
-        },
-        "country_id": "pse",
-        "image": "https://inventory.metanull.eu/pub/1293a899-b14b-5706-ade0-29c48e6324ff.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/7708dbf7-ffa5-54f1-857f-9c7cdcd9258f"
-      },
-      {
-        "id": "571615de-6d27-5fda-8d4c-3d97eedc3cc2",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:tr:Mon01:28",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "استخدم التجار هذه الأوزان في البازار الكبير.",
-          "en": "Merchants would have used weights in the Grand Bazaar.",
-          "fr": "Les commerçants utilisaient des poids au Grand Bazar.",
-          "es": "Es posible que los comerciantes utilizaran pesas en el Gran Bazar."
-        },
-        "names": {
-          "ar": "البازار الكبير.",
-          "en": "Grand Bazaar",
-          "fr": "Grand Bazar.",
-          "es": "Gran Bazar.",
-          "tr": "Kapalıçarşı."
-        },
-        "country_id": "tur",
-        "image": "https://inventory.metanull.eu/pub/e5be2a24-fe97-5384-9ef6-761e71684a59.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/571615de-6d27-5fda-8d4c-3d97eedc3cc2"
-      },
-      {
-        "id": "aab7756a-7fbc-5383-97de-198c2614e471",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:it:Mus01:24",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "تشكيلة أخرى من الأوزان كانت تُستخدم لوزن المواد التجارية الصغيرة.",
-          "en": "Another example of a weight used to weigh small commercial items.",
-          "fr": "Autre exemple de poids utilisé pour peser de petits articles commerciaux.",
-          "es": "Otro ejemplo de una pesa utilizada para pesar pequeños artículos comerciales."
-        },
-        "url": null
-      },
-      {
-        "id": "6a8ae693-2d75-5f78-8237-d88af864c11f",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:it:Mus01:25",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "تشكيلة أخرى من الأوزان كانت تُستخدم لوزن المواد التجارية الصغيرة.",
-          "en": "Another example of a weight used to weigh small commercial items.",
-          "fr": "Autre exemple de poids utilisé pour peser de petits articles commerciaux.",
-          "es": "Otro ejemplo de una pesa utilizada para pesar pequeños artículos comerciales."
-        },
-        "url": null
-      },
-      {
-        "id": "86ba73c0-7a63-5e24-ac7d-4ed99ca1aa85",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01:33",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "تشكيلة أخرى من الأوزان كانت تُستخدم لوزن المواد التجارية الصغيرة.",
-          "en": "Another set of weights used to weight small commercial items.",
-          "fr": "Autre jeu de poids utilisés pour peser de petits articles commerciaux.",
-          "es": "Otro conjunto de pesas utilizadas para pesar pequeños artículos comerciales."
-        },
-        "url": null
       },
       {
         "id": "4d56acb6-f968-5add-bfc8-034bceab6cd0",
@@ -3433,6 +3652,115 @@
           "es": "Ambos eran utilizados para pesar pequeños artículos comerciales."
         },
         "url": null
+      },
+      {
+        "id": "86ba73c0-7a63-5e24-ac7d-4ed99ca1aa85",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01:33",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "تشكيلة أخرى من الأوزان كانت تُستخدم لوزن المواد التجارية الصغيرة.",
+          "en": "Another set of weights used to weight small commercial items.",
+          "fr": "Autre jeu de poids utilisés pour peser de petits articles commerciaux.",
+          "es": "Otro conjunto de pesas utilizadas para pesar pequeños artículos comerciales."
+        },
+        "url": null
+      },
+      {
+        "id": "571615de-6d27-5fda-8d4c-3d97eedc3cc2",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:tr:Mon01:28",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "استخدم التجار هذه الأوزان في البازار الكبير.",
+          "en": "Merchants would have used weights in the Grand Bazaar.",
+          "fr": "Les commerçants utilisaient des poids au Grand Bazar.",
+          "es": "Es posible que los comerciantes utilizaran pesas en el Gran Bazar."
+        },
+        "names": {
+          "ar": "البازار الكبير.",
+          "en": "Grand Bazaar",
+          "fr": "Grand Bazar.",
+          "es": "Gran Bazar.",
+          "tr": "Kapalıçarşı."
+        },
+        "country_id": "tur",
+        "image": "https://inventory.metanull.eu/pub/e5be2a24-fe97-5384-9ef6-761e71684a59.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/571615de-6d27-5fda-8d4c-3d97eedc3cc2"
+      },
+      {
+        "id": "6a8ae693-2d75-5f78-8237-d88af864c11f",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:it:Mus01:25",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "تشكيلة أخرى من الأوزان كانت تُستخدم لوزن المواد التجارية الصغيرة.",
+          "en": "Another example of a weight used to weigh small commercial items.",
+          "fr": "Autre exemple de poids utilisé pour peser de petits articles commerciaux.",
+          "es": "Otro ejemplo de una pesa utilizada para pesar pequeños artículos comerciales."
+        },
+        "url": null
+      },
+      {
+        "id": "aab7756a-7fbc-5383-97de-198c2614e471",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:it:Mus01:24",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "تشكيلة أخرى من الأوزان كانت تُستخدم لوزن المواد التجارية الصغيرة.",
+          "en": "Another example of a weight used to weigh small commercial items.",
+          "fr": "Autre exemple de poids utilisé pour peser de petits articles commerciaux.",
+          "es": "Otro ejemplo de una pesa utilizada para pesar pequeños artículos comerciales."
+        },
+        "url": null
+      },
+      {
+        "id": "7708dbf7-ffa5-54f1-857f-9c7cdcd9258f",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:16",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "كانت تُستخدم الأوزان لقياس المنتجات داخل مصنع الصابون.",
+          "en": "Weights would have been used to weigh the products in the soap factory.",
+          "fr": "Des poids étaient utilisés pour peser les articles à la fabrique de savon.",
+          "es": "Es posible que se utilizaran las pesas para pesar productos en la jabonería."
+        },
+        "names": {
+          "ar": "مصبنة طوقان.",
+          "en": "Tuqan Soap Factory.",
+          "fr": "Manufacture de savon de la famille Touqan.",
+          "es": "Jabonería de la familia Tuqan."
+        },
+        "country_id": "pse",
+        "image": "https://inventory.metanull.eu/pub/1293a899-b14b-5706-ade0-29c48e6324ff.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/7708dbf7-ffa5-54f1-857f-9c7cdcd9258f"
+      },
+      {
+        "id": "93203c86-42c5-54ef-86ab-b477e11842f8",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:eg:Mon01:22",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "استخدم التجار هذه الأوزان في الخانات.",
+          "en": "Merchant would have used weights in the caravanserai.",
+          "fr": "Les commerçants utilisaient des poids au caravansérail.",
+          "es": "Es posible que los comerciantes utilizaran pesas en el caravasar."
+        },
+        "names": {
+          "ar": "وكالة بازرعة.",
+          "en": "Wikala (*caravanserai*) of Bazar’a.",
+          "fr": "Wikala (caravansérail) de Bazar’a.",
+          "es": "Caravasar *(wikala)* de Bazara."
+        },
+        "country_id": "egy",
+        "image": "https://inventory.metanull.eu/pub/5a362e73-7821-50f5-8b10-ae71a6ee6783.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/93203c86-42c5-54ef-86ab-b477e11842f8"
       }
     ],
     "gallery_references": [
@@ -3445,7 +3773,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/e28848aa-7436-5518-abe8-0e71a1e0d924",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "911715e0-bf81-5aa4-b8f0-ba3b59c392bd",
@@ -3456,7 +3790,13 @@
         "site": "weights-measures",
         "url": "https://museumwithnofrontiers.github.io/weights-measures/#/",
         "item_url": "https://museumwithnofrontiers.github.io/weights-measures/#/item/e28848aa-7436-5518-abe8-0e71a1e0d924",
-        "name": "Weights and measures"
+        "name": "Weights and measures",
+        "names": {
+          "ar": "أوزان و مقاييس",
+          "en": "Weights and measures",
+          "fr": "Poids et mesures",
+          "es": "Pesos y medidas"
+        }
       },
       {
         "id": "f38a24de-240c-5463-b14d-e1a5f826b32d",
@@ -3467,7 +3807,13 @@
         "site": "archaeology",
         "url": "https://museumwithnofrontiers.github.io/archaeology/#/",
         "item_url": "https://museumwithnofrontiers.github.io/archaeology/#/item/e28848aa-7436-5518-abe8-0e71a1e0d924",
-        "name": "Archaeological Objects"
+        "name": "Archaeological Objects",
+        "names": {
+          "ar": "قطع أثرية",
+          "en": "Archaeological Objects",
+          "fr": "Objets archéologiques",
+          "es": "Objetos arqueológicos"
+        }
       }
     ],
     "exhibition_references": [

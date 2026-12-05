@@ -82,7 +82,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/541b09ae-62ac-5f8d-bf31-c3e32a645e1e",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -93,7 +99,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/541b09ae-62ac-5f8d-bf31-c3e32a645e1e",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [
@@ -205,6 +217,20 @@
     "media": [],
     "related_items": [
       {
+        "id": "5702c937-55b7-5f65-adc4-2d6ddc8a7f83",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:42",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "هذه القطع النقدية الصليبية صكت بعد نحو سبعين عاما من إصدار صلاح الدين للدينار.",
+          "en": "These Crusader coins were minted some 70 years after Saladin issued the dinar.",
+          "fr": "Ces pièces franques ont été frappées quelque soixante-dix ans après que Saladin eut émis le dinar.",
+          "es": "Estas monedas de Las Cruzadas fueron acuñadas alrededor de 70 años después de que Saladino expidiera el dinar."
+        },
+        "url": null
+      },
+      {
         "id": "6bbbcf07-40bd-5762-b33a-6bc832cfdf78",
         "type": "monument",
         "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:29",
@@ -239,20 +265,6 @@
           "es": "Este es un ejemplo del prototipo fatimí utilizado comúnmente en la región del levante Mediterráneo (Egipto, Palestina y Siria) durante Las Cruzadas."
         },
         "url": null
-      },
-      {
-        "id": "5702c937-55b7-5f65-adc4-2d6ddc8a7f83",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:42",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "هذه القطع النقدية الصليبية صكت بعد نحو سبعين عاما من إصدار صلاح الدين للدينار.",
-          "en": "These Crusader coins were minted some 70 years after Saladin issued the dinar.",
-          "fr": "Ces pièces franques ont été frappées quelque soixante-dix ans après que Saladin eut émis le dinar.",
-          "es": "Estas monedas de Las Cruzadas fueron acuñadas alrededor de 70 años después de que Saladino expidiera el dinar."
-        },
-        "url": null
       }
     ],
     "gallery_references": [
@@ -265,7 +277,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/d3cd72eb-4da3-52ee-8fe8-e450b2d00a90",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -276,7 +294,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/d3cd72eb-4da3-52ee-8fe8-e450b2d00a90",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [
@@ -398,26 +422,18 @@
     "media": [],
     "related_items": [
       {
-        "id": "23643565-2f67-5fbb-a44a-abd9cfd3771f",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:20",
+        "id": "d3cd72eb-4da3-52ee-8fe8-e450b2d00a90",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:43",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
+        "in_package": true,
         "justifications": {
-          "ar": "شهد الرحالة ابن جبير للمرور الآمن لقوافل التجارة للفرنجة و المسلمين حتى أثناء حصار صلاح الدين للكرك.",
-          "en": "The traveller Ibn Jubayr witnessed the unhindered safe-passage of Frankish and Muslim trade caravans, even while Saladin held Karak under siege.",
-          "fr": "Le voyageur Ibn Jubayr assista au passage, en toute tranquillité, des caravanes de commerce musulmanes et franques, alors même que Saladin tenait Karak en état de siège.",
-          "es": "El viajero Ibn Jubayr presenció la circulación segura sin obstáculos de caravanas comerciales francas y musulmanes, incluso cuando Saladino mantuvo Al Karak bajo asedio."
+          "ar": "هذه القطع النقدية مشابهة لقطع صلاح الدين ولكنها ضربت بعد ذلك بنحو سبعين عاما و القطع النقدية الصليبية الجديدة ضربت في عام 649/1251 و تتجنب ذكر الأسماء أو العبارات الإسلامية.",
+          "en": "Similar to Saladin’s coinage but minted some 70 years later, the new Crusader coins were struck in 649/1251 and avoid mention of Islamic names or phrases.",
+          "fr": "Semblable à la monnaie de Saladin mais frappée quelque 70 ans plus tard, les nouvelles pièces franques furent frappées en 649 H / 1251 J.-C. et évitent de mentionner des noms ou phrases islamiques.",
+          "es": "Parecidas a las monedas de Saladino, pero acuñadas alrededor de 70 años más tarde, las nuevas monedas de los cruzados fueron acuñadas en el 649/1251 y evitan mencionar nombres o frases islámicas."
         },
-        "names": {
-          "ar": "قلعة الكرك.",
-          "en": "Karak Castle.",
-          "fr": "Château de Karak.",
-          "es": "Castillo de Karak"
-        },
-        "country_id": "jor",
-        "image": "https://inventory.metanull.eu/pub/13bad7f2-f146-5e50-a727-819d5f5dc79c.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/23643565-2f67-5fbb-a44a-abd9cfd3771f"
+        "url": null
       },
       {
         "id": "e67f38ec-fa2d-5d97-b5a7-c6d7c6f6bd23",
@@ -442,26 +458,40 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e67f38ec-fa2d-5d97-b5a7-c6d7c6f6bd23"
       },
       {
-        "id": "84f6b107-47b2-5cd1-a520-3a4f89856221",
+        "id": "0ee82313-3b00-5065-9b57-8b032c634961",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_D:36",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "هذا مثال عن نمط أولي فاطمي الذي تعتمد عليه القطع النقدية الأيوبية.",
+          "en": "This is an example of the Fatimid prototype on which the Ayyubid coin is based.",
+          "fr": "Ceci est un exemple du prototype fatimide sur lequel la pièce ayyoubide est basée.",
+          "es": "Este es un ejemplo de un prototipo fatimí en el que se basa esta moneda ayubí."
+        },
+        "url": null
+      },
+      {
+        "id": "23643565-2f67-5fbb-a44a-abd9cfd3771f",
         "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:11",
+        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:20",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {
-          "ar": "نفس الحاكم الأيوبي الذي صك هذه القطعة النقدية أيضا رمم المسجد الأموي الكبير كما تذكِّر بذلك هذه اللوحة الرخامية.",
-          "en": "Saladin completed the refurbishment of the marble panelling in the Great Umayyad Mosque in Damascus a year after this dinar issue was minted.",
-          "fr": "Saladin acheva la remise à neuf du lambris de marbre dans la Grande Mosquée omeyyade de Damas un an après que ce dinar fut frappé.",
-          "es": "Saladino completó la remodelación del revestimiento de mármol de la Gran Mezquita Omeya de Damasco un año después de que se acuñara este dinar."
+          "ar": "شهد الرحالة ابن جبير للمرور الآمن لقوافل التجارة للفرنجة و المسلمين حتى أثناء حصار صلاح الدين للكرك.",
+          "en": "The traveller Ibn Jubayr witnessed the unhindered safe-passage of Frankish and Muslim trade caravans, even while Saladin held Karak under siege.",
+          "fr": "Le voyageur Ibn Jubayr assista au passage, en toute tranquillité, des caravanes de commerce musulmanes et franques, alors même que Saladin tenait Karak en état de siège.",
+          "es": "El viajero Ibn Jubayr presenció la circulación segura sin obstáculos de caravanas comerciales francas y musulmanes, incluso cuando Saladino mantuvo Al Karak bajo asedio."
         },
         "names": {
-          "ar": "الجامع الأموي.",
-          "en": "Umayyad Mosque",
-          "fr": "Mosquée omeyyade.",
-          "es": "Mezquita Omeya."
+          "ar": "قلعة الكرك.",
+          "en": "Karak Castle.",
+          "fr": "Château de Karak.",
+          "es": "Castillo de Karak"
         },
-        "country_id": "syr",
-        "image": "https://inventory.metanull.eu/pub/c5e8a9ee-39bb-5b61-b368-898365ffcec7.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/84f6b107-47b2-5cd1-a520-3a4f89856221"
+        "country_id": "jor",
+        "image": "https://inventory.metanull.eu/pub/13bad7f2-f146-5e50-a727-819d5f5dc79c.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/23643565-2f67-5fbb-a44a-abd9cfd3771f"
       },
       {
         "id": "2c533f45-08f6-5fae-8ad7-6634c0b3f6b0",
@@ -486,34 +516,6 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/2c533f45-08f6-5fae-8ad7-6634c0b3f6b0"
       },
       {
-        "id": "0ee82313-3b00-5065-9b57-8b032c634961",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_D:36",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "هذا مثال عن نمط أولي فاطمي الذي تعتمد عليه القطع النقدية الأيوبية.",
-          "en": "This is an example of the Fatimid prototype on which the Ayyubid coin is based.",
-          "fr": "Ceci est un exemple du prototype fatimide sur lequel la pièce ayyoubide est basée.",
-          "es": "Este es un ejemplo de un prototipo fatimí en el que se basa esta moneda ayubí."
-        },
-        "url": null
-      },
-      {
-        "id": "603d37ce-f178-5cd4-9e44-f5656d6bd87a",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:ma:Mus01_F:8",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "على خلاف القطع النقدية في شرق المتوسط فإن التصميم ذو الشكل المربع أدخل في الغرب خلال القرن السابع / الثالث عشر.",
-          "en": "Unlike the coins in the eastern Mediterranean, a square shaped design was introduced in the west during the 7th/13th century.",
-          "fr": "À la différence des pièces de monnaie de la Méditerranée orientale, un modèle de forme carrée fut introduit en Occident au cours du VIIe siècle H (XIIIe siècle J.-C.).",
-          "es": "A diferencia de las monedas en el Mediterráneo oriental, un diseño cuadrado se introdujo en el oeste durante los siglos VII/ XIII."
-        },
-        "url": null
-      },
-      {
         "id": "285a5515-b0ba-5597-a7d7-017f779ad7ca",
         "type": "object",
         "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:29",
@@ -536,18 +538,40 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/285a5515-b0ba-5597-a7d7-017f779ad7ca"
       },
       {
-        "id": "d3cd72eb-4da3-52ee-8fe8-e450b2d00a90",
+        "id": "603d37ce-f178-5cd4-9e44-f5656d6bd87a",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:43",
+        "backward_compatibility": "mwnf3:objects:ISL:ma:Mus01_F:8",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": true,
         "justifications": {
-          "ar": "هذه القطع النقدية مشابهة لقطع صلاح الدين ولكنها ضربت بعد ذلك بنحو سبعين عاما و القطع النقدية الصليبية الجديدة ضربت في عام 649/1251 و تتجنب ذكر الأسماء أو العبارات الإسلامية.",
-          "en": "Similar to Saladin’s coinage but minted some 70 years later, the new Crusader coins were struck in 649/1251 and avoid mention of Islamic names or phrases.",
-          "fr": "Semblable à la monnaie de Saladin mais frappée quelque 70 ans plus tard, les nouvelles pièces franques furent frappées en 649 H / 1251 J.-C. et évitent de mentionner des noms ou phrases islamiques.",
-          "es": "Parecidas a las monedas de Saladino, pero acuñadas alrededor de 70 años más tarde, las nuevas monedas de los cruzados fueron acuñadas en el 649/1251 y evitan mencionar nombres o frases islámicas."
+          "ar": "على خلاف القطع النقدية في شرق المتوسط فإن التصميم ذو الشكل المربع أدخل في الغرب خلال القرن السابع / الثالث عشر.",
+          "en": "Unlike the coins in the eastern Mediterranean, a square shaped design was introduced in the west during the 7th/13th century.",
+          "fr": "À la différence des pièces de monnaie de la Méditerranée orientale, un modèle de forme carrée fut introduit en Occident au cours du VIIe siècle H (XIIIe siècle J.-C.).",
+          "es": "A diferencia de las monedas en el Mediterráneo oriental, un diseño cuadrado se introdujo en el oeste durante los siglos VII/ XIII."
         },
         "url": null
+      },
+      {
+        "id": "84f6b107-47b2-5cd1-a520-3a4f89856221",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:11",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "نفس الحاكم الأيوبي الذي صك هذه القطعة النقدية أيضا رمم المسجد الأموي الكبير كما تذكِّر بذلك هذه اللوحة الرخامية.",
+          "en": "Saladin completed the refurbishment of the marble panelling in the Great Umayyad Mosque in Damascus a year after this dinar issue was minted.",
+          "fr": "Saladin acheva la remise à neuf du lambris de marbre dans la Grande Mosquée omeyyade de Damas un an après que ce dinar fut frappé.",
+          "es": "Saladino completó la remodelación del revestimiento de mármol de la Gran Mezquita Omeya de Damasco un año después de que se acuñara este dinar."
+        },
+        "names": {
+          "ar": "الجامع الأموي.",
+          "en": "Umayyad Mosque",
+          "fr": "Mosquée omeyyade.",
+          "es": "Mezquita Omeya."
+        },
+        "country_id": "syr",
+        "image": "https://inventory.metanull.eu/pub/c5e8a9ee-39bb-5b61-b368-898365ffcec7.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/84f6b107-47b2-5cd1-a520-3a4f89856221"
       }
     ],
     "gallery_references": [
@@ -560,7 +584,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/5702c937-55b7-5f65-adc4-2d6ddc8a7f83",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -571,7 +601,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/5702c937-55b7-5f65-adc4-2d6ddc8a7f83",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [
@@ -760,7 +796,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/d51234d9-acea-5958-8ec2-7b7f65e568cb",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -771,7 +813,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/d51234d9-acea-5958-8ec2-7b7f65e568cb",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [
@@ -978,7 +1026,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/feb05415-c114-5cb2-91ec-a718e42d10ce",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -989,7 +1043,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/feb05415-c114-5cb2-91ec-a718e42d10ce",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [
@@ -1110,6 +1170,28 @@
     "media": [],
     "related_items": [
       {
+        "id": "36a35ce8-0f8d-522b-8ff1-593fcf2e3c64",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:uk:Mus01:8",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "اسم نور الدين و المنطقة التي حكمها وهي الموصل كلاهما منقوشان على هذه القطعة الزجاجية التي تجعلها معاصرة  للفلس.",
+          "en": "Nur al-Din’s name and the region that he ruled, namely Mosul, are both inscribed on this glass fragment, making it contemporary to the fils.",
+          "fr": "Le nom de Nour al-Din et la région qu’il gouvernait, appelée Mossoul, sont tous deux inscrits sur ce fragment de verre, ce qui le rend contemporain du fils.",
+          "es": "El nombre de Nur al-Din y la región sobre la que gobernó, concretamente Mosul, están inscritos sobre este fragmento de vidrio, siendo así contemporáneo al felús."
+        },
+        "names": {
+          "ar": "أجزاء من دورق.",
+          "en": "Fragments of a flask.",
+          "fr": "Fragments de flacon.",
+          "es": "Fragmentos de frasco."
+        },
+        "country_id": "gbr",
+        "image": "https://inventory.metanull.eu/pub/69ea8851-5aef-5a08-9181-e98ead3838dd.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/36a35ce8-0f8d-522b-8ff1-593fcf2e3c64"
+      },
+      {
         "id": "10e14593-faff-5437-b999-efaa138e0262",
         "type": "monument",
         "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:13",
@@ -1164,28 +1246,6 @@
         "country_id": "syr",
         "image": "https://inventory.metanull.eu/pub/1a3a2231-d822-5d86-aabf-4bdd99efe3d5.jpg",
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/d018849b-366a-5081-8d07-48583374c2f8"
-      },
-      {
-        "id": "36a35ce8-0f8d-522b-8ff1-593fcf2e3c64",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:uk:Mus01:8",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "اسم نور الدين و المنطقة التي حكمها وهي الموصل كلاهما منقوشان على هذه القطعة الزجاجية التي تجعلها معاصرة  للفلس.",
-          "en": "Nur al-Din’s name and the region that he ruled, namely Mosul, are both inscribed on this glass fragment, making it contemporary to the fils.",
-          "fr": "Le nom de Nour al-Din et la région qu’il gouvernait, appelée Mossoul, sont tous deux inscrits sur ce fragment de verre, ce qui le rend contemporain du fils.",
-          "es": "El nombre de Nur al-Din y la región sobre la que gobernó, concretamente Mosul, están inscritos sobre este fragmento de vidrio, siendo así contemporáneo al felús."
-        },
-        "names": {
-          "ar": "أجزاء من دورق.",
-          "en": "Fragments of a flask.",
-          "fr": "Fragments de flacon.",
-          "es": "Fragmentos de frasco."
-        },
-        "country_id": "gbr",
-        "image": "https://inventory.metanull.eu/pub/69ea8851-5aef-5a08-9181-e98ead3838dd.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/36a35ce8-0f8d-522b-8ff1-593fcf2e3c64"
       }
     ],
     "gallery_references": [
@@ -1198,7 +1258,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/cfc7015e-ba7b-5103-9a4b-43fffe552d24",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -1209,7 +1275,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/cfc7015e-ba7b-5103-9a4b-43fffe552d24",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [
@@ -1337,7 +1409,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/ae4f06c1-8888-5c57-81c6-70d929b50897",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [
@@ -1434,7 +1512,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/6a34e64b-e996-5c58-9984-ac149359cb8c",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -1497,7 +1581,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/f8e91c25-98ab-5b7c-8cb2-16ce5beb2795",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -1560,7 +1650,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/585f44a9-1964-5231-b9ed-0ff3c0f07d5c",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -1623,7 +1719,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/48830cf5-a66b-5e0d-b2f1-e3106f154a03",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -1701,7 +1803,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/004ba9b7-31c0-504f-8fe8-703d886502ce",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -1765,7 +1873,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/884d9ccd-97ec-51c8-aec6-d384ad59224c",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "811a0bf9-c44b-5000-bc70-749a8f69ab02",
@@ -1776,7 +1890,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/884d9ccd-97ec-51c8-aec6-d384ad59224c",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       }
     ],
     "exhibition_references": [
@@ -1945,7 +2065,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/a239b65c-d3b2-56bb-9598-00de8e920231",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [
@@ -2041,7 +2167,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/22722c3a-12c3-54d0-9366-27dfa3fd737f",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -2102,7 +2234,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/b660b1ab-20b9-54c4-8225-fc35360b345d",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [
@@ -2212,7 +2350,13 @@
         "site": "textiles",
         "url": "https://museumwithnofrontiers.github.io/textiles/#/",
         "item_url": "https://museumwithnofrontiers.github.io/textiles/#/item/07cdf5ca-173b-58b3-98fd-a1ff89450b73",
-        "name": "Textiles"
+        "name": "Textiles",
+        "names": {
+          "ar": "أقمشة",
+          "en": "Textiles",
+          "fr": "Textiles",
+          "es": "Textiles"
+        }
       },
       {
         "id": "24616116-1d35-5080-afbf-90e072c4aea5",
@@ -2223,7 +2367,13 @@
         "site": "clothing",
         "url": "https://museumwithnofrontiers.github.io/clothing/#/",
         "item_url": "https://museumwithnofrontiers.github.io/clothing/#/item/07cdf5ca-173b-58b3-98fd-a1ff89450b73",
-        "name": "Clothing and Costume"
+        "name": "Clothing and Costume",
+        "names": {
+          "ar": "ملابس و أزياء",
+          "en": "Clothing and Costume",
+          "fr": "Vêtements et costumes",
+          "es": "Ropa y vestuario"
+        }
       },
       {
         "id": "80c45a07-c4a2-5ddb-acad-8a2515210c35",
@@ -2234,7 +2384,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/07cdf5ca-173b-58b3-98fd-a1ff89450b73",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "811a0bf9-c44b-5000-bc70-749a8f69ab02",
@@ -2245,7 +2401,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/07cdf5ca-173b-58b3-98fd-a1ff89450b73",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
@@ -2256,7 +2418,10 @@
         "site": "the-hijaz-railway",
         "url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/item/07cdf5ca-173b-58b3-98fd-a1ff89450b73",
-        "name": "The Hijaz Railway"
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       }
     ],
     "exhibition_references": [
@@ -2346,7 +2511,13 @@
         "site": "textiles",
         "url": "https://museumwithnofrontiers.github.io/textiles/#/",
         "item_url": "https://museumwithnofrontiers.github.io/textiles/#/item/8c4076d1-62c9-5729-a3d5-d8c91345437b",
-        "name": "Textiles"
+        "name": "Textiles",
+        "names": {
+          "ar": "أقمشة",
+          "en": "Textiles",
+          "fr": "Textiles",
+          "es": "Textiles"
+        }
       },
       {
         "id": "24616116-1d35-5080-afbf-90e072c4aea5",
@@ -2357,7 +2528,13 @@
         "site": "clothing",
         "url": "https://museumwithnofrontiers.github.io/clothing/#/",
         "item_url": "https://museumwithnofrontiers.github.io/clothing/#/item/8c4076d1-62c9-5729-a3d5-d8c91345437b",
-        "name": "Clothing and Costume"
+        "name": "Clothing and Costume",
+        "names": {
+          "ar": "ملابس و أزياء",
+          "en": "Clothing and Costume",
+          "fr": "Vêtements et costumes",
+          "es": "Ropa y vestuario"
+        }
       },
       {
         "id": "38175ebd-bd2d-5a5f-896d-b9e98d0b6af2",
@@ -2368,7 +2545,13 @@
         "site": "jewellery",
         "url": "https://museumwithnofrontiers.github.io/jewellery/#/",
         "item_url": "https://museumwithnofrontiers.github.io/jewellery/#/item/8c4076d1-62c9-5729-a3d5-d8c91345437b",
-        "name": "Jewellery"
+        "name": "Jewellery",
+        "names": {
+          "ar": "مجوهرات",
+          "en": "Jewellery",
+          "fr": "Bijoux",
+          "es": "Joyería"
+        }
       },
       {
         "id": "80c45a07-c4a2-5ddb-acad-8a2515210c35",
@@ -2379,7 +2562,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/8c4076d1-62c9-5729-a3d5-d8c91345437b",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
@@ -2390,7 +2579,10 @@
         "site": "the-hijaz-railway",
         "url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/item/8c4076d1-62c9-5729-a3d5-d8c91345437b",
-        "name": "The Hijaz Railway"
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       }
     ],
     "exhibition_references": [
@@ -2503,142 +2695,9 @@
     "media": [],
     "related_items": [
       {
-        "id": "dba5d352-7562-5547-8859-795834833d9c",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:eg:Mon01:17",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تمّ تداول تلك العملات من قِبل التجار داخل الخانات.",
-          "en": "Coins would have been used by merchants in the caravanserai.",
-          "fr": "Ces pièces devaient être utilisées par les commerçants au caravansérail.",
-          "es": "Las monedas habrían sido utilizadas por los comerciantes del caravasar."
-        },
-        "names": {
-          "ar": "وكالة الغوري.",
-          "en": "Wikala (*caravanserai*) of al-Ghuri.",
-          "fr": "Wikala (caravansérail) du sultan al-Ghuri.",
-          "es": "Caravasar *(wikala)* de al-Guri."
-        },
-        "country_id": "egy",
-        "image": "https://inventory.metanull.eu/pub/f2f7469f-07b2-5440-afed-331846fd6c44.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/dba5d352-7562-5547-8859-795834833d9c"
-      },
-      {
-        "id": "41e129a3-beb8-5d49-b285-77e893004f1e",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:14",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تمّ سك هذه العملة بالمدينة ذاتها خلال الفترة الأموية.",
-          "en": "The coin was minted in the city itself in the Umayyad period.",
-          "fr": "La pièce fut frappée dans la ville elle-même pendant la période omeyyade.",
-          "es": "La moneda se acuñó en la misma ciudad en el periodo omeya."
-        },
-        "names": {
-          "ar": "جرش.",
-          "en": "Jarash (Gerasa).",
-          "fr": "Jérach (Gerasa).",
-          "es": "Yerash"
-        },
-        "country_id": "jor",
-        "image": "https://inventory.metanull.eu/pub/63165ebf-7295-580d-ae3c-551236a7fe09.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/41e129a3-beb8-5d49-b285-77e893004f1e"
-      },
-      {
-        "id": "bea26544-aced-52fd-b07c-079721229f74",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:6",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تمّ تداول تلك العملات من قِبل التجار داخل الأسواق الخاصة بالقطن.",
-          "en": "Coins would have been used by merchants in the Cotton Market.",
-          "fr": "Ces pièces devaient être utilisées par les commerçants au souk du Coton.",
-          "es": "Las monedas habrían sido utilizadas por los comerciantes del Mercado del Algodón."
-        },
-        "names": {
-          "ar": "سوق القطانين.",
-          "en": "Suq al-Qattanin (Market of the Cotton Merchants).",
-          "fr": "Souk al-Qattanine (marché des marchands de coton).",
-          "es": "Zoco al-Qattanin (de los comerciantes de algodón)."
-        },
-        "country_id": "pse",
-        "image": "https://inventory.metanull.eu/pub/509abefb-e640-5b0d-87a1-2a72ddfbb2fb.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/bea26544-aced-52fd-b07c-079721229f74"
-      },
-      {
-        "id": "4410695e-1450-5263-a481-fa1c0e2e7a22",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:20",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تمّ تداول تلك العملات من قِبل التجار داخل الحانات.",
-          "en": "Coins would have been used by merchants in the inn.",
-          "fr": "Ces pièces devaient être utilisées par les commerçants à l’auberge.",
-          "es": "Las monedas habrían sido utilizadas por los comerciantes en las posadas."
-        },
-        "names": {
-          "ar": "خان الحرير.",
-          "en": "Khan al-Harir",
-          "fr": "Khan al-Harir.",
-          "es": "*Jan* al-Harir."
-        },
-        "country_id": "syr",
-        "image": "https://inventory.metanull.eu/pub/17d77b7a-247c-5f05-ba62-11ca9df542c4.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4410695e-1450-5263-a481-fa1c0e2e7a22"
-      },
-      {
-        "id": "4ae2cfc2-4c0d-52a7-89bc-b2b14db2655e",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:tn:Mon01:29",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تمّ تداول تلك العملات من قِبل التجار داخل السوق.",
-          "en": "Coins would have been used by merchants in the Suq.",
-          "fr": "Ces pièces devaient être utilisées par les commerçants au souk.",
-          "es": "Las monedas habrían sido utilizadas por los comerciantes del zoco."
-        },
-        "names": {
-          "ar": "سوق الشاشيّة.",
-          "en": "Suq of the Chechias (the fez market).",
-          "fr": "Souk des Chéchias (le marché des bonnets en laine).",
-          "es": "Zoco de los Bonetes (Suq Shashiya)."
-        },
-        "country_id": "tun",
-        "image": "https://inventory.metanull.eu/pub/09cd815d-bc8a-551e-ba43-a2e745717a03.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4ae2cfc2-4c0d-52a7-89bc-b2b14db2655e"
-      },
-      {
-        "id": "571615de-6d27-5fda-8d4c-3d97eedc3cc2",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:tr:Mon01:28",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تمّ تداول تلك العملات من قِبل التجار داخل البازار الكبير.",
-          "en": "Coins would have been used by merchants in the Grand Bazaar.",
-          "fr": "Des pièces devaient être utilisées par les commerçants au Grand Bazar.",
-          "es": "Las monedas habrían sido utilizadas por los comerciantes de Gran Bazar."
-        },
-        "names": {
-          "ar": "البازار الكبير.",
-          "en": "Grand Bazaar",
-          "fr": "Grand Bazar.",
-          "es": "Gran Bazar.",
-          "tr": "Kapalıçarşı."
-        },
-        "country_id": "tur",
-        "image": "https://inventory.metanull.eu/pub/e5be2a24-fe97-5384-9ef6-761e71684a59.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/571615de-6d27-5fda-8d4c-3d97eedc3cc2"
-      },
-      {
-        "id": "c05416d9-806c-5e25-8cf9-7445bc244f42",
+        "id": "5702c937-55b7-5f65-adc4-2d6ddc8a7f83",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:27",
+        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:42",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": true,
         "justifications": {
@@ -2646,20 +2705,6 @@
           "en": "A pure Islamic coin with the formula of faith and Arabic text.",
           "fr": "Pièce intégralement islamique avec la profession de foi et une légende en arabe.",
           "es": "Una moneda islámica intacta, con la fórmula de la fe y texto árabe."
-        },
-        "url": null
-      },
-      {
-        "id": "a0dd981d-e256-57f4-ba5c-7f37591cb8b5",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:it:Mus01:26",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "عملة إسلامية خالصة وأموية حيث تمّ إعادة تشكيلها بصيغة دينية.",
-          "en": "Another Umayyad pure Islamic, post-reform coin with the formula of faith.",
-          "fr": "Autre pièce omeyyade intégralement islamique postérieure à la réforme, avec la profession de foi.",
-          "es": "Otra moneda islámica omeya intacta de la post-reforma con la fórmula de la fe."
         },
         "url": null
       },
@@ -2678,9 +2723,9 @@
         "url": null
       },
       {
-        "id": "5702c937-55b7-5f65-adc4-2d6ddc8a7f83",
+        "id": "c05416d9-806c-5e25-8cf9-7445bc244f42",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:42",
+        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:27",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": true,
         "justifications": {
@@ -2706,6 +2751,20 @@
         "url": null
       },
       {
+        "id": "a0dd981d-e256-57f4-ba5c-7f37591cb8b5",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:it:Mus01:26",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "عملة إسلامية خالصة وأموية حيث تمّ إعادة تشكيلها بصيغة دينية.",
+          "en": "Another Umayyad pure Islamic, post-reform coin with the formula of faith.",
+          "fr": "Autre pièce omeyyade intégralement islamique postérieure à la réforme, avec la profession de foi.",
+          "es": "Otra moneda islámica omeya intacta de la post-reforma con la fórmula de la fe."
+        },
+        "url": null
+      },
+      {
         "id": "423ba8e5-2a5f-5713-a133-86900cda8eda",
         "type": "object",
         "backward_compatibility": "mwnf3:objects:ISL:uk:Mus01:1",
@@ -2718,6 +2777,139 @@
           "es": "Otra moneda islámica omeya intacta de la post-reforma con la fórmula de la fe."
         },
         "url": null
+      },
+      {
+        "id": "571615de-6d27-5fda-8d4c-3d97eedc3cc2",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:tr:Mon01:28",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "تمّ تداول تلك العملات من قِبل التجار داخل البازار الكبير.",
+          "en": "Coins would have been used by merchants in the Grand Bazaar.",
+          "fr": "Des pièces devaient être utilisées par les commerçants au Grand Bazar.",
+          "es": "Las monedas habrían sido utilizadas por los comerciantes de Gran Bazar."
+        },
+        "names": {
+          "ar": "البازار الكبير.",
+          "en": "Grand Bazaar",
+          "fr": "Grand Bazar.",
+          "es": "Gran Bazar.",
+          "tr": "Kapalıçarşı."
+        },
+        "country_id": "tur",
+        "image": "https://inventory.metanull.eu/pub/e5be2a24-fe97-5384-9ef6-761e71684a59.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/571615de-6d27-5fda-8d4c-3d97eedc3cc2"
+      },
+      {
+        "id": "41e129a3-beb8-5d49-b285-77e893004f1e",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:14",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "تمّ سك هذه العملة بالمدينة ذاتها خلال الفترة الأموية.",
+          "en": "The coin was minted in the city itself in the Umayyad period.",
+          "fr": "La pièce fut frappée dans la ville elle-même pendant la période omeyyade.",
+          "es": "La moneda se acuñó en la misma ciudad en el periodo omeya."
+        },
+        "names": {
+          "ar": "جرش.",
+          "en": "Jarash (Gerasa).",
+          "fr": "Jérach (Gerasa).",
+          "es": "Yerash"
+        },
+        "country_id": "jor",
+        "image": "https://inventory.metanull.eu/pub/63165ebf-7295-580d-ae3c-551236a7fe09.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/41e129a3-beb8-5d49-b285-77e893004f1e"
+      },
+      {
+        "id": "4410695e-1450-5263-a481-fa1c0e2e7a22",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:20",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "تمّ تداول تلك العملات من قِبل التجار داخل الحانات.",
+          "en": "Coins would have been used by merchants in the inn.",
+          "fr": "Ces pièces devaient être utilisées par les commerçants à l’auberge.",
+          "es": "Las monedas habrían sido utilizadas por los comerciantes en las posadas."
+        },
+        "names": {
+          "ar": "خان الحرير.",
+          "en": "Khan al-Harir",
+          "fr": "Khan al-Harir.",
+          "es": "*Jan* al-Harir."
+        },
+        "country_id": "syr",
+        "image": "https://inventory.metanull.eu/pub/17d77b7a-247c-5f05-ba62-11ca9df542c4.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4410695e-1450-5263-a481-fa1c0e2e7a22"
+      },
+      {
+        "id": "bea26544-aced-52fd-b07c-079721229f74",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:6",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "تمّ تداول تلك العملات من قِبل التجار داخل الأسواق الخاصة بالقطن.",
+          "en": "Coins would have been used by merchants in the Cotton Market.",
+          "fr": "Ces pièces devaient être utilisées par les commerçants au souk du Coton.",
+          "es": "Las monedas habrían sido utilizadas por los comerciantes del Mercado del Algodón."
+        },
+        "names": {
+          "ar": "سوق القطانين.",
+          "en": "Suq al-Qattanin (Market of the Cotton Merchants).",
+          "fr": "Souk al-Qattanine (marché des marchands de coton).",
+          "es": "Zoco al-Qattanin (de los comerciantes de algodón)."
+        },
+        "country_id": "pse",
+        "image": "https://inventory.metanull.eu/pub/509abefb-e640-5b0d-87a1-2a72ddfbb2fb.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/bea26544-aced-52fd-b07c-079721229f74"
+      },
+      {
+        "id": "4ae2cfc2-4c0d-52a7-89bc-b2b14db2655e",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:tn:Mon01:29",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "تمّ تداول تلك العملات من قِبل التجار داخل السوق.",
+          "en": "Coins would have been used by merchants in the Suq.",
+          "fr": "Ces pièces devaient être utilisées par les commerçants au souk.",
+          "es": "Las monedas habrían sido utilizadas por los comerciantes del zoco."
+        },
+        "names": {
+          "ar": "سوق الشاشيّة.",
+          "en": "Suq of the Chechias (the fez market).",
+          "fr": "Souk des Chéchias (le marché des bonnets en laine).",
+          "es": "Zoco de los Bonetes (Suq Shashiya)."
+        },
+        "country_id": "tun",
+        "image": "https://inventory.metanull.eu/pub/09cd815d-bc8a-551e-ba43-a2e745717a03.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4ae2cfc2-4c0d-52a7-89bc-b2b14db2655e"
+      },
+      {
+        "id": "dba5d352-7562-5547-8859-795834833d9c",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:eg:Mon01:17",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "تمّ تداول تلك العملات من قِبل التجار داخل الخانات.",
+          "en": "Coins would have been used by merchants in the caravanserai.",
+          "fr": "Ces pièces devaient être utilisées par les commerçants au caravansérail.",
+          "es": "Las monedas habrían sido utilizadas por los comerciantes del caravasar."
+        },
+        "names": {
+          "ar": "وكالة الغوري.",
+          "en": "Wikala (*caravanserai*) of al-Ghuri.",
+          "fr": "Wikala (caravansérail) du sultan al-Ghuri.",
+          "es": "Caravasar *(wikala)* de al-Guri."
+        },
+        "country_id": "egy",
+        "image": "https://inventory.metanull.eu/pub/f2f7469f-07b2-5440-afed-331846fd6c44.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/dba5d352-7562-5547-8859-795834833d9c"
       }
     ],
     "gallery_references": [
@@ -2730,7 +2922,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/69654e77-fcb8-5e56-8ab2-fb9b8b39f35b",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -2741,7 +2939,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/69654e77-fcb8-5e56-8ab2-fb9b8b39f35b",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [
@@ -2864,7 +3068,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/18fd68f6-0db6-5ad7-aa02-07fc4aa8572e",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [
@@ -2974,7 +3184,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/c390c585-bede-5ad5-9758-01796227dd08",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -3037,7 +3253,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/4620f58e-dafe-517f-be48-e848bac5e3df",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [
@@ -3162,7 +3384,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/aa04bc34-9daa-524a-9cce-bae6330652c8",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -3173,7 +3401,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/aa04bc34-9daa-524a-9cce-bae6330652c8",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -3253,7 +3487,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/2289c6e4-0334-5118-bc50-d1bec36ed791",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
@@ -3264,7 +3504,10 @@
         "site": "the-hijaz-railway",
         "url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/item/2289c6e4-0334-5118-bc50-d1bec36ed791",
-        "name": "The Hijaz Railway"
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       }
     ],
     "exhibition_references": [
@@ -3390,7 +3633,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/a1c3a6cb-5c96-54dc-bcd3-570ffc9d4e35",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -3401,7 +3650,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/a1c3a6cb-5c96-54dc-bcd3-570ffc9d4e35",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -3486,7 +3741,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/879c6b5d-7835-5885-8c9b-1e2618fa25ae",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -3572,18 +3833,18 @@
     "media": [],
     "related_items": [
       {
-        "id": "4a8d9ff0-728a-5330-bca2-3801640f6f98",
+        "id": "49f2b6a3-b42a-59a2-b31f-cd0aa20c6df8",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:28",
+        "backward_compatibility": "mwnf3:objects:ISL:tn:Mus01:26",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": true,
         "justifications": {},
         "url": null
       },
       {
-        "id": "49f2b6a3-b42a-59a2-b31f-cd0aa20c6df8",
+        "id": "4a8d9ff0-728a-5330-bca2-3801640f6f98",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:tn:Mus01:26",
+        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:28",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": true,
         "justifications": {},
@@ -3600,7 +3861,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/c05416d9-806c-5e25-8cf9-7445bc244f42",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -3611,7 +3878,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/c05416d9-806c-5e25-8cf9-7445bc244f42",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [
@@ -3748,26 +4021,18 @@
     "media": [],
     "related_items": [
       {
-        "id": "32f51c73-db81-5e08-a00e-f89af413a9e1",
+        "id": "541b09ae-62ac-5f8d-bf31-c3e32a645e1e",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:11",
+        "backward_compatibility": "mwnf3:objects:ISL:ma:Mus01_F:1",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
+        "in_package": true,
         "justifications": {
-          "ar": "تستخدم هذه الأوزان الزجاجية لوزن الدينار.",
-          "en": "These glass weights were used to weigh the *dinars*.",
-          "fr": "Ces poids en verre étaient utilisés pour peser les dinars.",
-          "es": "Estos ponderales de vidrio se utilizaron para pesar *dinares*."
+          "ar": "عملة ذهبية أخرى بنقوش مشابهة لكن من فترة مختلفة",
+          "en": "Another gold coin with a similar use of inscription but from a different period.",
+          "fr": "Ces pièces de monnaie son apparentées par les inscriptions et le minerai. Elles datent de différentes périodes.",
+          "es": "Otra moneda de oro con un uso similar en la inscripción, pero de un periodo distinto."
         },
-        "names": {
-          "ar": "صنجة.",
-          "en": "Monetary weight (*sandja*).",
-          "fr": "Dénéral (sandja).",
-          "es": "Ponderal *(sanya)*."
-        },
-        "country_id": "dza",
-        "image": "https://inventory.metanull.eu/pub/917bbe84-5280-5e47-addf-bc7ea8e4fee0.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/32f51c73-db81-5e08-a00e-f89af413a9e1"
+        "url": null
       },
       {
         "id": "4a8d9ff0-728a-5330-bca2-3801640f6f98",
@@ -3812,18 +4077,26 @@
         "url": null
       },
       {
-        "id": "541b09ae-62ac-5f8d-bf31-c3e32a645e1e",
+        "id": "32f51c73-db81-5e08-a00e-f89af413a9e1",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:ma:Mus01_F:1",
+        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:11",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
+        "in_package": false,
         "justifications": {
-          "ar": "عملة ذهبية أخرى بنقوش مشابهة لكن من فترة مختلفة",
-          "en": "Another gold coin with a similar use of inscription but from a different period.",
-          "fr": "Ces pièces de monnaie son apparentées par les inscriptions et le minerai. Elles datent de différentes périodes.",
-          "es": "Otra moneda de oro con un uso similar en la inscripción, pero de un periodo distinto."
+          "ar": "تستخدم هذه الأوزان الزجاجية لوزن الدينار.",
+          "en": "These glass weights were used to weigh the *dinars*.",
+          "fr": "Ces poids en verre étaient utilisés pour peser les dinars.",
+          "es": "Estos ponderales de vidrio se utilizaron para pesar *dinares*."
         },
-        "url": null
+        "names": {
+          "ar": "صنجة.",
+          "en": "Monetary weight (*sandja*).",
+          "fr": "Dénéral (sandja).",
+          "es": "Ponderal *(sanya)*."
+        },
+        "country_id": "dza",
+        "image": "https://inventory.metanull.eu/pub/917bbe84-5280-5e47-addf-bc7ea8e4fee0.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/32f51c73-db81-5e08-a00e-f89af413a9e1"
       }
     ],
     "gallery_references": [
@@ -3836,7 +4109,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/df86393e-c508-5ae4-9acc-14d37c1a879f",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -3847,7 +4126,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/df86393e-c508-5ae4-9acc-14d37c1a879f",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
         "id": "e7ab71b7-4e32-5d7e-88bc-6dbffbaa4bb2",
@@ -3858,7 +4143,10 @@
         "site": "the-table-is-set",
         "url": "https://museumwithnofrontiers.github.io/the-table-is-set/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-table-is-set/#/item/df86393e-c508-5ae4-9acc-14d37c1a879f",
-        "name": "The Table Is Set"
+        "name": "The Table Is Set",
+        "names": {
+          "en": "The Table Is Set"
+        }
       }
     ],
     "exhibition_references": [
@@ -4025,7 +4313,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/49f2b6a3-b42a-59a2-b31f-cd0aa20c6df8",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -4036,7 +4330,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/49f2b6a3-b42a-59a2-b31f-cd0aa20c6df8",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [
@@ -4187,7 +4487,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/4a8d9ff0-728a-5330-bca2-3801640f6f98",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -4198,7 +4504,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/4a8d9ff0-728a-5330-bca2-3801640f6f98",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [
@@ -4398,7 +4710,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/5956a116-f2da-52fd-9a46-aa5a243e3598",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -4409,7 +4727,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/5956a116-f2da-52fd-9a46-aa5a243e3598",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [
@@ -4548,7 +4872,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/a0dd981d-e256-57f4-ba5c-7f37591cb8b5",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -4559,7 +4889,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/a0dd981d-e256-57f4-ba5c-7f37591cb8b5",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
         "id": "e7ab71b7-4e32-5d7e-88bc-6dbffbaa4bb2",
@@ -4570,7 +4906,10 @@
         "site": "the-table-is-set",
         "url": "https://museumwithnofrontiers.github.io/the-table-is-set/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-table-is-set/#/item/a0dd981d-e256-57f4-ba5c-7f37591cb8b5",
-        "name": "The Table Is Set"
+        "name": "The Table Is Set",
+        "names": {
+          "en": "The Table Is Set"
+        }
       }
     ],
     "exhibition_references": [
@@ -4703,117 +5042,6 @@
     "media": [],
     "related_items": [
       {
-        "id": "93203c86-42c5-54ef-86ab-b477e11842f8",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:eg:Mon01:22",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تمّ تداول العملات المعدنية من قِبل التجار داخل الوكالة.",
-          "en": "Coins would have been used by merchants in the *wikala*.",
-          "fr": "Les marchands utilisaient des pièces de monnaie à la *wikala*.",
-          "es": "Es posible que las monedas hayan sido utilizadas en el caravasar."
-        },
-        "names": {
-          "ar": "وكالة بازرعة.",
-          "en": "Wikala (*caravanserai*) of Bazar’a.",
-          "fr": "Wikala (caravansérail) de Bazar’a.",
-          "es": "Caravasar *(wikala)* de Bazara."
-        },
-        "country_id": "egy",
-        "image": "https://inventory.metanull.eu/pub/5a362e73-7821-50f5-8b10-ae71a6ee6783.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/93203c86-42c5-54ef-86ab-b477e11842f8"
-      },
-      {
-        "id": "bea26544-aced-52fd-b07c-079721229f74",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:6",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تمّ تداول العملات المعدنية من قِبل التجار داخل أسواق القطن.",
-          "en": "Coins would have been used by merchants in the Cotton Market.",
-          "fr": "Les marchands utilisaient des pièces de monnaie au marché du Coton.",
-          "es": "Es posible que las monedas hayan sido utilizadas por los comerciantes en el Mercado del Algodón."
-        },
-        "names": {
-          "ar": "سوق القطانين.",
-          "en": "Suq al-Qattanin (Market of the Cotton Merchants).",
-          "fr": "Souk al-Qattanine (marché des marchands de coton).",
-          "es": "Zoco al-Qattanin (de los comerciantes de algodón)."
-        },
-        "country_id": "pse",
-        "image": "https://inventory.metanull.eu/pub/509abefb-e640-5b0d-87a1-2a72ddfbb2fb.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/bea26544-aced-52fd-b07c-079721229f74"
-      },
-      {
-        "id": "4410695e-1450-5263-a481-fa1c0e2e7a22",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:20",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تمّ تداول العملات المعدنية من قِبل التجار داخل الحانات.",
-          "en": "Coins would have been used by people in the inn.",
-          "fr": "Les gens utilisaient des pièces de monnaie à l’auberge.",
-          "es": "Es posible que las monedas hayan sido utilizadas en la posada."
-        },
-        "names": {
-          "ar": "خان الحرير.",
-          "en": "Khan al-Harir",
-          "fr": "Khan al-Harir.",
-          "es": "*Jan* al-Harir."
-        },
-        "country_id": "syr",
-        "image": "https://inventory.metanull.eu/pub/17d77b7a-247c-5f05-ba62-11ca9df542c4.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4410695e-1450-5263-a481-fa1c0e2e7a22"
-      },
-      {
-        "id": "4ae2cfc2-4c0d-52a7-89bc-b2b14db2655e",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:tn:Mon01:29",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تمّ تداول العملات المعدنية من قِبل التجار داخل السوق.",
-          "en": "Coins would have been used by merchants in the Suq.",
-          "fr": "Les marchands utilisaient des pièces de monnaie au souk.",
-          "es": "Es posible que las monedas hayan sido utilizadas en el zoco."
-        },
-        "names": {
-          "ar": "سوق الشاشيّة.",
-          "en": "Suq of the Chechias (the fez market).",
-          "fr": "Souk des Chéchias (le marché des bonnets en laine).",
-          "es": "Zoco de los Bonetes (Suq Shashiya)."
-        },
-        "country_id": "tun",
-        "image": "https://inventory.metanull.eu/pub/09cd815d-bc8a-551e-ba43-a2e745717a03.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4ae2cfc2-4c0d-52a7-89bc-b2b14db2655e"
-      },
-      {
-        "id": "571615de-6d27-5fda-8d4c-3d97eedc3cc2",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:tr:Mon01:28",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تمّ تداول العملات المعدنية من قِبل التجار داخل البازار الكبير.",
-          "en": "Coins would have been used by merchants in the Grand Bazaar.",
-          "fr": "Les marchands utilisaient des pièces de monnaie au Grand Bazar.",
-          "es": "Es posible que las monedas hayan sido utilizadas en El Gran Bazar."
-        },
-        "names": {
-          "ar": "البازار الكبير.",
-          "en": "Grand Bazaar",
-          "fr": "Grand Bazar.",
-          "es": "Gran Bazar.",
-          "tr": "Kapalıçarşı."
-        },
-        "country_id": "tur",
-        "image": "https://inventory.metanull.eu/pub/e5be2a24-fe97-5384-9ef6-761e71684a59.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/571615de-6d27-5fda-8d4c-3d97eedc3cc2"
-      },
-      {
         "id": "541b09ae-62ac-5f8d-bf31-c3e32a645e1e",
         "type": "object",
         "backward_compatibility": "mwnf3:objects:ISL:ma:Mus01_F:1",
@@ -4854,6 +5082,117 @@
           "es": "La moneda representa una figura humana además de una inscripción árabe."
         },
         "url": null
+      },
+      {
+        "id": "571615de-6d27-5fda-8d4c-3d97eedc3cc2",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:tr:Mon01:28",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "تمّ تداول العملات المعدنية من قِبل التجار داخل البازار الكبير.",
+          "en": "Coins would have been used by merchants in the Grand Bazaar.",
+          "fr": "Les marchands utilisaient des pièces de monnaie au Grand Bazar.",
+          "es": "Es posible que las monedas hayan sido utilizadas en El Gran Bazar."
+        },
+        "names": {
+          "ar": "البازار الكبير.",
+          "en": "Grand Bazaar",
+          "fr": "Grand Bazar.",
+          "es": "Gran Bazar.",
+          "tr": "Kapalıçarşı."
+        },
+        "country_id": "tur",
+        "image": "https://inventory.metanull.eu/pub/e5be2a24-fe97-5384-9ef6-761e71684a59.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/571615de-6d27-5fda-8d4c-3d97eedc3cc2"
+      },
+      {
+        "id": "4410695e-1450-5263-a481-fa1c0e2e7a22",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:20",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "تمّ تداول العملات المعدنية من قِبل التجار داخل الحانات.",
+          "en": "Coins would have been used by people in the inn.",
+          "fr": "Les gens utilisaient des pièces de monnaie à l’auberge.",
+          "es": "Es posible que las monedas hayan sido utilizadas en la posada."
+        },
+        "names": {
+          "ar": "خان الحرير.",
+          "en": "Khan al-Harir",
+          "fr": "Khan al-Harir.",
+          "es": "*Jan* al-Harir."
+        },
+        "country_id": "syr",
+        "image": "https://inventory.metanull.eu/pub/17d77b7a-247c-5f05-ba62-11ca9df542c4.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4410695e-1450-5263-a481-fa1c0e2e7a22"
+      },
+      {
+        "id": "bea26544-aced-52fd-b07c-079721229f74",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:6",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "تمّ تداول العملات المعدنية من قِبل التجار داخل أسواق القطن.",
+          "en": "Coins would have been used by merchants in the Cotton Market.",
+          "fr": "Les marchands utilisaient des pièces de monnaie au marché du Coton.",
+          "es": "Es posible que las monedas hayan sido utilizadas por los comerciantes en el Mercado del Algodón."
+        },
+        "names": {
+          "ar": "سوق القطانين.",
+          "en": "Suq al-Qattanin (Market of the Cotton Merchants).",
+          "fr": "Souk al-Qattanine (marché des marchands de coton).",
+          "es": "Zoco al-Qattanin (de los comerciantes de algodón)."
+        },
+        "country_id": "pse",
+        "image": "https://inventory.metanull.eu/pub/509abefb-e640-5b0d-87a1-2a72ddfbb2fb.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/bea26544-aced-52fd-b07c-079721229f74"
+      },
+      {
+        "id": "4ae2cfc2-4c0d-52a7-89bc-b2b14db2655e",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:tn:Mon01:29",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "تمّ تداول العملات المعدنية من قِبل التجار داخل السوق.",
+          "en": "Coins would have been used by merchants in the Suq.",
+          "fr": "Les marchands utilisaient des pièces de monnaie au souk.",
+          "es": "Es posible que las monedas hayan sido utilizadas en el zoco."
+        },
+        "names": {
+          "ar": "سوق الشاشيّة.",
+          "en": "Suq of the Chechias (the fez market).",
+          "fr": "Souk des Chéchias (le marché des bonnets en laine).",
+          "es": "Zoco de los Bonetes (Suq Shashiya)."
+        },
+        "country_id": "tun",
+        "image": "https://inventory.metanull.eu/pub/09cd815d-bc8a-551e-ba43-a2e745717a03.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4ae2cfc2-4c0d-52a7-89bc-b2b14db2655e"
+      },
+      {
+        "id": "93203c86-42c5-54ef-86ab-b477e11842f8",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:eg:Mon01:22",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "تمّ تداول العملات المعدنية من قِبل التجار داخل الوكالة.",
+          "en": "Coins would have been used by merchants in the *wikala*.",
+          "fr": "Les marchands utilisaient des pièces de monnaie à la *wikala*.",
+          "es": "Es posible que las monedas hayan sido utilizadas en el caravasar."
+        },
+        "names": {
+          "ar": "وكالة بازرعة.",
+          "en": "Wikala (*caravanserai*) of Bazar’a.",
+          "fr": "Wikala (caravansérail) de Bazar’a.",
+          "es": "Caravasar *(wikala)* de Bazara."
+        },
+        "country_id": "egy",
+        "image": "https://inventory.metanull.eu/pub/5a362e73-7821-50f5-8b10-ae71a6ee6783.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/93203c86-42c5-54ef-86ab-b477e11842f8"
       }
     ],
     "gallery_references": [
@@ -4866,7 +5205,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/01db1c07-82e0-567a-891f-8a16068181cd",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [
@@ -5033,7 +5378,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/7959f13a-40f0-5501-8335-12c91669bced",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -5044,7 +5395,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/7959f13a-40f0-5501-8335-12c91669bced",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [
@@ -5178,7 +5535,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/9c626e5e-abec-533c-b33a-b1bcd38e5849",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -5267,7 +5630,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/9009c9a9-3878-5b88-90af-04c14e62553e",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -5356,7 +5725,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/4b513b10-d8b0-500b-a699-f4f1ebd6538e",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -5442,7 +5817,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/c2d5bd8d-db30-5e32-8ede-5c08acc71410",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -5540,7 +5921,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/3a0d9391-5934-5a05-a66d-5b570463ddec",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -5551,7 +5938,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/3a0d9391-5934-5a05-a66d-5b570463ddec",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [
@@ -5686,6 +6079,71 @@
     "media": [],
     "related_items": [
       {
+        "id": "541b09ae-62ac-5f8d-bf31-c3e32a645e1e",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:ma:Mus01_F:1",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "العملات المعدنية الذي كتب عليها بالخط العربي منتشرة في جميع أنحاء الدولة الأموية ؛ تعود هذه العملة إلى عهد سليمان ، نجل 'عبد الملك'.",
+          "en": "Coinage with Arabic calligraphy spread across the Umayyad domain; this coin dates to the brief reign of Sulayman, ‘Abd al-Malik’s son.",
+          "fr": "Pièce avec calligraphie arabe répandue dans l’aire omeyyade ; elle remonte au bref règne de Sulayman, fils d’Abd al-Malik.",
+          "es": "Las monedas con caligrafía arábica se extendieron por el dominio omeya; esta data del breve reinado de Sulayman, hijo de Abd al-Malik."
+        },
+        "url": null
+      },
+      {
+        "id": "69654e77-fcb8-5e56-8ab2-fb9b8b39f35b",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_G:2",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "هذه العملة البرونزية هي مثال آخر على الأسلوب الكتابي الذي تطور بعد إصلاحات عبد الملك سنة 77/696 ميلادي.",
+          "en": "This bronze coin is another example of the epigraphic style that evolved after ‘Abd al-Malik’s reforms of AH 77 / AD 696.",
+          "fr": "Cette pièce de bronze est un autre exemple du style épigraphique qui fait son apparition après les réformes d’Abd al-Malik en 77/696.",
+          "es": "Esta moneda de bronce es otro ejemplo del estilo epigráfico que evolucionó tras las reformas de Abd al-Malik en el 77 A. H. / 696 d. C."
+        },
+        "url": null
+      },
+      {
+        "id": "a0dd981d-e256-57f4-ba5c-7f37591cb8b5",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:it:Mus01:26",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "قطعة معدنية مكتوبة بالخط العربي تم سكها على يد عبد الملك بن الوليد.",
+          "en": "A coin with Arabic calligraphy minted under ‘Abd al-Malik’s son al-Walid",
+          "fr": "Pièce avec calligraphie arabe frappée sous al-Walid, fils d’Abd al-Malik.",
+          "es": "Una moneda con caligrafía acuñada bajo el mandato del hijo de Abd- al Malik, al-Walid."
+        },
+        "url": null
+      },
+      {
+        "id": "01db1c07-82e0-567a-891f-8a16068181cd",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_G:42",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "هذه العملة تصويرية تحاكي التصاميم الساسانية السابقة. وقد تم إنتاجها خلال عهد الخليفة \"عبد الملك\" قبل أن يأمر بسك عملات معدنية غير تصويرية فقط.",
+          "en": "This figurative coin imitates earlier Sassanian designs. It was produced during Caliph ‘Abd Al-Malik’s reign before he ordered non-figurative coins only.",
+          "fr": "Cette pièce figurative imite les motifs sassanides antérieurs. Elle a été produite sous le règne du calife Abd al-Malik avant qu’il n’interdise la frappe de pièces figuratives.",
+          "es": "Esta moneda figurativa imita un diseño sasánida. Se produjo en el reinado de Abd al-Malik antes de que solo permitiese monedas no figurativas."
+        },
+        "url": null
+      },
+      {
+        "id": "d4bd63d5-45fe-58a2-9476-795fe33754f5",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01:1",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {},
+        "url": null
+      },
+      {
         "id": "912b204e-c92a-58e3-8cab-b04e1caa9f7e",
         "type": "monument",
         "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:4",
@@ -5706,71 +6164,6 @@
         "country_id": "pse",
         "image": "https://inventory.metanull.eu/pub/fb68e98f-0564-54a2-b63c-b8008159833b.jpg",
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/912b204e-c92a-58e3-8cab-b04e1caa9f7e"
-      },
-      {
-        "id": "a0dd981d-e256-57f4-ba5c-7f37591cb8b5",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:it:Mus01:26",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "قطعة معدنية مكتوبة بالخط العربي تم سكها على يد عبد الملك بن الوليد.",
-          "en": "A coin with Arabic calligraphy minted under ‘Abd al-Malik’s son al-Walid",
-          "fr": "Pièce avec calligraphie arabe frappée sous al-Walid, fils d’Abd al-Malik.",
-          "es": "Una moneda con caligrafía acuñada bajo el mandato del hijo de Abd- al Malik, al-Walid."
-        },
-        "url": null
-      },
-      {
-        "id": "d4bd63d5-45fe-58a2-9476-795fe33754f5",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01:1",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {},
-        "url": null
-      },
-      {
-        "id": "69654e77-fcb8-5e56-8ab2-fb9b8b39f35b",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_G:2",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "هذه العملة البرونزية هي مثال آخر على الأسلوب الكتابي الذي تطور بعد إصلاحات عبد الملك سنة 77/696 ميلادي.",
-          "en": "This bronze coin is another example of the epigraphic style that evolved after ‘Abd al-Malik’s reforms of AH 77 / AD 696.",
-          "fr": "Cette pièce de bronze est un autre exemple du style épigraphique qui fait son apparition après les réformes d’Abd al-Malik en 77/696.",
-          "es": "Esta moneda de bronce es otro ejemplo del estilo epigráfico que evolucionó tras las reformas de Abd al-Malik en el 77 A. H. / 696 d. C."
-        },
-        "url": null
-      },
-      {
-        "id": "01db1c07-82e0-567a-891f-8a16068181cd",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_G:42",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "هذه العملة تصويرية تحاكي التصاميم الساسانية السابقة. وقد تم إنتاجها خلال عهد الخليفة \"عبد الملك\" قبل أن يأمر بسك عملات معدنية غير تصويرية فقط.",
-          "en": "This figurative coin imitates earlier Sassanian designs. It was produced during Caliph ‘Abd Al-Malik’s reign before he ordered non-figurative coins only.",
-          "fr": "Cette pièce figurative imite les motifs sassanides antérieurs. Elle a été produite sous le règne du calife Abd al-Malik avant qu’il n’interdise la frappe de pièces figuratives.",
-          "es": "Esta moneda figurativa imita un diseño sasánida. Se produjo en el reinado de Abd al-Malik antes de que solo permitiese monedas no figurativas."
-        },
-        "url": null
-      },
-      {
-        "id": "541b09ae-62ac-5f8d-bf31-c3e32a645e1e",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:ma:Mus01_F:1",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "العملات المعدنية الذي كتب عليها بالخط العربي منتشرة في جميع أنحاء الدولة الأموية ؛ تعود هذه العملة إلى عهد سليمان ، نجل 'عبد الملك'.",
-          "en": "Coinage with Arabic calligraphy spread across the Umayyad domain; this coin dates to the brief reign of Sulayman, ‘Abd al-Malik’s son.",
-          "fr": "Pièce avec calligraphie arabe répandue dans l’aire omeyyade ; elle remonte au bref règne de Sulayman, fils d’Abd al-Malik.",
-          "es": "Las monedas con caligrafía arábica se extendieron por el dominio omeya; esta data del breve reinado de Sulayman, hijo de Abd al-Malik."
-        },
-        "url": null
       }
     ],
     "gallery_references": [
@@ -5783,7 +6176,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/423ba8e5-2a5f-5713-a133-86900cda8eda",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -5794,7 +6193,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/423ba8e5-2a5f-5713-a133-86900cda8eda",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [
@@ -5931,26 +6336,18 @@
     "media": [],
     "related_items": [
       {
-        "id": "e8a8501f-19e5-5494-af52-177609f85cd8",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:eg:Mon01:32",
+        "id": "cfc7015e-ba7b-5103-9a4b-43fffe552d24",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:41",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
+        "in_package": true,
         "justifications": {
-          "ar": "تمّ تداول تلك العملات من قِبل التجار داخل الخانات.",
-          "en": "Coins would have been used by merchants in the caravanserai.",
-          "fr": "Ces pièces devaient être utilisées par les commerçants au caravansérail.",
-          "es": "Las monedas habrían sido utilizadas por los comerciantes del caravasar."
+          "ar": "صُنعت العملة المعدنية من نفس المادة كما أنها تنتمي لنفس الفئة المالية. تحمل العملة صورة إنسان كما أنها مزودة بنقش عربي.",
+          "en": "This coin is of the same material and denomination, and also depicts a human figure in addition to an Arabic inscription.",
+          "fr": "Cette pièce est faite dans le même matériau et porte le même nom ; elle représente aussi une figure humaine en plus de l’inscription en arabe.",
+          "es": "Esta moneda está hecha del mismo material y tiene el mismo valor, y también representa una figura humana junto con una inscripción árabe."
         },
-        "names": {
-          "ar": "وكالة السلطان قايتباي.",
-          "en": "Wikala (caravanserai) of Qaytbay.",
-          "fr": "Wikala (caravansérail) de Qaytbay.",
-          "es": "Caravasar *(wikala)* de Qaytbay."
-        },
-        "country_id": "egy",
-        "image": "https://inventory.metanull.eu/pub/af671678-f460-5af5-bc50-15fd4e0355d6.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e8a8501f-19e5-5494-af52-177609f85cd8"
+        "url": null
       },
       {
         "id": "67da3bf9-1dff-5d68-9ebd-67e76ff4f866",
@@ -5975,70 +6372,32 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/67da3bf9-1dff-5d68-9ebd-67e76ff4f866"
       },
       {
-        "id": "bea26544-aced-52fd-b07c-079721229f74",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:6",
+        "id": "01db1c07-82e0-567a-891f-8a16068181cd",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_G:42",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
+        "in_package": true,
         "justifications": {
-          "ar": "تمّ تداول تلك العملات من قِبل التجار داخل الأسواق الخاصة بالقطن.",
-          "en": "Coins would have been used by merchants in the Cotton Market.",
-          "fr": "Ces pièces devaient être utilisées par les commerçants au souk du Coton.",
-          "es": "Las monedas habrían sido utilizadas por los comerciantes del Mercado del Algodón."
+          "ar": "تحمل هذه العملة المعدنية أيضًا صورة إنسان كما أنها مزودة بنقش عربي.",
+          "en": "This coin also depicts a human figure in addition to an Arabic inscription.",
+          "fr": "Cette pièce représente aussi une figure humaine en plus de l’inscription en arabe.",
+          "es": "Esta moneda también representa una figura humana junto con una inscripción árabe."
         },
-        "names": {
-          "ar": "سوق القطانين.",
-          "en": "Suq al-Qattanin (Market of the Cotton Merchants).",
-          "fr": "Souk al-Qattanine (marché des marchands de coton).",
-          "es": "Zoco al-Qattanin (de los comerciantes de algodón)."
-        },
-        "country_id": "pse",
-        "image": "https://inventory.metanull.eu/pub/509abefb-e640-5b0d-87a1-2a72ddfbb2fb.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/bea26544-aced-52fd-b07c-079721229f74"
+        "url": null
       },
       {
-        "id": "4410695e-1450-5263-a481-fa1c0e2e7a22",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:20",
+        "id": "7959f13a-40f0-5501-8335-12c91669bced",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:uk:Mus01:20",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
+        "in_package": true,
         "justifications": {
-          "ar": "تمّ تداول تلك العملات من قِبل التجار داخل الحانات.",
-          "en": "Coins would have been used by merchants in the inn.",
-          "fr": "Ces pièces devaient être utilisées par les commerçants à l’auberge.",
-          "es": "Las monedas habrían sido utilizadas por los comerciantes en las posadas."
+          "ar": "تحمل هذه العملة المعدنية أيضًا صورة إنسان كما أنها مزودة بنقش عربي.",
+          "en": "This coin also depicts a human figure in addition to an Arabic inscription.",
+          "fr": "Cette pièce représente aussi une figure humaine en plus de l’inscription en arabe.",
+          "es": "Esta moneda también representa una figura humana junto con una inscripción árabe."
         },
-        "names": {
-          "ar": "خان الحرير.",
-          "en": "Khan al-Harir",
-          "fr": "Khan al-Harir.",
-          "es": "*Jan* al-Harir."
-        },
-        "country_id": "syr",
-        "image": "https://inventory.metanull.eu/pub/17d77b7a-247c-5f05-ba62-11ca9df542c4.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4410695e-1450-5263-a481-fa1c0e2e7a22"
-      },
-      {
-        "id": "4ae2cfc2-4c0d-52a7-89bc-b2b14db2655e",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:tn:Mon01:29",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تمّ تداول تلك العملات من قِبل التجار داخل السوق.",
-          "en": "Coins would have been used by merchants in the Suq.",
-          "fr": "Ces pièces devaient être utilisées par les commerçants au souk.",
-          "es": "Las monedas habrían sido utilizadas por los comerciantes del zoco."
-        },
-        "names": {
-          "ar": "سوق الشاشيّة.",
-          "en": "Suq of the Chechias (the fez market).",
-          "fr": "Souk des Chéchias (le marché des bonnets en laine).",
-          "es": "Zoco de los Bonetes (Suq Shashiya)."
-        },
-        "country_id": "tun",
-        "image": "https://inventory.metanull.eu/pub/09cd815d-bc8a-551e-ba43-a2e745717a03.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4ae2cfc2-4c0d-52a7-89bc-b2b14db2655e"
+        "url": null
       },
       {
         "id": "571615de-6d27-5fda-8d4c-3d97eedc3cc2",
@@ -6064,46 +6423,92 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/571615de-6d27-5fda-8d4c-3d97eedc3cc2"
       },
       {
-        "id": "01db1c07-82e0-567a-891f-8a16068181cd",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_G:42",
+        "id": "4410695e-1450-5263-a481-fa1c0e2e7a22",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:20",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
+        "in_package": false,
         "justifications": {
-          "ar": "تحمل هذه العملة المعدنية أيضًا صورة إنسان كما أنها مزودة بنقش عربي.",
-          "en": "This coin also depicts a human figure in addition to an Arabic inscription.",
-          "fr": "Cette pièce représente aussi une figure humaine en plus de l’inscription en arabe.",
-          "es": "Esta moneda también representa una figura humana junto con una inscripción árabe."
+          "ar": "تمّ تداول تلك العملات من قِبل التجار داخل الحانات.",
+          "en": "Coins would have been used by merchants in the inn.",
+          "fr": "Ces pièces devaient être utilisées par les commerçants à l’auberge.",
+          "es": "Las monedas habrían sido utilizadas por los comerciantes en las posadas."
         },
-        "url": null
+        "names": {
+          "ar": "خان الحرير.",
+          "en": "Khan al-Harir",
+          "fr": "Khan al-Harir.",
+          "es": "*Jan* al-Harir."
+        },
+        "country_id": "syr",
+        "image": "https://inventory.metanull.eu/pub/17d77b7a-247c-5f05-ba62-11ca9df542c4.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4410695e-1450-5263-a481-fa1c0e2e7a22"
       },
       {
-        "id": "cfc7015e-ba7b-5103-9a4b-43fffe552d24",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:41",
+        "id": "bea26544-aced-52fd-b07c-079721229f74",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:6",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
+        "in_package": false,
         "justifications": {
-          "ar": "صُنعت العملة المعدنية من نفس المادة كما أنها تنتمي لنفس الفئة المالية. تحمل العملة صورة إنسان كما أنها مزودة بنقش عربي.",
-          "en": "This coin is of the same material and denomination, and also depicts a human figure in addition to an Arabic inscription.",
-          "fr": "Cette pièce est faite dans le même matériau et porte le même nom ; elle représente aussi une figure humaine en plus de l’inscription en arabe.",
-          "es": "Esta moneda está hecha del mismo material y tiene el mismo valor, y también representa una figura humana junto con una inscripción árabe."
+          "ar": "تمّ تداول تلك العملات من قِبل التجار داخل الأسواق الخاصة بالقطن.",
+          "en": "Coins would have been used by merchants in the Cotton Market.",
+          "fr": "Ces pièces devaient être utilisées par les commerçants au souk du Coton.",
+          "es": "Las monedas habrían sido utilizadas por los comerciantes del Mercado del Algodón."
         },
-        "url": null
+        "names": {
+          "ar": "سوق القطانين.",
+          "en": "Suq al-Qattanin (Market of the Cotton Merchants).",
+          "fr": "Souk al-Qattanine (marché des marchands de coton).",
+          "es": "Zoco al-Qattanin (de los comerciantes de algodón)."
+        },
+        "country_id": "pse",
+        "image": "https://inventory.metanull.eu/pub/509abefb-e640-5b0d-87a1-2a72ddfbb2fb.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/bea26544-aced-52fd-b07c-079721229f74"
       },
       {
-        "id": "7959f13a-40f0-5501-8335-12c91669bced",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:uk:Mus01:20",
+        "id": "4ae2cfc2-4c0d-52a7-89bc-b2b14db2655e",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:tn:Mon01:29",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
+        "in_package": false,
         "justifications": {
-          "ar": "تحمل هذه العملة المعدنية أيضًا صورة إنسان كما أنها مزودة بنقش عربي.",
-          "en": "This coin also depicts a human figure in addition to an Arabic inscription.",
-          "fr": "Cette pièce représente aussi une figure humaine en plus de l’inscription en arabe.",
-          "es": "Esta moneda también representa una figura humana junto con una inscripción árabe."
+          "ar": "تمّ تداول تلك العملات من قِبل التجار داخل السوق.",
+          "en": "Coins would have been used by merchants in the Suq.",
+          "fr": "Ces pièces devaient être utilisées par les commerçants au souk.",
+          "es": "Las monedas habrían sido utilizadas por los comerciantes del zoco."
         },
-        "url": null
+        "names": {
+          "ar": "سوق الشاشيّة.",
+          "en": "Suq of the Chechias (the fez market).",
+          "fr": "Souk des Chéchias (le marché des bonnets en laine).",
+          "es": "Zoco de los Bonetes (Suq Shashiya)."
+        },
+        "country_id": "tun",
+        "image": "https://inventory.metanull.eu/pub/09cd815d-bc8a-551e-ba43-a2e745717a03.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4ae2cfc2-4c0d-52a7-89bc-b2b14db2655e"
+      },
+      {
+        "id": "e8a8501f-19e5-5494-af52-177609f85cd8",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:eg:Mon01:32",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "تمّ تداول تلك العملات من قِبل التجار داخل الخانات.",
+          "en": "Coins would have been used by merchants in the caravanserai.",
+          "fr": "Ces pièces devaient être utilisées par les commerçants au caravansérail.",
+          "es": "Las monedas habrían sido utilizadas por los comerciantes del caravasar."
+        },
+        "names": {
+          "ar": "وكالة السلطان قايتباي.",
+          "en": "Wikala (caravanserai) of Qaytbay.",
+          "fr": "Wikala (caravansérail) de Qaytbay.",
+          "es": "Caravasar *(wikala)* de Qaytbay."
+        },
+        "country_id": "egy",
+        "image": "https://inventory.metanull.eu/pub/af671678-f460-5af5-bc50-15fd4e0355d6.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e8a8501f-19e5-5494-af52-177609f85cd8"
       }
     ],
     "gallery_references": [
@@ -6116,7 +6521,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/d4bd63d5-45fe-58a2-9476-795fe33754f5",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "f38a24de-240c-5463-b14d-e1a5f826b32d",
@@ -6127,7 +6538,13 @@
         "site": "archaeology",
         "url": "https://museumwithnofrontiers.github.io/archaeology/#/",
         "item_url": "https://museumwithnofrontiers.github.io/archaeology/#/item/d4bd63d5-45fe-58a2-9476-795fe33754f5",
-        "name": "Archaeological Objects"
+        "name": "Archaeological Objects",
+        "names": {
+          "ar": "قطع أثرية",
+          "en": "Archaeological Objects",
+          "fr": "Objets archéologiques",
+          "es": "Objetos arqueológicos"
+        }
       }
     ],
     "exhibition_references": [
@@ -6263,7 +6680,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/a70fd898-5a73-50d6-993f-be9a56c934ec",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -6274,7 +6697,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/a70fd898-5a73-50d6-993f-be9a56c934ec",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -6359,7 +6788,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/6c5debca-9932-5c4a-89ab-f8f3d13de354",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -6370,7 +6805,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/6c5debca-9932-5c4a-89ab-f8f3d13de354",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
         "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
@@ -6381,7 +6822,10 @@
         "site": "the-hijaz-railway",
         "url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/item/6c5debca-9932-5c4a-89ab-f8f3d13de354",
-        "name": "The Hijaz Railway"
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       }
     ],
     "exhibition_references": [
@@ -6523,7 +6967,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/cc3af339-6c06-5f56-8a16-b50bce3c8bdc",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -6534,7 +6984,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/cc3af339-6c06-5f56-8a16-b50bce3c8bdc",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -6615,7 +7071,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/31ecc09c-c7d7-5ac6-a176-853bf5723059",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -6626,7 +7088,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/31ecc09c-c7d7-5ac6-a176-853bf5723059",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
         "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
@@ -6637,7 +7105,10 @@
         "site": "the-hijaz-railway",
         "url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/item/31ecc09c-c7d7-5ac6-a176-853bf5723059",
-        "name": "The Hijaz Railway"
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       }
     ],
     "exhibition_references": [
@@ -6779,7 +7250,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/b72f10b9-2459-52a4-9f0f-f0a69230148a",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -6790,7 +7267,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/b72f10b9-2459-52a4-9f0f-f0a69230148a",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -6864,7 +7347,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/916b955b-ac6b-5585-bdea-91b7bd6bcc56",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -6875,7 +7364,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/916b955b-ac6b-5585-bdea-91b7bd6bcc56",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -6969,7 +7464,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/de5960cd-4eb0-5c36-b22c-4aa0328a3cbc",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -6980,7 +7481,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/de5960cd-4eb0-5c36-b22c-4aa0328a3cbc",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -7070,26 +7577,18 @@
     "media": [],
     "related_items": [
       {
-        "id": "e8a8501f-19e5-5494-af52-177609f85cd8",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:eg:Mon01:32",
+        "id": "5702c937-55b7-5f65-adc4-2d6ddc8a7f83",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:42",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
+        "in_package": true,
         "justifications": {
-          "ar": "تداول تجار الوكالة عملات كهذه.",
-          "en": "The merchants at the *wikala* would have dealt with such coins.",
-          "fr": "Les marchands de la *wikala* commerçaient avec ces pièces.",
-          "es": "Es posible que los comerciantes del *wikala* hayan negociado con monedas como estas."
+          "ar": "القطعتان من نفس الفئة المعدنية كما يحملان آيات من الذكر الحكيم ونصوص عربية تصف اسم الحاكم.",
+          "en": "Both coins are of the same denomination and bear Qur’anic verses and Arabic texts giving the name of a ruler.",
+          "fr": "Les deux pièces ont la même dénomination et portent des versets coraniques et des textes en arabe donnant le nom d’un souverain.",
+          "es": "Ambas monedas son de mismo valor, portando versos del Corán y textos árabes mencionando el nombre de un gobernador."
         },
-        "names": {
-          "ar": "وكالة السلطان قايتباي.",
-          "en": "Wikala (caravanserai) of Qaytbay.",
-          "fr": "Wikala (caravansérail) de Qaytbay.",
-          "es": "Caravasar *(wikala)* de Qaytbay."
-        },
-        "country_id": "egy",
-        "image": "https://inventory.metanull.eu/pub/af671678-f460-5af5-bc50-15fd4e0355d6.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e8a8501f-19e5-5494-af52-177609f85cd8"
+        "url": null
       },
       {
         "id": "06a78daa-be7f-5db5-908f-e05f2ebfb0b5",
@@ -7114,26 +7613,72 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/06a78daa-be7f-5db5-908f-e05f2ebfb0b5"
       },
       {
-        "id": "3c0a8afd-9a9e-52f1-a2f3-a48c17f4d63f",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:tn:Mon01:21",
+        "id": "49f2b6a3-b42a-59a2-b31f-cd0aa20c6df8",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:tn:Mus01:26",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
+        "in_package": true,
         "justifications": {
-          "ar": "تمّ سك هذه العملة بمنطقة مهدية والتي أُقيم عليها المسجد.",
-          "en": "The coin was minted at Mahdia where the mosque stands.",
-          "fr": "La pièce fut frappée à Mahdia, où se trouve la mosquée.",
-          "es": "La moneda se acuñó en Mahdia en el lugar donde se levantó la mezquita."
+          "ar": "القطعتان من نفس الفئة المعدنية كما يحملان آيات من الذكر الحكيم ونصوص عربية تصف اسم الحاكم.",
+          "en": "Both coins are of the same denomination and bear Qur’anic verses and Arabic texts giving the name of a ruler.",
+          "fr": "Les deux pièces ont la même dénomination et portent des versets coraniques et des textes en arabe qui donnent le nom d’un souverain.",
+          "es": "Ambas monedas son de mismo valor, portando versos del Corán y textos árabes mencionando el nombre de un gobernador."
         },
-        "names": {
-          "ar": "الجامع الكبير في المهديّة.",
-          "en": "Great Mosque of Mahdiyya.",
-          "fr": "Grande Mosquée de Mahdia.",
-          "es": "Mezquita Mayor"
+        "url": null
+      },
+      {
+        "id": "4a8d9ff0-728a-5330-bca2-3801640f6f98",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:28",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "القطعتان من نفس الفئة المعدنية. يعودان للسلالة الحاكمة ذاتها  كما يحملان آيات من الذكر الحكيم ونصوص عربية تصف اسم الحاكم والمكان وتاريخ السك.",
+          "en": "Both coins are of the same denomination and dynasty and bear Qur’anic verses and Arabic texts giving the name of a ruler and the place and year of minting.",
+          "fr": "Les deux pièces ont la même dénomination, sont de la même dynastie et portent des versets coraniques et des textes en arabe donnant le nom d’un souverain ainsi que le lieu et la date d’émission.",
+          "es": "Ambas monedas son de mismo valor y dinastía, portando versos del Corán y textos árabes mencionando el nombre de un gobernador así como el lugar y el año en que fueron acuñadas."
         },
-        "country_id": "tun",
-        "image": "https://inventory.metanull.eu/pub/d509c4f5-a3f9-5058-8027-46e168743f86.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/3c0a8afd-9a9e-52f1-a2f3-a48c17f4d63f"
+        "url": null
+      },
+      {
+        "id": "5956a116-f2da-52fd-9a46-aa5a243e3598",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:it:Mus01:23",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "القطعتان من نفس الفئة المعدنية كما يحملان آيات من الذكر الحكيم.",
+          "en": "Both coins are of the same denomination and bear Qur’anic verses.",
+          "fr": "Les deux pièces ont la même dénomination et portent des versets coraniques. e",
+          "es": "Ambas monedas son de mismo valor y portan versos del Corán."
+        },
+        "url": null
+      },
+      {
+        "id": "df86393e-c508-5ae4-9acc-14d37c1a879f",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:eg:Mus01:51",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "القطعتان من نفس الفئة المعدنية كما يحملان آيات من الذكر الحكيم ونصوص عربية تصف اسم الحاكم والمكان وتاريخ السك.",
+          "en": "Both coins are pure Islamic coins bearing Qur’anic verses and Arabic texts giving the name of a ruler and the place and year of minting.",
+          "fr": "Les deux pièces sont des pièces intégralement islamique qui portent des versets coraniques et des textes en arabe donnant le nom d’un souverain ainsi que le lieu et la date d’émission.",
+          "es": "Ambas son monedas islámicas intactas que presentan textos árabes mencionando el nombre de un gobernador y el año en que fueron acuñadas."
+        },
+        "url": null
+      },
+      {
+        "id": "3a0d9391-5934-5a05-a66d-5b570463ddec",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:se:Mus01_A:45",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "القطعتان من نفس الفئة المعدنية كما يحملان آيات من الذكر الحكيم ونصوص عربية تصف اسم الحاكم ويعودان لنفس السلالة الحاكمة.",
+          "en": "Both coins are of the same denomination, bear Qur’anic verses and Arabic texts giving the name of a ruler, and were struck under the same dynasty."
+        },
+        "url": null
       },
       {
         "id": "571615de-6d27-5fda-8d4c-3d97eedc3cc2",
@@ -7159,46 +7704,26 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/571615de-6d27-5fda-8d4c-3d97eedc3cc2"
       },
       {
-        "id": "4a8d9ff0-728a-5330-bca2-3801640f6f98",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:dz:Mus01:28",
+        "id": "3c0a8afd-9a9e-52f1-a2f3-a48c17f4d63f",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:tn:Mon01:21",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
+        "in_package": false,
         "justifications": {
-          "ar": "القطعتان من نفس الفئة المعدنية. يعودان للسلالة الحاكمة ذاتها  كما يحملان آيات من الذكر الحكيم ونصوص عربية تصف اسم الحاكم والمكان وتاريخ السك.",
-          "en": "Both coins are of the same denomination and dynasty and bear Qur’anic verses and Arabic texts giving the name of a ruler and the place and year of minting.",
-          "fr": "Les deux pièces ont la même dénomination, sont de la même dynastie et portent des versets coraniques et des textes en arabe donnant le nom d’un souverain ainsi que le lieu et la date d’émission.",
-          "es": "Ambas monedas son de mismo valor y dinastía, portando versos del Corán y textos árabes mencionando el nombre de un gobernador así como el lugar y el año en que fueron acuñadas."
+          "ar": "تمّ سك هذه العملة بمنطقة مهدية والتي أُقيم عليها المسجد.",
+          "en": "The coin was minted at Mahdia where the mosque stands.",
+          "fr": "La pièce fut frappée à Mahdia, où se trouve la mosquée.",
+          "es": "La moneda se acuñó en Mahdia en el lugar donde se levantó la mezquita."
         },
-        "url": null
-      },
-      {
-        "id": "df86393e-c508-5ae4-9acc-14d37c1a879f",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:eg:Mus01:51",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "القطعتان من نفس الفئة المعدنية كما يحملان آيات من الذكر الحكيم ونصوص عربية تصف اسم الحاكم والمكان وتاريخ السك.",
-          "en": "Both coins are pure Islamic coins bearing Qur’anic verses and Arabic texts giving the name of a ruler and the place and year of minting.",
-          "fr": "Les deux pièces sont des pièces intégralement islamique qui portent des versets coraniques et des textes en arabe donnant le nom d’un souverain ainsi que le lieu et la date d’émission.",
-          "es": "Ambas son monedas islámicas intactas que presentan textos árabes mencionando el nombre de un gobernador y el año en que fueron acuñadas."
+        "names": {
+          "ar": "الجامع الكبير في المهديّة.",
+          "en": "Great Mosque of Mahdiyya.",
+          "fr": "Grande Mosquée de Mahdia.",
+          "es": "Mezquita Mayor"
         },
-        "url": null
-      },
-      {
-        "id": "5956a116-f2da-52fd-9a46-aa5a243e3598",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:it:Mus01:23",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "القطعتان من نفس الفئة المعدنية كما يحملان آيات من الذكر الحكيم.",
-          "en": "Both coins are of the same denomination and bear Qur’anic verses.",
-          "fr": "Les deux pièces ont la même dénomination et portent des versets coraniques. e",
-          "es": "Ambas monedas son de mismo valor y portan versos del Corán."
-        },
-        "url": null
+        "country_id": "tun",
+        "image": "https://inventory.metanull.eu/pub/d509c4f5-a3f9-5058-8027-46e168743f86.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/3c0a8afd-9a9e-52f1-a2f3-a48c17f4d63f"
       },
       {
         "id": "603d37ce-f178-5cd4-9e44-f5656d6bd87a",
@@ -7215,44 +7740,26 @@
         "url": null
       },
       {
-        "id": "3a0d9391-5934-5a05-a66d-5b570463ddec",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:se:Mus01_A:45",
+        "id": "e8a8501f-19e5-5494-af52-177609f85cd8",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:eg:Mon01:32",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
+        "in_package": false,
         "justifications": {
-          "ar": "القطعتان من نفس الفئة المعدنية كما يحملان آيات من الذكر الحكيم ونصوص عربية تصف اسم الحاكم ويعودان لنفس السلالة الحاكمة.",
-          "en": "Both coins are of the same denomination, bear Qur’anic verses and Arabic texts giving the name of a ruler, and were struck under the same dynasty."
+          "ar": "تداول تجار الوكالة عملات كهذه.",
+          "en": "The merchants at the *wikala* would have dealt with such coins.",
+          "fr": "Les marchands de la *wikala* commerçaient avec ces pièces.",
+          "es": "Es posible que los comerciantes del *wikala* hayan negociado con monedas como estas."
         },
-        "url": null
-      },
-      {
-        "id": "5702c937-55b7-5f65-adc4-2d6ddc8a7f83",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:42",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "القطعتان من نفس الفئة المعدنية كما يحملان آيات من الذكر الحكيم ونصوص عربية تصف اسم الحاكم.",
-          "en": "Both coins are of the same denomination and bear Qur’anic verses and Arabic texts giving the name of a ruler.",
-          "fr": "Les deux pièces ont la même dénomination et portent des versets coraniques et des textes en arabe donnant le nom d’un souverain.",
-          "es": "Ambas monedas son de mismo valor, portando versos del Corán y textos árabes mencionando el nombre de un gobernador."
+        "names": {
+          "ar": "وكالة السلطان قايتباي.",
+          "en": "Wikala (caravanserai) of Qaytbay.",
+          "fr": "Wikala (caravansérail) de Qaytbay.",
+          "es": "Caravasar *(wikala)* de Qaytbay."
         },
-        "url": null
-      },
-      {
-        "id": "49f2b6a3-b42a-59a2-b31f-cd0aa20c6df8",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:tn:Mus01:26",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "القطعتان من نفس الفئة المعدنية كما يحملان آيات من الذكر الحكيم ونصوص عربية تصف اسم الحاكم.",
-          "en": "Both coins are of the same denomination and bear Qur’anic verses and Arabic texts giving the name of a ruler.",
-          "fr": "Les deux pièces ont la même dénomination et portent des versets coraniques et des textes en arabe qui donnent le nom d’un souverain.",
-          "es": "Ambas monedas son de mismo valor, portando versos del Corán y textos árabes mencionando el nombre de un gobernador."
-        },
-        "url": null
+        "country_id": "egy",
+        "image": "https://inventory.metanull.eu/pub/af671678-f460-5af5-bc50-15fd4e0355d6.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e8a8501f-19e5-5494-af52-177609f85cd8"
       }
     ],
     "gallery_references": [
@@ -7265,7 +7772,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/0ee82313-3b00-5065-9b57-8b032c634961",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "f38a24de-240c-5463-b14d-e1a5f826b32d",
@@ -7276,7 +7789,13 @@
         "site": "archaeology",
         "url": "https://museumwithnofrontiers.github.io/archaeology/#/",
         "item_url": "https://museumwithnofrontiers.github.io/archaeology/#/item/0ee82313-3b00-5065-9b57-8b032c634961",
-        "name": "Archaeological Objects"
+        "name": "Archaeological Objects",
+        "names": {
+          "ar": "قطع أثرية",
+          "en": "Archaeological Objects",
+          "fr": "Objets archéologiques",
+          "es": "Objetos arqueológicos"
+        }
       }
     ],
     "exhibition_references": [
@@ -7426,7 +7945,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/4877109c-214e-5b3f-b4ad-bff53cb7641a",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -7506,7 +8031,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/2b300ed4-450b-52f6-8868-c8f548313061",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -7517,7 +8048,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/2b300ed4-450b-52f6-8868-c8f548313061",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -7596,7 +8133,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/8bf091c2-76d6-55d2-9cfc-8659e6f42848",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "811a0bf9-c44b-5000-bc70-749a8f69ab02",
@@ -7607,7 +8150,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/8bf091c2-76d6-55d2-9cfc-8659e6f42848",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
@@ -7618,7 +8167,10 @@
         "site": "the-hijaz-railway",
         "url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/item/8bf091c2-76d6-55d2-9cfc-8659e6f42848",
-        "name": "The Hijaz Railway"
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       }
     ],
     "exhibition_references": [
@@ -7726,7 +8278,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/e15b363b-7e55-5b65-9aa0-eba13a995967",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "811a0bf9-c44b-5000-bc70-749a8f69ab02",
@@ -7737,7 +8295,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/e15b363b-7e55-5b65-9aa0-eba13a995967",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
@@ -7748,7 +8312,10 @@
         "site": "the-hijaz-railway",
         "url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/item/e15b363b-7e55-5b65-9aa0-eba13a995967",
-        "name": "The Hijaz Railway"
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       }
     ],
     "exhibition_references": [
@@ -7861,7 +8428,13 @@
         "site": "communication",
         "url": "https://museumwithnofrontiers.github.io/communication/#/",
         "item_url": "https://museumwithnofrontiers.github.io/communication/#/item/372e3810-b18e-5d0c-b107-9bd837cefb1e",
-        "name": "Communication and Transportation"
+        "name": "Communication and Transportation",
+        "names": {
+          "ar": "الاتصال و النقل",
+          "en": "Communication and Transportation",
+          "fr": "Communication et transport",
+          "es": "Comunicación y transporte"
+        }
       },
       {
         "id": "80c45a07-c4a2-5ddb-acad-8a2515210c35",
@@ -7872,7 +8445,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/372e3810-b18e-5d0c-b107-9bd837cefb1e",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -7883,7 +8462,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/372e3810-b18e-5d0c-b107-9bd837cefb1e",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
         "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
@@ -7894,7 +8479,10 @@
         "site": "the-hijaz-railway",
         "url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/item/372e3810-b18e-5d0c-b107-9bd837cefb1e",
-        "name": "The Hijaz Railway"
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       }
     ],
     "exhibition_references": [
@@ -8016,7 +8604,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/24fcfcc3-44db-5532-9eb8-8dbdd4bea26a",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
@@ -8027,7 +8621,10 @@
         "site": "the-hijaz-railway",
         "url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/item/24fcfcc3-44db-5532-9eb8-8dbdd4bea26a",
-        "name": "The Hijaz Railway"
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       }
     ],
     "exhibition_references": [
@@ -8122,7 +8719,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/b632cf54-9527-5f85-9a5a-5d9445c932a8",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [
@@ -8217,7 +8820,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/a1b3f2ad-cd29-5ce6-94f0-ebd7a60fff72",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "811a0bf9-c44b-5000-bc70-749a8f69ab02",
@@ -8228,7 +8837,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/a1b3f2ad-cd29-5ce6-94f0-ebd7a60fff72",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
@@ -8239,7 +8854,10 @@
         "site": "the-hijaz-railway",
         "url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/item/a1b3f2ad-cd29-5ce6-94f0-ebd7a60fff72",
-        "name": "The Hijaz Railway"
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       }
     ],
     "exhibition_references": [
@@ -8333,7 +8951,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/37bd3973-7cb4-5186-ac03-98cda4500caf",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -8400,7 +9024,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/c1018611-912b-5af9-adeb-c669911527d4",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [
@@ -8501,7 +9131,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/e3bfc26f-8bee-5688-a4c2-f5a33020ddd2",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [
@@ -8629,7 +9265,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/b4dc43ea-b3d1-58c6-bc57-9f2f74291cc6",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [
@@ -8742,7 +9384,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/3858ddda-6751-5ea3-979b-6f668212f94e",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -8824,7 +9472,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/bf3b00b7-e2b1-52d9-ac3a-710b848a0c69",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [
@@ -8920,7 +9574,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/97c4a755-5c5e-5725-922a-057501cef5ff",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [
@@ -9035,7 +9695,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/e2ed7029-baf0-5a6c-b94c-553bba5ed68d",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [
@@ -9142,7 +9808,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/ca166ea6-6764-5d07-b12e-8c86a410ba79",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [
@@ -9251,7 +9923,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/8dec350b-560d-5475-8a47-00b9dd25268c",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [
@@ -9362,7 +10040,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/5399c399-4ead-5147-a1fb-14b857acaaf5",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [
@@ -9475,7 +10159,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/d2447419-93f4-5b27-b69b-7b75e0d414b6",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -9554,7 +10244,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/d2048b88-33d5-5ed1-89ae-15f1e67d41fc",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -9565,7 +10261,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/d2048b88-33d5-5ed1-89ae-15f1e67d41fc",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -9645,7 +10347,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/7462293e-bc10-530b-b6dd-2b62e473b830",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -9656,7 +10364,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/7462293e-bc10-530b-b6dd-2b62e473b830",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -9737,7 +10451,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/a7f5c0c6-53c4-5240-ae78-34f4ac89dbbc",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -9816,7 +10536,13 @@
         "site": "communication",
         "url": "https://museumwithnofrontiers.github.io/communication/#/",
         "item_url": "https://museumwithnofrontiers.github.io/communication/#/item/ea68ca74-8e7f-519d-98cf-82fb84aa3d58",
-        "name": "Communication and Transportation"
+        "name": "Communication and Transportation",
+        "names": {
+          "ar": "الاتصال و النقل",
+          "en": "Communication and Transportation",
+          "fr": "Communication et transport",
+          "es": "Comunicación y transporte"
+        }
       },
       {
         "id": "80c45a07-c4a2-5ddb-acad-8a2515210c35",
@@ -9827,7 +10553,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/ea68ca74-8e7f-519d-98cf-82fb84aa3d58",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
@@ -9838,7 +10570,10 @@
         "site": "the-hijaz-railway",
         "url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/item/ea68ca74-8e7f-519d-98cf-82fb84aa3d58",
-        "name": "The Hijaz Railway"
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       }
     ],
     "exhibition_references": [
@@ -9967,7 +10702,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/1a906565-b92b-506c-8793-8e7de3c29e02",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [
@@ -10065,7 +10806,13 @@
         "site": "clothing",
         "url": "https://museumwithnofrontiers.github.io/clothing/#/",
         "item_url": "https://museumwithnofrontiers.github.io/clothing/#/item/c25e83e8-79d8-5ca2-95b2-2a9dca7ab11e",
-        "name": "Clothing and Costume"
+        "name": "Clothing and Costume",
+        "names": {
+          "ar": "ملابس و أزياء",
+          "en": "Clothing and Costume",
+          "fr": "Vêtements et costumes",
+          "es": "Ropa y vestuario"
+        }
       },
       {
         "id": "38175ebd-bd2d-5a5f-896d-b9e98d0b6af2",
@@ -10076,7 +10823,13 @@
         "site": "jewellery",
         "url": "https://museumwithnofrontiers.github.io/jewellery/#/",
         "item_url": "https://museumwithnofrontiers.github.io/jewellery/#/item/c25e83e8-79d8-5ca2-95b2-2a9dca7ab11e",
-        "name": "Jewellery"
+        "name": "Jewellery",
+        "names": {
+          "ar": "مجوهرات",
+          "en": "Jewellery",
+          "fr": "Bijoux",
+          "es": "Joyería"
+        }
       },
       {
         "id": "724c4930-fdcb-5974-af95-67e81de0d3b3",
@@ -10087,7 +10840,13 @@
         "site": "amulets",
         "url": "https://museumwithnofrontiers.github.io/amulets/#/",
         "item_url": "https://museumwithnofrontiers.github.io/amulets/#/item/c25e83e8-79d8-5ca2-95b2-2a9dca7ab11e",
-        "name": "Amulets and Talismans"
+        "name": "Amulets and Talismans",
+        "names": {
+          "ar": "تعويذات وطلاسم",
+          "en": "Amulets and Talismans",
+          "fr": "Amulettes et talismans",
+          "es": "Amuletos y talismanes"
+        }
       },
       {
         "id": "80c45a07-c4a2-5ddb-acad-8a2515210c35",
@@ -10098,7 +10857,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/c25e83e8-79d8-5ca2-95b2-2a9dca7ab11e",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "811a0bf9-c44b-5000-bc70-749a8f69ab02",
@@ -10109,7 +10874,13 @@
         "site": "gold-silver",
         "url": "https://museumwithnofrontiers.github.io/gold-silver/#/",
         "item_url": "https://museumwithnofrontiers.github.io/gold-silver/#/item/c25e83e8-79d8-5ca2-95b2-2a9dca7ab11e",
-        "name": "Gold and Silver"
+        "name": "Gold and Silver",
+        "names": {
+          "ar": "ذهب و فضة",
+          "en": "Gold and Silver",
+          "fr": "Or et argent",
+          "es": "Oro y plata"
+        }
       },
       {
         "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
@@ -10120,7 +10891,10 @@
         "site": "the-hijaz-railway",
         "url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/item/c25e83e8-79d8-5ca2-95b2-2a9dca7ab11e",
-        "name": "The Hijaz Railway"
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       }
     ],
     "exhibition_references": [
@@ -10216,7 +10990,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/2e9bb9ef-0628-53b2-88c7-0bb1e2984d88",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "80c45a07-c4a2-5ddb-acad-8a2515210c35",
@@ -10227,7 +11007,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/2e9bb9ef-0628-53b2-88c7-0bb1e2984d88",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9c91beb2-7546-52ba-b5a0-4bcb9c406959",
@@ -10238,7 +11024,13 @@
         "site": "woodwork",
         "url": "https://museumwithnofrontiers.github.io/woodwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/woodwork/#/item/2e9bb9ef-0628-53b2-88c7-0bb1e2984d88",
-        "name": "Furniture and woodwork"
+        "name": "Furniture and woodwork",
+        "names": {
+          "ar": "أثاث و أعمال خشبية",
+          "en": "Furniture and woodwork",
+          "fr": "Meubles et boiseries",
+          "es": "Muebles y carpintería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -10302,7 +11094,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/4974cb0e-719c-5e1f-975e-0b6646dd1058",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -10313,7 +11111,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/4974cb0e-719c-5e1f-975e-0b6646dd1058",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -10393,7 +11197,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/4680c1d7-2d7f-504c-983e-43f220f6f53b",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -10404,7 +11214,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/4680c1d7-2d7f-504c-983e-43f220f6f53b",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [
@@ -10516,7 +11332,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/3cd68daa-dde5-568b-8623-dcdb17c2cf59",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -10527,7 +11349,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/3cd68daa-dde5-568b-8623-dcdb17c2cf59",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -10606,7 +11434,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/de79e1c8-f7fb-5e5c-8cba-6385718388c1",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
@@ -10617,7 +11451,10 @@
         "site": "the-hijaz-railway",
         "url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/item/de79e1c8-f7fb-5e5c-8cba-6385718388c1",
-        "name": "The Hijaz Railway"
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       }
     ],
     "exhibition_references": [
@@ -10738,7 +11575,11 @@
         "site": "the-use-of-colours-in-art",
         "url": "https://museumwithnofrontiers.github.io/the-use-of-colours-in-art/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-use-of-colours-in-art/#/item/e41aaf26-c6bd-574f-9c43-894434363d66",
-        "name": "The Use of Colours in Art"
+        "name": "The Use of Colours in Art",
+        "names": {
+          "de": "Die Verwendung von Farben in der Kunst",
+          "en": "The Use of Colours in Art"
+        }
       },
       {
         "id": "6b8c4c9c-4762-5c85-9684-e30288082992",
@@ -10749,7 +11590,10 @@
         "site": "precious-stones",
         "url": "https://museumwithnofrontiers.github.io/precious-stones/#/",
         "item_url": "https://museumwithnofrontiers.github.io/precious-stones/#/item/e41aaf26-c6bd-574f-9c43-894434363d66",
-        "name": "Precious Stones"
+        "name": "Precious Stones",
+        "names": {
+          "en": "Precious Stones"
+        }
       },
       {
         "id": "80c45a07-c4a2-5ddb-acad-8a2515210c35",
@@ -10760,7 +11604,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/e41aaf26-c6bd-574f-9c43-894434363d66",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [
@@ -10859,7 +11709,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/d3410e10-8985-5cc3-ac90-027e59aa77c9",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -10870,7 +11726,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/d3410e10-8985-5cc3-ac90-027e59aa77c9",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [
@@ -11002,7 +11864,10 @@
         "site": "precious-stones",
         "url": "https://museumwithnofrontiers.github.io/precious-stones/#/",
         "item_url": "https://museumwithnofrontiers.github.io/precious-stones/#/item/730d8f3c-b36e-5edb-a16b-a8c763ab2ca1",
-        "name": "Precious Stones"
+        "name": "Precious Stones",
+        "names": {
+          "en": "Precious Stones"
+        }
       },
       {
         "id": "80c45a07-c4a2-5ddb-acad-8a2515210c35",
@@ -11013,7 +11878,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/730d8f3c-b36e-5edb-a16b-a8c763ab2ca1",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -11024,7 +11895,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/730d8f3c-b36e-5edb-a16b-a8c763ab2ca1",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [
@@ -11138,7 +12015,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/a4505a95-37ac-56ac-a759-301f36d101f1",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [
@@ -11263,7 +12146,13 @@
         "site": "metalwork",
         "url": "https://museumwithnofrontiers.github.io/metalwork/#/",
         "item_url": "https://museumwithnofrontiers.github.io/metalwork/#/item/45ccc1b2-62ae-540c-ba7c-d71565ea58c3",
-        "name": "Metalwork"
+        "name": "Metalwork",
+        "names": {
+          "ar": "مشغولات معدنية",
+          "en": "Metalwork",
+          "fr": "Ferronerie",
+          "es": "Metalistería"
+        }
       },
       {
         "id": "80c45a07-c4a2-5ddb-acad-8a2515210c35",
@@ -11274,7 +12163,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/45ccc1b2-62ae-540c-ba7c-d71565ea58c3",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "8e300d79-4817-50a1-b165-8b85dbc28a20",
@@ -11285,7 +12180,13 @@
         "site": "arms-armoury",
         "url": "https://museumwithnofrontiers.github.io/arms-armoury/#/",
         "item_url": "https://museumwithnofrontiers.github.io/arms-armoury/#/item/45ccc1b2-62ae-540c-ba7c-d71565ea58c3",
-        "name": "Arms and Armoury"
+        "name": "Arms and Armoury",
+        "names": {
+          "ar": "أسلحة ودروع",
+          "en": "Arms and Armoury",
+          "fr": "Ames et armurerie",
+          "es": "Armas y armería"
+        }
       }
     ],
     "exhibition_references": [],
@@ -11357,7 +12258,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/73f4a4f9-8cfd-5f85-a924-2c195b759a02",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -11438,7 +12345,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/d8485705-6651-5c21-827a-734aefe3094a",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -11449,7 +12362,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/d8485705-6651-5c21-827a-734aefe3094a",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -11529,7 +12448,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/682151ea-b868-58d5-b8ec-02e36a56276f",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -11540,7 +12465,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/682151ea-b868-58d5-b8ec-02e36a56276f",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -11621,7 +12552,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/109c897b-cb5d-5bc6-9360-7b2423876f34",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [
@@ -11735,7 +12672,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/60799836-0950-5426-b9f2-6f8fbdaa9f72",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -11746,7 +12689,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/60799836-0950-5426-b9f2-6f8fbdaa9f72",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -11809,7 +12758,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/cdec0b9e-508c-5b60-8df7-7a003023f3fe",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [],
@@ -11891,7 +12846,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/e6cf18df-e25d-5b11-980d-12274cacd23c",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -11902,7 +12863,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/e6cf18df-e25d-5b11-980d-12274cacd23c",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -11980,7 +12947,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/0fa95d00-46ca-5bec-8348-9b86a0617d78",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -11991,7 +12964,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/0fa95d00-46ca-5bec-8348-9b86a0617d78",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       },
       {
         "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
@@ -12002,7 +12981,10 @@
         "site": "the-hijaz-railway",
         "url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/item/0fa95d00-46ca-5bec-8348-9b86a0617d78",
-        "name": "The Hijaz Railway"
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       }
     ],
     "exhibition_references": [
@@ -12146,7 +13128,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/1e2be9c1-6927-592d-9052-ed69ed5754c4",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -12157,7 +13145,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/1e2be9c1-6927-592d-9052-ed69ed5754c4",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -12268,28 +13262,6 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/202097f0-f5d2-5953-889d-9ac02af60426"
       },
       {
-        "id": "eb797dee-46d6-5927-9b28-91cd43374b40",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:ma:Mon01:4",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "صكت  القطعة النقدية في عهد الموحدين الذين بنوا مسجد الكتبية.",
-          "en": "This coin was minted under the Almohad dynasty, which built the Kutubiya Mosque.",
-          "fr": "Cette pièce a été frappée sous le règne de la dynastie almohade qui a construit la mosquée Koutoubiya, la mosquée Hassan, la Giralda.",
-          "es": "Esta moneda fue acuñada por la dinastía almohade que construyó la mezquita Kutubiya."
-        },
-        "names": {
-          "ar": "مسجد الكتبية.",
-          "en": "Kutubiya Mosque.",
-          "fr": "Mosquée Koutoubiya.",
-          "es": "Mezquita Kutubiya."
-        },
-        "country_id": "mar",
-        "image": "https://inventory.metanull.eu/pub/f7e00ea7-228d-5992-8cd2-d658e8e6a8be.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/eb797dee-46d6-5927-9b28-91cd43374b40"
-      },
-      {
         "id": "12bae6d3-94c8-5cf9-9fd6-ebd8d724da67",
         "type": "monument",
         "backward_compatibility": "mwnf3:monuments:ISL:ma:Mon01:8",
@@ -12310,6 +13282,28 @@
         "country_id": "mar",
         "image": "https://inventory.metanull.eu/pub/599b46f9-dec7-5d45-8323-f8bd7e23f8b7.jpg",
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/12bae6d3-94c8-5cf9-9fd6-ebd8d724da67"
+      },
+      {
+        "id": "eb797dee-46d6-5927-9b28-91cd43374b40",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:ma:Mon01:4",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "صكت  القطعة النقدية في عهد الموحدين الذين بنوا مسجد الكتبية.",
+          "en": "This coin was minted under the Almohad dynasty, which built the Kutubiya Mosque.",
+          "fr": "Cette pièce a été frappée sous le règne de la dynastie almohade qui a construit la mosquée Koutoubiya, la mosquée Hassan, la Giralda.",
+          "es": "Esta moneda fue acuñada por la dinastía almohade que construyó la mezquita Kutubiya."
+        },
+        "names": {
+          "ar": "مسجد الكتبية.",
+          "en": "Kutubiya Mosque.",
+          "fr": "Mosquée Koutoubiya.",
+          "es": "Mezquita Kutubiya."
+        },
+        "country_id": "mar",
+        "image": "https://inventory.metanull.eu/pub/f7e00ea7-228d-5992-8cd2-d658e8e6a8be.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/eb797dee-46d6-5927-9b28-91cd43374b40"
       },
       {
         "id": "c4f183be-6942-575f-9ae0-ce28b3134f1f",
@@ -12341,7 +13335,13 @@
         "site": "jewellery",
         "url": "https://museumwithnofrontiers.github.io/jewellery/#/",
         "item_url": "https://museumwithnofrontiers.github.io/jewellery/#/item/603d37ce-f178-5cd4-9e44-f5656d6bd87a",
-        "name": "Jewellery"
+        "name": "Jewellery",
+        "names": {
+          "ar": "مجوهرات",
+          "en": "Jewellery",
+          "fr": "Bijoux",
+          "es": "Joyería"
+        }
       },
       {
         "id": "80c45a07-c4a2-5ddb-acad-8a2515210c35",
@@ -12352,7 +13352,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/603d37ce-f178-5cd4-9e44-f5656d6bd87a",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9642e7a5-e60a-5bb5-a1cb-2adcd44334b5",
@@ -12363,7 +13369,13 @@
         "site": "calligraphy",
         "url": "https://museumwithnofrontiers.github.io/calligraphy/#/",
         "item_url": "https://museumwithnofrontiers.github.io/calligraphy/#/item/603d37ce-f178-5cd4-9e44-f5656d6bd87a",
-        "name": "Calligraphy"
+        "name": "Calligraphy",
+        "names": {
+          "ar": "تخطيط",
+          "en": "Calligraphy",
+          "fr": "Calligraphie",
+          "es": "Caligrafía"
+        }
       }
     ],
     "exhibition_references": [],
@@ -12444,7 +13456,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/653ec3ae-d9cd-5520-a956-95f7ae1a6d21",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [
@@ -12540,7 +13558,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/acb79c9e-f29c-5626-8066-8df986232d22",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       },
       {
         "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
@@ -12551,7 +13575,10 @@
         "site": "the-hijaz-railway",
         "url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/",
         "item_url": "https://museumwithnofrontiers.github.io/the-hijaz-railway/#/item/acb79c9e-f29c-5626-8066-8df986232d22",
-        "name": "The Hijaz Railway"
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
       },
       {
         "id": "a2ec5a6a-948f-53c6-b330-02eac4cab1c2",
@@ -12562,7 +13589,13 @@
         "site": "photographs",
         "url": "https://museumwithnofrontiers.github.io/photographs/#/",
         "item_url": "https://museumwithnofrontiers.github.io/photographs/#/item/acb79c9e-f29c-5626-8066-8df986232d22",
-        "name": "Photographs"
+        "name": "Photographs",
+        "names": {
+          "ar": "صور",
+          "en": "Photographs",
+          "fr": "Photographie",
+          "es": "Fotografías"
+        }
       }
     ],
     "exhibition_references": [
@@ -12669,7 +13702,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/30b913ab-d3b2-56b2-ac63-f81083c8e870",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [
@@ -12816,7 +13855,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/f055e40d-1750-5d91-b228-ce1475837c25",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [
@@ -12927,7 +13972,13 @@
         "site": "coins-medals",
         "url": "https://museumwithnofrontiers.github.io/coins-medals/#/",
         "item_url": "https://museumwithnofrontiers.github.io/coins-medals/#/item/9fa1fbea-a4e2-5d50-9509-67fa9073a9d8",
-        "name": "Coins and Medals"
+        "name": "Coins and Medals",
+        "names": {
+          "ar": "قطع نقدية و قلائد",
+          "en": "Coins and Medals",
+          "fr": "Monnaies et médailles",
+          "es": "Monedas y medallas"
+        }
       }
     ],
     "exhibition_references": [
