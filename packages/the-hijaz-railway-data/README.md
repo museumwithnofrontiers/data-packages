@@ -1,6 +1,6 @@
 # @museumwnf/the-hijaz-railway-data
 
-Static data export — projects: the_hijaz_railway.
+Static data export — projects: the-hijaz-railway.
 
 ## Installation
 

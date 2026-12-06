@@ -1,6 +1,6 @@
 # @museumwnf/the-table-is-set-data
 
-Static data export — projects: the_table_is_set.
+Static data export — projects: the-table-is-set.
 
 ## Installation
 

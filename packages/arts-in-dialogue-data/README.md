@@ -1,6 +1,6 @@
 # @museumwnf/arts-in-dialogue-data
 
-Static data export — projects: arts_in_dialogue.
+Static data export — projects: arts-in-dialogue.
 
 ## Installation
 

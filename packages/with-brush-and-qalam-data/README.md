@@ -1,6 +1,6 @@
 # @museumwnf/with-brush-and-qalam-data
 
-Static data export — projects: with_brush_and_qalam.
+Static data export — projects: with-brush-and-qalam.
 
 ## Installation
 
