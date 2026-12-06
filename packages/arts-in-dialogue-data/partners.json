@@ -18,7 +18,8 @@
       "name": "Explore Islamic Art Collections",
       "backward_compatibility": "mwnf3:projects:EPM",
       "level": "partner",
-      "exhibition": false
+      "exhibition": false,
+      "tone": "isl"
     },
     "item_count": 3,
     "featured": false,
@@ -28,18 +29,18 @@
     ],
     "contact_persons": [
       {
-        "fax": "+43 1 53410 296",
         "name": "Andreas Fingernagel",
+        "title": "Sammlung von Handschriften und alten Drucken",
         "email": "Andreas.Fingernagel@onb.ac.at",
         "phone": "+43 1 53410 290",
-        "title": "Sammlung von Handschriften und alten Drucken"
+        "fax": "+43 1 53410 296"
       },
       {
-        "fax": "+43 1 534 10 820",
         "name": "Peter Prokop",
+        "title": "Bildarchiv und Grafiksammlung",
         "email": "peter.prokop@onb.ac.at",
         "phone": "+43 1 534 10 333",
-        "title": "Bildarchiv und Grafiksammlung"
+        "fax": "+43 1 534 10 820"
       }
     ],
     "additional_urls": [],
@@ -94,7 +95,8 @@
       "name": "Discover Baroque Art",
       "backward_compatibility": "mwnf3:projects:BAR",
       "level": null,
-      "exhibition": false
+      "exhibition": false,
+      "tone": "dba"
     },
     "item_count": 3,
     "featured": false,
@@ -125,7 +127,8 @@
       "name": "Sharing History",
       "backward_compatibility": "mwnf3_sharing_history:sh_projects:awe",
       "level": "associated_partner",
-      "exhibition": false
+      "exhibition": false,
+      "tone": "awe"
     },
     "item_count": 1,
     "featured": false,
@@ -154,7 +157,8 @@
       "name": "The Table Is Set",
       "backward_compatibility": "mwnf3:projects:EXTHE",
       "level": "partner",
-      "exhibition": true
+      "exhibition": true,
+      "tone": "exh"
     },
     "item_count": 1,
     "featured": false,
@@ -164,9 +168,9 @@
     "contact_persons": [
       {
         "name": "Emin Suleymanov",
+        "title": "International relations",
         "email": "fcbemin@gmail.com",
-        "phone": "+994 50 5532727",
-        "title": "International relations"
+        "phone": "+994 50 5532727"
       }
     ],
     "additional_urls": [],
@@ -210,7 +214,7 @@
     "latitude": 49.596025,
     "longitude": 17.256259,
     "map_zoom": 16,
-    "monument_item_id": null,
+    "monument_item_id": "220ba992-b4d8-55ec-adf1-85774276b650",
     "level": null,
     "parent_id": null,
     "project_uuids": [
@@ -221,7 +225,8 @@
       "name": "Discover Baroque Art",
       "backward_compatibility": "mwnf3:projects:BAR",
       "level": "associated_partner",
-      "exhibition": false
+      "exhibition": false,
+      "tone": "dba"
     },
     "item_count": 1,
     "featured": false,
@@ -230,11 +235,11 @@
     ],
     "contact_persons": [
       {
-        "fax": "+420 585 223 166",
         "name": "Tomáš Kasal",
+        "title": "Public Relations",
         "email": "kasal@muo.cz",
         "phone": "+420 585 514 282",
-        "title": "Public Relations"
+        "fax": "+420 585 223 166"
       }
     ],
     "additional_urls": [],
@@ -289,7 +294,8 @@
       "name": "With Brush and Qalam",
       "backward_compatibility": "mwnf3:projects:EXWIT",
       "level": "partner",
-      "exhibition": true
+      "exhibition": true,
+      "tone": "exh"
     },
     "item_count": 8,
     "featured": false,
@@ -356,7 +362,8 @@
       "name": "Explore Islamic Art Collections",
       "backward_compatibility": "mwnf3:projects:EPM",
       "level": "partner",
-      "exhibition": false
+      "exhibition": false,
+      "tone": "isl"
     },
     "item_count": 1,
     "featured": false,
@@ -367,8 +374,8 @@
     "contact_persons": [
       {
         "name": "Wibke Schrape",
-        "email": "wibke.schrape@mkg-hamburg.de",
-        "title": "Head of East Asian Department"
+        "title": "Head of East Asian Department",
+        "email": "wibke.schrape@mkg-hamburg.de"
       }
     ],
     "additional_urls": [],
@@ -423,7 +430,8 @@
       "name": "Sharing History",
       "backward_compatibility": "mwnf3_sharing_history:sh_projects:awe",
       "level": "associated_partner",
-      "exhibition": false
+      "exhibition": false,
+      "tone": "awe"
     },
     "item_count": 1,
     "featured": false,
@@ -458,7 +466,7 @@
     "latitude": 47.83889864,
     "longitude": 11.1441493,
     "map_zoom": 17,
-    "monument_item_id": null,
+    "monument_item_id": "e9dbb25f-8239-52d8-a031-385ec5c17000",
     "level": null,
     "parent_id": null,
     "project_uuids": [
@@ -469,7 +477,8 @@
       "name": "Discover Baroque Art",
       "backward_compatibility": "mwnf3:projects:BAR",
       "level": "partner",
-      "exhibition": false
+      "exhibition": false,
+      "tone": "dba"
     },
     "item_count": 1,
     "featured": false,
@@ -478,10 +487,10 @@
     ],
     "contact_persons": [
       {
-        "fax": "+49 881 682299",
         "name": "Reinhardt Helm PhD",
         "email": "stadtmuseum@weilheim.de",
-        "phone": "+49 881 682600"
+        "phone": "+49 881 682600",
+        "fax": "+49 881 682299"
       }
     ],
     "additional_urls": [],
@@ -536,7 +545,8 @@
       "name": "Discover Islamic Art",
       "backward_compatibility": "mwnf3:projects:ISL",
       "level": null,
-      "exhibition": false
+      "exhibition": false,
+      "tone": "isl"
     },
     "item_count": 1,
     "featured": false,
@@ -589,7 +599,8 @@
       "name": "Discover Islamic Art",
       "backward_compatibility": "mwnf3:projects:ISL",
       "level": null,
-      "exhibition": false
+      "exhibition": false,
+      "tone": "isl"
     },
     "item_count": 2,
     "featured": false,
@@ -627,7 +638,8 @@
       "name": "Water in Islam",
       "backward_compatibility": "mwnf3:projects:GalEx6",
       "level": "partner",
-      "exhibition": true
+      "exhibition": true,
+      "tone": "exh"
     },
     "item_count": 1,
     "featured": false,
@@ -687,7 +699,8 @@
       "name": "The Table Is Set",
       "backward_compatibility": "mwnf3:projects:EXTHE",
       "level": "partner",
-      "exhibition": true
+      "exhibition": true,
+      "tone": "exh"
     },
     "item_count": 1,
     "featured": false,
@@ -748,7 +761,8 @@
       "name": "The Use Of Colours In Art",
       "backward_compatibility": "mwnf3:projects:EXHCOLOUR",
       "level": "partner",
-      "exhibition": true
+      "exhibition": true,
+      "tone": "exh"
     },
     "item_count": 1,
     "featured": false,
@@ -808,7 +822,8 @@
       "name": "The Table Is Set",
       "backward_compatibility": "mwnf3:projects:EXTHE",
       "level": "partner",
-      "exhibition": true
+      "exhibition": true,
+      "tone": "exh"
     },
     "item_count": 1,
     "featured": false,
@@ -817,11 +832,11 @@
     ],
     "contact_persons": [
       {
-        "fax": "+30 210 322 5550",
         "name": "Mina Moraitou",
+        "title": "Curator",
         "email": "mina@benaki.gr",
         "phone": "+30 210 3251314",
-        "title": "Curator"
+        "fax": "+30 210 322 5550"
       }
     ],
     "additional_urls": [],
@@ -876,7 +891,8 @@
       "name": "Discover Baroque Art",
       "backward_compatibility": "mwnf3:projects:BAR",
       "level": "partner",
-      "exhibition": false
+      "exhibition": false,
+      "tone": "dba"
     },
     "item_count": 2,
     "featured": false,
@@ -896,7 +912,7 @@
     "latitude": 45.8094338,
     "longitude": 15.9686207,
     "map_zoom": 17,
-    "monument_item_id": null,
+    "monument_item_id": "85e90cd5-3513-53ca-a96e-7427403e72cc",
     "level": null,
     "parent_id": null,
     "project_uuids": [
@@ -907,7 +923,8 @@
       "name": "Discover Baroque Art",
       "backward_compatibility": "mwnf3:projects:BAR",
       "level": "partner",
-      "exhibition": false
+      "exhibition": false,
+      "tone": "dba"
     },
     "item_count": 1,
     "featured": true,
@@ -916,17 +933,17 @@
     ],
     "contact_persons": [
       {
-        "fax": "+385 1 4828088",
         "name": "Miroslav Gašparović",
+        "title": "Director",
         "email": "miroslav.gasparovic@muo.hr",
         "phone": "+385 1 4882118",
-        "title": "Director"
+        "fax": "+385 1 4828088"
       },
       {
         "name": "Jasmina Fuckan",
+        "title": "Senior Curator, Head of the Ivory Collection and Sculpture Collection",
         "email": "jasmina.fuckan@muo.hr",
-        "phone": "+385 1 4882143",
-        "title": "Senior Curator, Head of the Ivory Collection and Sculpture Collection"
+        "phone": "+385 1 4882143"
       }
     ],
     "additional_urls": [
@@ -993,7 +1010,7 @@
     "latitude": 47.495178,
     "longitude": 19.0406479,
     "map_zoom": 16,
-    "monument_item_id": null,
+    "monument_item_id": "9690ffe8-db61-5283-8896-a847ee413f00",
     "level": null,
     "parent_id": null,
     "project_uuids": [
@@ -1004,7 +1021,8 @@
       "name": "Discover Baroque Art",
       "backward_compatibility": "mwnf3:projects:BAR",
       "level": "partner",
-      "exhibition": false
+      "exhibition": false,
+      "tone": "dba"
     },
     "item_count": 1,
     "featured": false,
@@ -1013,11 +1031,11 @@
     ],
     "contact_persons": [
       {
-        "fax": "+36 1 487 8872",
         "name": "Beatrix Basics",
+        "title": "Deputy Director",
         "email": "basics.beatrix@mail.btm.hu",
         "phone": "+36 20 2150089",
-        "title": "Deputy Director"
+        "fax": "+36 1 487 8872"
       }
     ],
     "additional_urls": [],
@@ -1072,7 +1090,8 @@
       "name": "Sharing History",
       "backward_compatibility": "mwnf3_sharing_history:sh_projects:awe",
       "level": "associated_partner",
-      "exhibition": false
+      "exhibition": false,
+      "tone": "awe"
     },
     "item_count": 1,
     "featured": false,
@@ -1118,7 +1137,8 @@
       "name": "Discover Baroque Art",
       "backward_compatibility": "mwnf3:projects:BAR",
       "level": "partner",
-      "exhibition": false
+      "exhibition": false,
+      "tone": "dba"
     },
     "item_count": 1,
     "featured": false,
@@ -1128,17 +1148,17 @@
     ],
     "contact_persons": [
       {
-        "fax": "+39 06 6766 5282",
         "name": "Dr Valerio de Nardo, Head of Department",
+        "title": "Cultural Department",
         "email": "v.denardo@cittametropolitanaroma.gov.it",
         "phone": "+39 06 6766 5254",
-        "title": "Cultural Department"
+        "fax": "+39 06 6766 5282"
       },
       {
-        "fax": "+39 06 6766 5386",
         "name": "Arch. Maria Cristina Scalera",
         "email": "m.scalera@cittametropolitanaroma.gov.it",
-        "phone": "+39 06 6766 5301/5302"
+        "phone": "+39 06 6766 5301/5302",
+        "fax": "+39 06 6766 5386"
       }
     ],
     "additional_urls": [
@@ -1186,7 +1206,7 @@
     "latitude": 31.954174,
     "longitude": 35.934262,
     "map_zoom": 16,
-    "monument_item_id": null,
+    "monument_item_id": "df913fa5-3f9b-5c51-9bf4-bc85e3b516b6",
     "level": null,
     "parent_id": null,
     "project_uuids": [
@@ -1197,7 +1217,8 @@
       "name": "Discover Islamic Art",
       "backward_compatibility": "mwnf3:projects:ISL",
       "level": "partner",
-      "exhibition": false
+      "exhibition": false,
+      "tone": "isl"
     },
     "item_count": 1,
     "featured": true,
@@ -1209,16 +1230,16 @@
     ],
     "contact_persons": [
       {
-        "fax": "+962 6 461 9768",
         "name": "Mr Abdulraheem Abu Hazeem",
+        "title": "Director",
         "phone": "+962 6 463 8795",
-        "title": "Director"
+        "fax": "+962 6 461 9768"
       },
       {
         "name": "Mr Abdel Rahim Al-Dwikat",
+        "title": "Curator",
         "email": "abed_hazeem@yahoo.com",
-        "phone": "+962 7 96 86 00 27 (mobile)",
-        "title": "Curator"
+        "phone": "+962 7 96 86 00 27 (mobile)"
       }
     ],
     "additional_urls": [
@@ -1277,7 +1298,8 @@
       "name": "Discover Islamic Art",
       "backward_compatibility": "mwnf3:projects:ISL",
       "level": "partner",
-      "exhibition": false
+      "exhibition": false,
+      "tone": "isl"
     },
     "item_count": 1,
     "featured": false,
@@ -1337,7 +1359,8 @@
       "name": "Discover Islamic Art",
       "backward_compatibility": "mwnf3:projects:ISL",
       "level": null,
-      "exhibition": false
+      "exhibition": false,
+      "tone": "isl"
     },
     "item_count": 1,
     "featured": false,
@@ -1353,11 +1376,11 @@
     ],
     "contact_persons": [
       {
-        "fax": "+212 537 274 002",
         "name": "Fouad Mahdaoui",
+        "title": "Direction du Patrimoine culturel",
         "email": "fouadmahdaoui@outlook.com",
         "phone": "+212 665 232 309",
-        "title": "Direction du Patrimoine culturel"
+        "fax": "+212 537 274 002"
       }
     ],
     "additional_urls": [],
@@ -1398,7 +1421,8 @@
       "name": "Sharing History",
       "backward_compatibility": "mwnf3_sharing_history:sh_projects:awe",
       "level": "partner",
-      "exhibition": false
+      "exhibition": false,
+      "tone": "awe"
     },
     "item_count": 1,
     "featured": false,
@@ -1407,10 +1431,10 @@
     ],
     "contact_persons": [
       {
-        "fax": "+389 2 3116 439",
         "name": "Nada Andonovska",
+        "title": "Public Relations Officer",
         "phone": "+389 75 288 238",
-        "title": "Public Relations Officer"
+        "fax": "+389 2 3116 439"
       }
     ],
     "additional_urls": [],
@@ -1465,7 +1489,8 @@
       "name": "The Table Is Set",
       "backward_compatibility": "mwnf3:projects:EXTHE",
       "level": "partner",
-      "exhibition": true
+      "exhibition": true,
+      "tone": "exh"
     },
     "item_count": 1,
     "featured": false,
@@ -1525,7 +1550,8 @@
       "name": "Arts in Dialogue",
       "backward_compatibility": "mwnf3:projects:EXAID",
       "level": null,
-      "exhibition": true
+      "exhibition": true,
+      "tone": "exh"
     },
     "item_count": 1,
     "featured": false,
@@ -1563,7 +1589,8 @@
       "name": "MWNF Galleries",
       "backward_compatibility": "mwnf3:projects:GALLERIES",
       "level": "partner",
-      "exhibition": false
+      "exhibition": false,
+      "tone": "galleries"
     },
     "item_count": 1,
     "featured": false,
@@ -1573,18 +1600,18 @@
     ],
     "contact_persons": [
       {
-        "fax": "+972-2-2-2982059",
         "name": "Nazmi al Jubeh",
+        "title": "Director / Museum",
         "email": "director.museum@birzeit.edu",
         "phone": "+972-2-2982976",
-        "title": "Director / Museum"
+        "fax": "+972-2-2-2982059"
       },
       {
-        "fax": "+972-2-2-2982059",
         "name": "Ziad Yousef Hajali",
+        "title": "Art Production Manager",
         "email": "zhajali@birzeit.edu",
         "phone": "+972-2-2982976",
-        "title": "Art Production Manager"
+        "fax": "+972-2-2-2982059"
       }
     ],
     "additional_urls": [],
@@ -1639,7 +1666,8 @@
       "name": "Discover Islamic Art",
       "backward_compatibility": "mwnf3:projects:ISL",
       "level": null,
-      "exhibition": false
+      "exhibition": false,
+      "tone": "isl"
     },
     "item_count": 3,
     "featured": false,
@@ -1692,7 +1720,8 @@
       "name": "Arts in Dialogue",
       "backward_compatibility": "mwnf3:projects:EXAID",
       "level": null,
-      "exhibition": true
+      "exhibition": true,
+      "tone": "exh"
     },
     "item_count": 0,
     "featured": false,
@@ -1721,7 +1750,8 @@
       "name": "Explore Islamic Art Collections",
       "backward_compatibility": "mwnf3:projects:EPM",
       "level": "partner",
-      "exhibition": false
+      "exhibition": false,
+      "tone": "isl"
     },
     "item_count": 1,
     "featured": true,
@@ -1786,7 +1816,8 @@
       "name": "The Table Is Set",
       "backward_compatibility": "mwnf3:projects:EXTHE",
       "level": "partner",
-      "exhibition": true
+      "exhibition": true,
+      "tone": "exh"
     },
     "item_count": 1,
     "featured": false,
@@ -1795,11 +1826,11 @@
     ],
     "contact_persons": [
       {
-        "fax": "+381 11 2629 121",
         "name": "Biljana Crvenković",
+        "title": "Senior Curator / Ceramics, Glass and Porcelain Collection",
         "email": "biljana.crvenkovic@mpu.rs",
         "phone": "+381 11 2626 494",
-        "title": "Senior Curator / Ceramics, Glass and Porcelain Collection"
+        "fax": "+381 11 2629 121"
       }
     ],
     "additional_urls": [],
@@ -1854,7 +1885,8 @@
       "name": "The Table Is Set",
       "backward_compatibility": "mwnf3:projects:EXTHE",
       "level": "partner",
-      "exhibition": true
+      "exhibition": true,
+      "tone": "exh"
     },
     "item_count": 1,
     "featured": false,
@@ -1864,9 +1896,9 @@
     "contact_persons": [
       {
         "name": "Naci Bakırcı",
+        "title": "Museum Director",
         "email": "naci.bakirci@ktb.gov.tr",
-        "phone": "90 (332) 351-1215",
-        "title": "Museum Director"
+        "phone": "90 (332) 351-1215"
       }
     ],
     "additional_urls": [],
@@ -1907,7 +1939,8 @@
       "name": "Explore Islamic Art Collections",
       "backward_compatibility": "mwnf3:projects:EPM",
       "level": "partner",
-      "exhibition": false
+      "exhibition": false,
+      "tone": "isl"
     },
     "item_count": 1,
     "featured": false,
@@ -1919,11 +1952,11 @@
     ],
     "contact_persons": [
       {
-        "fax": "+38044 2350206",
         "name": "Hanna Rudyk",
+        "title": "Deputy Director on Education, Curator of Islamic Arts",
         "email": "anyarudyck@ukr.net",
         "phone": "+38044 2355269",
-        "title": "Deputy Director on Education, Curator of Islamic Arts"
+        "fax": "+38044 2350206"
       }
     ],
     "additional_urls": [],
@@ -1978,7 +2011,8 @@
       "name": "Explore Islamic Art Collections",
       "backward_compatibility": "mwnf3:projects:EPM",
       "level": "partner",
-      "exhibition": false
+      "exhibition": false,
+      "tone": "isl"
     },
     "item_count": 1,
     "featured": true,
@@ -1989,9 +2023,9 @@
     "contact_persons": [
       {
         "name": "Linda Komaroff",
+        "title": "Curator of Islamic Art and Department Head, Art of the Middle East",
         "email": "middleeastart@lacma.org",
-        "phone": "323 857 6011",
-        "title": "Curator of Islamic Art and Department Head, Art of the Middle East"
+        "phone": "323 857 6011"
       }
     ],
     "additional_urls": [

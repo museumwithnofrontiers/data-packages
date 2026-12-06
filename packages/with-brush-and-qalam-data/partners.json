@@ -18,7 +18,8 @@
       "name": "With Brush and Qalam",
       "backward_compatibility": "mwnf3:projects:EXWIT",
       "level": "partner",
-      "exhibition": true
+      "exhibition": true,
+      "tone": "exh"
     },
     "item_count": 30,
     "featured": false,
@@ -85,7 +86,8 @@
       "name": "Explore Islamic Art Collections",
       "backward_compatibility": "mwnf3:projects:EPM",
       "level": "partner",
-      "exhibition": false
+      "exhibition": false,
+      "tone": "isl"
     },
     "item_count": 1,
     "featured": false,
@@ -96,8 +98,8 @@
     "contact_persons": [
       {
         "name": "Nahla Nassar",
-        "email": "info@nourhouse.com",
-        "title": "Curator & Registrar"
+        "title": "Curator & Registrar",
+        "email": "info@nourhouse.com"
       }
     ],
     "additional_urls": [],
@@ -138,7 +140,8 @@
       "name": "Explore Islamic Art Collections",
       "backward_compatibility": "mwnf3:projects:EPM",
       "level": "partner",
-      "exhibition": false
+      "exhibition": false,
+      "tone": "isl"
     },
     "item_count": 1,
     "featured": true,
@@ -213,7 +216,8 @@
       "name": "Explore Islamic Art Collections",
       "backward_compatibility": "mwnf3:projects:EPM",
       "level": "partner",
-      "exhibition": false
+      "exhibition": false,
+      "tone": "isl"
     },
     "item_count": 2,
     "featured": false,

@@ -1,6 +1,6 @@
 # @museumwnf/the-use-of-colours-in-art-data
 
-Static data export — projects: the_use_of_colours_in_art.
+Static data export — projects: the-use-of-colours-in-art.
 
 ## Installation
 

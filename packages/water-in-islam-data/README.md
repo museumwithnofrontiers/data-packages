@@ -1,6 +1,6 @@
 # @museumwnf/water-in-islam-data
 
-Static data export — projects: water_in_islam.
+Static data export — projects: water-in-islam.
 
 ## Installation
 

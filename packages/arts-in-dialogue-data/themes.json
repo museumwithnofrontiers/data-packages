@@ -168,32 +168,7 @@
             "parent_in_package": true,
             "display_order": 8,
             "image_url": "https://inventory.metanull.eu/pub/4b737bb1-1d3f-54f6-bcb6-76387e1e7bcb.jpg",
-            "related": [
-              {
-                "picture_item_id": "4f64e0bf-64fc-5892-a88c-4dc68c3f13e0",
-                "theme_backward_compatibility": "mwnf3_thematic_gallery:theme:47:12",
-                "descriptions": {
-                  "en": "The item depicts garments of same purpose."
-                },
-                "reciprocal_descriptions": {}
-              },
-              {
-                "picture_item_id": "cb398250-021d-5b12-9216-d89df673c152",
-                "theme_backward_compatibility": "mwnf3_thematic_gallery:theme:47:12",
-                "descriptions": {
-                  "en": "Same type of object, and is of the same nature."
-                },
-                "reciprocal_descriptions": {}
-              },
-              {
-                "picture_item_id": "d18b7f6a-6e27-5a69-adae-03299ca4744e",
-                "theme_backward_compatibility": "mwnf3_thematic_gallery:theme:47:12",
-                "descriptions": {
-                  "en": "The item is of the same purpose."
-                },
-                "reciprocal_descriptions": {}
-              }
-            ]
+            "related": []
           },
           {
             "picture_item_id": "c930f613-3892-5e46-84da-696b8994777b",
@@ -341,16 +316,7 @@
         "parent_in_package": true,
         "display_order": 1,
         "image_url": "https://inventory.metanull.eu/pub/d890fcb6-0b3b-57e3-8502-69664b930fb0.jpg",
-        "related": [
-          {
-            "picture_item_id": "4d10d489-5cd2-5f67-9c15-f31af08d9943",
-            "theme_backward_compatibility": "mwnf3_thematic_gallery:theme:52:32",
-            "descriptions": {
-              "en": "Another type of vase or ewer used during feasts."
-            },
-            "reciprocal_descriptions": {}
-          }
-        ]
+        "related": []
       },
       {
         "picture_item_id": "8e16eab4-3c56-58b3-b82b-0f97ce0952b9",
@@ -497,6 +463,7 @@
             "related": [
               {
                 "picture_item_id": "e42b5f6d-1f1e-529e-8169-b651efab4460",
+                "theme_id": "1826fa81-ee6a-5e98-965e-61202d3b459f",
                 "theme_backward_compatibility": "mwnf3_thematic_gallery:theme:54:6",
                 "descriptions": {},
                 "reciprocal_descriptions": {}
@@ -521,13 +488,15 @@
             "image_url": "https://inventory.metanull.eu/pub/db537b4e-4443-5ea7-83d1-7c4d26618410.jpg",
             "related": [
               {
-                "picture_item_id": "372ff1a6-aeec-540c-9408-e2079a5d4451",
+                "picture_item_id": "29810752-515b-5537-a6d4-a7c39a100e40",
+                "theme_id": "1826fa81-ee6a-5e98-965e-61202d3b459f",
                 "theme_backward_compatibility": "mwnf3_thematic_gallery:theme:54:6",
                 "descriptions": {},
                 "reciprocal_descriptions": {}
               },
               {
-                "picture_item_id": "29810752-515b-5537-a6d4-a7c39a100e40",
+                "picture_item_id": "372ff1a6-aeec-540c-9408-e2079a5d4451",
+                "theme_id": "1826fa81-ee6a-5e98-965e-61202d3b459f",
                 "theme_backward_compatibility": "mwnf3_thematic_gallery:theme:54:6",
                 "descriptions": {},
                 "reciprocal_descriptions": {}
@@ -564,17 +533,17 @@
         ],
         "media": [
           {
-            "type": "audio",
-            "title": "Test Audio",
-            "description": null,
-            "url": "https://audio.com/carmen-1796670357757225/audio/sandy-beach-calm-waves-water-nature-sounds-8052",
-            "language": "en"
-          },
-          {
             "type": "video",
             "title": "Test V3: Discover Islamic Art: Turko-Balkan Architecture",
             "description": null,
             "url": "https://www.youtube.com/watch?v=DGUyxJd6vuM",
+            "language": "en"
+          },
+          {
+            "type": "audio",
+            "title": "Test Audio",
+            "description": null,
+            "url": "https://audio.com/carmen-1796670357757225/audio/sandy-beach-calm-waves-water-nature-sounds-8052",
             "language": "en"
           }
         ]
@@ -611,32 +580,7 @@
             "parent_in_package": true,
             "display_order": 3,
             "image_url": "https://inventory.metanull.eu/pub/4b737bb1-1d3f-54f6-bcb6-76387e1e7bcb.jpg",
-            "related": [
-              {
-                "picture_item_id": "4f64e0bf-64fc-5892-a88c-4dc68c3f13e0",
-                "theme_backward_compatibility": "mwnf3_thematic_gallery:theme:47:12",
-                "descriptions": {
-                  "en": "The item depicts garments of same purpose."
-                },
-                "reciprocal_descriptions": {}
-              },
-              {
-                "picture_item_id": "cb398250-021d-5b12-9216-d89df673c152",
-                "theme_backward_compatibility": "mwnf3_thematic_gallery:theme:47:12",
-                "descriptions": {
-                  "en": "Same type of object, and is of the same nature."
-                },
-                "reciprocal_descriptions": {}
-              },
-              {
-                "picture_item_id": "d18b7f6a-6e27-5a69-adae-03299ca4744e",
-                "theme_backward_compatibility": "mwnf3_thematic_gallery:theme:47:12",
-                "descriptions": {
-                  "en": "The item is of the same purpose."
-                },
-                "reciprocal_descriptions": {}
-              }
-            ]
+            "related": []
           },
           {
             "picture_item_id": "54fbc458-0ca5-588a-a0cd-d5d62ccfb111",
@@ -747,16 +691,7 @@
         "parent_in_package": true,
         "display_order": 4,
         "image_url": "https://inventory.metanull.eu/pub/d890fcb6-0b3b-57e3-8502-69664b930fb0.jpg",
-        "related": [
-          {
-            "picture_item_id": "4d10d489-5cd2-5f67-9c15-f31af08d9943",
-            "theme_backward_compatibility": "mwnf3_thematic_gallery:theme:52:32",
-            "descriptions": {
-              "en": "Another type of vase or ewer used during feasts."
-            },
-            "reciprocal_descriptions": {}
-          }
-        ]
+        "related": []
       },
       {
         "picture_item_id": "0da21ea7-7831-5160-ab4f-babb2cfb1188",
@@ -831,7 +766,8 @@
             "related": [
               {
                 "picture_item_id": "372ff1a6-aeec-540c-9408-e2079a5d4451",
-                "theme_backward_compatibility": "mwnf3_thematic_gallery:theme:54:8",
+                "theme_id": "1826fa81-ee6a-5e98-965e-61202d3b459f",
+                "theme_backward_compatibility": "mwnf3_thematic_gallery:theme:54:6",
                 "descriptions": {},
                 "reciprocal_descriptions": {}
               }
@@ -876,26 +812,23 @@
         "image_url": "https://inventory.metanull.eu/pub/020d54b3-5bc5-53f9-9a1c-c6fb20762341.jpg",
         "related": [
           {
-            "picture_item_id": "8c39affa-7959-553b-8c8a-ee261f0232f9",
-            "theme_backward_compatibility": "mwnf3_thematic_gallery:theme:54:11",
+            "picture_item_id": "0e44c339-1aaa-5553-a63d-b8fa65c192d7",
             "descriptions": {
-              "en": "Relating the two items"
+              "en": "Relating the items"
             },
             "reciprocal_descriptions": {}
           },
           {
             "picture_item_id": "18785363-926c-5d10-a843-2578f2ef4f6f",
-            "theme_backward_compatibility": "mwnf3_thematic_gallery:theme:54:11",
             "descriptions": {
               "en": "Relating the items"
             },
             "reciprocal_descriptions": {}
           },
           {
-            "picture_item_id": "0e44c339-1aaa-5553-a63d-b8fa65c192d7",
-            "theme_backward_compatibility": "mwnf3_thematic_gallery:theme:54:11",
+            "picture_item_id": "8c39affa-7959-553b-8c8a-ee261f0232f9",
             "descriptions": {
-              "en": "Relating the items"
+              "en": "Relating the two items"
             },
             "reciprocal_descriptions": {}
           }
@@ -965,26 +898,23 @@
             "image_url": "https://inventory.metanull.eu/pub/020d54b3-5bc5-53f9-9a1c-c6fb20762341.jpg",
             "related": [
               {
-                "picture_item_id": "8c39affa-7959-553b-8c8a-ee261f0232f9",
-                "theme_backward_compatibility": "mwnf3_thematic_gallery:theme:54:11",
+                "picture_item_id": "0e44c339-1aaa-5553-a63d-b8fa65c192d7",
                 "descriptions": {
-                  "en": "Relating the two items"
+                  "en": "Relating the items"
                 },
                 "reciprocal_descriptions": {}
               },
               {
                 "picture_item_id": "18785363-926c-5d10-a843-2578f2ef4f6f",
-                "theme_backward_compatibility": "mwnf3_thematic_gallery:theme:54:11",
                 "descriptions": {
                   "en": "Relating the items"
                 },
                 "reciprocal_descriptions": {}
               },
               {
-                "picture_item_id": "0e44c339-1aaa-5553-a63d-b8fa65c192d7",
-                "theme_backward_compatibility": "mwnf3_thematic_gallery:theme:54:11",
+                "picture_item_id": "8c39affa-7959-553b-8c8a-ee261f0232f9",
                 "descriptions": {
-                  "en": "Relating the items"
+                  "en": "Relating the two items"
                 },
                 "reciprocal_descriptions": {}
               }
