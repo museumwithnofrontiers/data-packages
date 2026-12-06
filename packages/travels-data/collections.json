@@ -38,7 +38,7 @@
     "backward_compatibility": "mwnf3_travels:trail:GPA:pt:1",
     "parent_id": "b060061b-3d00-5d0c-a6b6-02a027a226d7",
     "country_id": "prt",
-    "display_order": null,
+    "display_order": 1,
     "latitude": null,
     "longitude": null,
     "map_zoom": null,
@@ -90,7 +90,7 @@
     "backward_compatibility": "mwnf3_travels:trail:IAM:dz:1",
     "parent_id": "b060061b-3d00-5d0c-a6b6-02a027a226d7",
     "country_id": "dza",
-    "display_order": null,
+    "display_order": 2,
     "latitude": null,
     "longitude": null,
     "map_zoom": null,
@@ -164,7 +164,7 @@
     "backward_compatibility": "mwnf3_travels:trail:IAM:eg:1",
     "parent_id": "b060061b-3d00-5d0c-a6b6-02a027a226d7",
     "country_id": "egy",
-    "display_order": null,
+    "display_order": 3,
     "latitude": null,
     "longitude": null,
     "map_zoom": null,
@@ -975,7 +975,7 @@
     "backward_compatibility": "mwnf3_travels:trail:IAM:es:1",
     "parent_id": "b060061b-3d00-5d0c-a6b6-02a027a226d7",
     "country_id": "esp",
-    "display_order": null,
+    "display_order": 4,
     "latitude": null,
     "longitude": null,
     "map_zoom": null,
@@ -1420,7 +1420,7 @@
     "backward_compatibility": "mwnf3_travels:trail:IAM:it:1",
     "parent_id": "b060061b-3d00-5d0c-a6b6-02a027a226d7",
     "country_id": "ita",
-    "display_order": null,
+    "display_order": 5,
     "latitude": null,
     "longitude": null,
     "map_zoom": null,
@@ -1727,7 +1727,7 @@
     "backward_compatibility": "mwnf3_travels:trail:IAM:jo:1",
     "parent_id": "b060061b-3d00-5d0c-a6b6-02a027a226d7",
     "country_id": "jor",
-    "display_order": null,
+    "display_order": 6,
     "latitude": null,
     "longitude": null,
     "map_zoom": null,
@@ -2235,7 +2235,7 @@
     "backward_compatibility": "mwnf3_travels:trail:IAM:ma:1",
     "parent_id": "b060061b-3d00-5d0c-a6b6-02a027a226d7",
     "country_id": "mar",
-    "display_order": null,
+    "display_order": 7,
     "latitude": null,
     "longitude": null,
     "map_zoom": null,
@@ -2721,7 +2721,7 @@
     "backward_compatibility": "mwnf3_travels:trail:IAM:pa:1",
     "parent_id": "b060061b-3d00-5d0c-a6b6-02a027a226d7",
     "country_id": "pse",
-    "display_order": null,
+    "display_order": 8,
     "latitude": null,
     "longitude": null,
     "map_zoom": null,
@@ -3087,7 +3087,7 @@
     "backward_compatibility": "mwnf3_travels:trail:IAM:pt:1",
     "parent_id": "b060061b-3d00-5d0c-a6b6-02a027a226d7",
     "country_id": "prt",
-    "display_order": null,
+    "display_order": 9,
     "latitude": null,
     "longitude": null,
     "map_zoom": null,
@@ -3384,7 +3384,7 @@
     "backward_compatibility": "mwnf3_travels:trail:IAM:sy:1",
     "parent_id": "b060061b-3d00-5d0c-a6b6-02a027a226d7",
     "country_id": "syr",
-    "display_order": null,
+    "display_order": 10,
     "latitude": null,
     "longitude": null,
     "map_zoom": null,
@@ -3462,7 +3462,7 @@
     "backward_compatibility": "mwnf3_travels:trail:IAM:tn:1",
     "parent_id": "b060061b-3d00-5d0c-a6b6-02a027a226d7",
     "country_id": "tun",
-    "display_order": null,
+    "display_order": 11,
     "latitude": null,
     "longitude": null,
     "map_zoom": null,
@@ -3750,7 +3750,7 @@
     "backward_compatibility": "mwnf3_travels:trail:IAM:tr:1",
     "parent_id": "b060061b-3d00-5d0c-a6b6-02a027a226d7",
     "country_id": "tur",
-    "display_order": null,
+    "display_order": 12,
     "latitude": null,
     "longitude": null,
     "map_zoom": null,
@@ -7391,16 +7391,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/b7dadd3a-be2c-5171-980d-789eb051e230.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/f0885676-213a-5e0f-9052-74b0d1e7da4c.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "292e733d-d672-5a9c-b790-f83416c14669",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/8260a351-2064-5636-83ca-7ab816db2127.jpg",
+      "alt_text": "Towers of al-Ramla and al-Haddad, Cairo."
+    },
     "items": [],
     "child_ids": [
       "31a928ab-7cef-5d5a-bde2-2f39640786f3"
@@ -7689,15 +7689,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/b7dadd3a-be2c-5171-980d-789eb051e230.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/f0885676-213a-5e0f-9052-74b0d1e7da4c.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/b7dadd3a-be2c-5171-980d-789eb051e230.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/8260a351-2064-5636-83ca-7ab816db2127.jpg"
   },
   {
     "id": "a25e2232-6739-5491-be59-773889b2234a",
@@ -7715,21 +7711,21 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/b23bcef6-330b-5092-9476-db4729a5deca.jpg",
+        "url": "https://inventory.metanull.eu/pub/287d978e-ab77-55bc-9ccd-a6863c5d170d.jpg",
         "alt_text": null,
         "display_order": 1
       },
       {
-        "url": "https://inventory.metanull.eu/pub/287d978e-ab77-55bc-9ccd-a6863c5d170d.jpg",
-        "alt_text": null,
-        "display_order": 2
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/126ca995-a088-511f-99a4-4607040b4dcb.jpg",
         "alt_text": null,
-        "display_order": 3
+        "display_order": 2
       }
     ],
+    "cover_item_id": "4e5fd4b6-a3ff-5205-929b-b5ecef09a8e9",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/55606f7d-87f9-5e00-92c5-d34a4ce9aea8.jpg",
+      "alt_text": "Khanqa of Sultan Farag ibn Barquq, general view, Cairo."
+    },
     "items": [],
     "child_ids": [
       "f90c3809-b51a-5302-ba71-d486522e2d82"
@@ -8030,10 +8026,6 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/b23bcef6-330b-5092-9476-db4729a5deca.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/287d978e-ab77-55bc-9ccd-a6863c5d170d.jpg",
         "captions": {}
       },
@@ -8042,7 +8034,7 @@
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/b23bcef6-330b-5092-9476-db4729a5deca.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/55606f7d-87f9-5e00-92c5-d34a4ce9aea8.jpg"
   },
   {
     "id": "072fbf66-1a04-5144-91a9-df72f5c7c44e",
@@ -8060,16 +8052,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/2f423535-8580-5d0b-bee2-404a814bf3a5.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/5df286ff-6571-5ea7-a988-fa356e3092a2.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "c687130f-d2c8-5e1c-9d39-52e2dbdef78d",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/ed22e25b-2291-5ff2-9703-e6583c321402.jpg",
+      "alt_text": "Complex of Sultan Qalawun, main view, Cairo."
+    },
     "items": [],
     "child_ids": [
       "e473960f-9460-53d4-9c76-e546161a0941"
@@ -8277,15 +8269,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/2f423535-8580-5d0b-bee2-404a814bf3a5.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/5df286ff-6571-5ea7-a988-fa356e3092a2.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/2f423535-8580-5d0b-bee2-404a814bf3a5.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/ed22e25b-2291-5ff2-9703-e6583c321402.jpg"
   },
   {
     "id": "37371435-f188-5c00-9d64-cfda00005fe5",
@@ -8303,16 +8291,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/15404602-3f5f-5b92-83b6-5d359c5a707c.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/99168540-412e-5d97-88cb-2a9f688868d9.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "9e2aec67-3fc9-5f1f-b9a3-c791f939040b",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/55483319-7eab-50dd-8cbb-ca8c4188c42d.jpg",
+      "alt_text": "Nilometer on the Roda Island, view from the south, Cairo."
+    },
     "items": [],
     "child_ids": [
       "aeb35d0c-1eb1-5e6c-b9b5-f70193c4474a"
@@ -8519,15 +8507,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/15404602-3f5f-5b92-83b6-5d359c5a707c.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/99168540-412e-5d97-88cb-2a9f688868d9.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/15404602-3f5f-5b92-83b6-5d359c5a707c.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/55483319-7eab-50dd-8cbb-ca8c4188c42d.jpg"
   },
   {
     "id": "4fa75ff4-2347-565f-8988-321c96617e41",
@@ -8545,16 +8529,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/9ca320ae-6f07-553e-8a52-d77b80d53c7f.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/614b6ece-442b-596c-8238-483971a81748.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "4c97f6a3-f178-5360-b689-2ba4fa6af023",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/f8da2c32-dc0b-5025-87c2-d120f23e639a.jpg",
+      "alt_text": "Wikala of Sultan al-Ghuri, general view from inside, Cairo."
+    },
     "items": [],
     "child_ids": [
       "adb8c19d-e5a1-5a35-baef-d985b302824e"
@@ -8663,15 +8647,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/9ca320ae-6f07-553e-8a52-d77b80d53c7f.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/614b6ece-442b-596c-8238-483971a81748.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/9ca320ae-6f07-553e-8a52-d77b80d53c7f.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/f8da2c32-dc0b-5025-87c2-d120f23e639a.jpg"
   },
   {
     "id": "15256e8b-8bfe-55be-8203-6b1ad5eccbbf",
@@ -8689,16 +8669,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/0a0a2866-a2fa-5e46-bb15-5b2b0bf6bdbd.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/efd16155-236f-5c0a-84ad-9f56e26f8bcb.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "c0b30113-5bf3-5181-ba44-59a6f2786093",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/b280aa26-7a0d-5ab7-8228-c812ee352416.jpg",
+      "alt_text": "The Citadel of Qaytbay, main burg, view from parapet, Alexandria."
+    },
     "items": [],
     "child_ids": [
       "b3d52816-1ade-5e5d-9076-820b60ab9f82"
@@ -8771,15 +8751,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/0a0a2866-a2fa-5e46-bb15-5b2b0bf6bdbd.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/efd16155-236f-5c0a-84ad-9f56e26f8bcb.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/0a0a2866-a2fa-5e46-bb15-5b2b0bf6bdbd.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/b280aa26-7a0d-5ab7-8228-c812ee352416.jpg"
   },
   {
     "id": "331c1c30-4fdd-5c65-ad1f-c1fe9193ce0f",
@@ -8797,16 +8773,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/67f0aa56-cf7c-5bab-8c34-208dab3d607e.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/5e6abd69-7885-57c8-8edd-313b5066dab1.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "1547bfbc-5ec5-5995-a2ad-f22a0aae8802",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/82eacefd-639b-5b75-8451-22186631c413.jpg",
+      "alt_text": "The Citadel of Qaytbay, general view from the Nile, Rosetta."
+    },
     "items": [],
     "child_ids": [
       "75ab9f09-3736-521a-ab1c-2a21e94b0ca1"
@@ -8879,15 +8855,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/67f0aa56-cf7c-5bab-8c34-208dab3d607e.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/5e6abd69-7885-57c8-8edd-313b5066dab1.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/67f0aa56-cf7c-5bab-8c34-208dab3d607e.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/82eacefd-639b-5b75-8451-22186631c413.jpg"
   },
   {
     "id": "b3fc730c-061c-5baa-bbfb-5fe6a410a3f3",
@@ -8905,16 +8877,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/0aa1bf50-663a-5f23-979c-c70df66620b4.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/c585be64-74d3-5362-b1f1-5284dd1c58f6.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "f775fd84-572a-57cf-8e1e-2458a0432ef1",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/f92e8185-8294-5698-ba33-15107ca14462.jpg",
+      "alt_text": "View of the city with the Mosque of Hassan Nasr Allah and the Rosetta arm of the Nile, Fuwa."
+    },
     "items": [],
     "child_ids": [
       "d710d478-9358-5ba9-abad-733047e77a49"
@@ -8996,15 +8968,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/0aa1bf50-663a-5f23-979c-c70df66620b4.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/c585be64-74d3-5362-b1f1-5284dd1c58f6.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/0aa1bf50-663a-5f23-979c-c70df66620b4.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/f92e8185-8294-5698-ba33-15107ca14462.jpg"
   },
   {
     "id": "7b91c527-6fe1-5c53-902b-1f56fc9e01d2",
@@ -9022,16 +8990,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/51d93db5-b6fe-5b0a-841d-a7011e553fb1.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/8497099c-eb22-53d1-b7af-2a50f8924ef2.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "d2f3e1e6-fbca-5811-aa53-8d5f8b86492a",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/c7779931-3bf6-5b82-9cc8-65e6b7946c37.jpg",
+      "alt_text": "Albufera plate, Instituto de Valencia de Don Juan (183), Madrid."
+    },
     "items": [],
     "child_ids": [
       "24469dd0-daa0-5679-9a2a-4b437cb64058"
@@ -9171,15 +9139,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/51d93db5-b6fe-5b0a-841d-a7011e553fb1.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/8497099c-eb22-53d1-b7af-2a50f8924ef2.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/51d93db5-b6fe-5b0a-841d-a7011e553fb1.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/c7779931-3bf6-5b82-9cc8-65e6b7946c37.jpg"
   },
   {
     "id": "279c71f8-d900-5531-a5e4-7b0f14a86d4d",
@@ -9197,21 +9161,20 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/4772d572-66f5-5614-b8ec-7b7be851cd8c.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/b2fcb075-fdf3-584a-a321-c81809beb401.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "29811dcf-4a2c-55c7-ad00-e24eb295533f",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/fe020e13-a922-5639-9f98-090ab00bcbec.jpg",
+      "alt_text": "Chapel of Luis de Lucena, general view,  Guadalajara."
+    },
     "items": [],
     "child_ids": [
       "481d69ba-fef4-5f6a-bd9f-ec4ccbc7e317",
-      "ee9e4083-7a93-5afb-962b-dc87d779d627",
-      "9d402977-0ef1-5c95-9140-158adbcc97a8"
+      "ee9e4083-7a93-5afb-962b-dc87d779d627"
     ],
     "number": "II",
     "previous_id": "7b91c527-6fe1-5c53-902b-1f56fc9e01d2",
@@ -9285,15 +9248,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/4772d572-66f5-5614-b8ec-7b7be851cd8c.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/b2fcb075-fdf3-584a-a321-c81809beb401.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/4772d572-66f5-5614-b8ec-7b7be851cd8c.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/fe020e13-a922-5639-9f98-090ab00bcbec.jpg"
   },
   {
     "id": "1dc1b331-64ed-5b7d-8732-52924f373637",
@@ -9311,16 +9270,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/1b0df0e1-e2c6-569a-aade-1a0c5c6e0625.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/4c81838a-60f2-518a-8097-1ba57c8766aa.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "4d229819-e4b8-5c52-aba9-57a84743249c",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/5d9694de-dd8d-50db-ac92-1e9822358b9b.jpg",
+      "alt_text": "La Seo or Cathedral of San Salvador, night time view of the *cimborrio*, Zaragoza."
+    },
     "items": [],
     "child_ids": [
       "6a349fae-9d07-5fa8-bb6e-e0b0f6abfbab",
@@ -9452,15 +9411,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/1b0df0e1-e2c6-569a-aade-1a0c5c6e0625.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/4c81838a-60f2-518a-8097-1ba57c8766aa.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/1b0df0e1-e2c6-569a-aade-1a0c5c6e0625.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/5d9694de-dd8d-50db-ac92-1e9822358b9b.jpg"
   },
   {
     "id": "9af9fe1d-47a2-5ff8-9a0c-93170bea29dd",
@@ -9478,16 +9433,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/39c12f9f-5f83-5fa2-8da8-64923b10e0b9.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/6924b767-3c1b-5047-82d4-4eaae346befe.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "5d10c010-8636-57c9-9dcf-e2901bb66b95",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/43489d38-36b4-5a34-89c0-4dc6fd54108a.jpg",
+      "alt_text": "Apse of San Juan de la Cuesta, general view, Daroca."
+    },
     "items": [],
     "child_ids": [
       "98b92d12-241d-563f-b4fd-2d3ce2d1502b",
@@ -9641,15 +9596,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/39c12f9f-5f83-5fa2-8da8-64923b10e0b9.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/6924b767-3c1b-5047-82d4-4eaae346befe.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/39c12f9f-5f83-5fa2-8da8-64923b10e0b9.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/43489d38-36b4-5a34-89c0-4dc6fd54108a.jpg"
   },
   {
     "id": "54c7d88e-1cfb-59d9-a09d-92ee5790d35d",
@@ -9667,16 +9618,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/d893f322-10fb-574b-a15f-a99f360435f1.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/314d949b-941f-5313-aa62-552b58741fd9.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "24af7385-3ddb-52a1-9a46-c43b4b054f2e",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/a1b8e22e-9f30-5e94-a405-8a5138340647.jpg",
+      "alt_text": "Church of San Martín, general view, Morata de Jiloca."
+    },
     "items": [],
     "child_ids": [
       "e865cc1a-ec99-529b-a1e9-4a8d55a2a474",
@@ -9841,15 +9792,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/d893f322-10fb-574b-a15f-a99f360435f1.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/314d949b-941f-5313-aa62-552b58741fd9.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/d893f322-10fb-574b-a15f-a99f360435f1.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/a1b8e22e-9f30-5e94-a405-8a5138340647.jpg"
   },
   {
     "id": "c7092436-d9b2-5022-9521-649c7f6e586c",
@@ -9867,16 +9814,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/04782b64-b6bb-5cc5-92c2-ff0909ae177b.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/72844c8a-0b90-52ee-8791-907f8f715f59.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "06671075-5794-539e-85fb-b5d63005bc4a",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/5652198f-638e-58a1-96c6-99970841c70e.jpg",
+      "alt_text": "Castle, general view, Coca."
+    },
     "items": [],
     "child_ids": [
       "53224035-1f11-5b34-8672-584f4a9db127",
@@ -9980,15 +9927,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/04782b64-b6bb-5cc5-92c2-ff0909ae177b.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/72844c8a-0b90-52ee-8791-907f8f715f59.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/04782b64-b6bb-5cc5-92c2-ff0909ae177b.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/5652198f-638e-58a1-96c6-99970841c70e.jpg"
   },
   {
     "id": "c286de0c-dd2b-546b-a43a-d21f0d8af3fd",
@@ -10006,21 +9949,21 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/d0aaadbe-831c-5740-b840-fbbaeb6d07a9.jpg",
+        "url": "https://inventory.metanull.eu/pub/9a6c2df7-e5f6-50bb-9782-e5804857412a.jpg",
         "alt_text": null,
         "display_order": 1
       },
       {
-        "url": "https://inventory.metanull.eu/pub/9a6c2df7-e5f6-50bb-9782-e5804857412a.jpg",
-        "alt_text": null,
-        "display_order": 2
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/e1799fc2-b4c1-5c5f-a18e-da8753e54b87.jpg",
         "alt_text": null,
-        "display_order": 3
+        "display_order": 2
       }
     ],
+    "cover_item_id": "b503046e-2efe-53ee-b21d-c8b16cb43409",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/bee03de7-f7a4-5f07-a3b9-a5fa7bf60dfd.jpg",
+      "alt_text": "Church of Santa María, interior, Fuentes de Nava."
+    },
     "items": [],
     "child_ids": [
       "5c1b00a9-14e4-5e4a-89c3-5443977eb04a",
@@ -10265,10 +10208,6 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/d0aaadbe-831c-5740-b840-fbbaeb6d07a9.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/9a6c2df7-e5f6-50bb-9782-e5804857412a.jpg",
         "captions": {}
       },
@@ -10277,7 +10216,7 @@
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/d0aaadbe-831c-5740-b840-fbbaeb6d07a9.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/bee03de7-f7a4-5f07-a3b9-a5fa7bf60dfd.jpg"
   },
   {
     "id": "ce3f35bc-7330-5fae-9ed9-0072312cec1f",
@@ -10295,16 +10234,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/0a5fe8c4-0c37-572c-9d9f-094d536b7735.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/4582f987-06a3-5f1d-9c16-84035b7a6fec.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "e64bfb8d-2719-579c-88a6-62673796f300",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/f6ac2872-297a-5ed1-9125-f56f0c20cd83.jpg",
+      "alt_text": "Church of La Peregrina, general view, Sahagún."
+    },
     "items": [],
     "child_ids": [
       "56c861f7-a7a7-513e-bf10-f161777a54d3",
@@ -10495,15 +10434,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/0a5fe8c4-0c37-572c-9d9f-094d536b7735.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/4582f987-06a3-5f1d-9c16-84035b7a6fec.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/0a5fe8c4-0c37-572c-9d9f-094d536b7735.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/f6ac2872-297a-5ed1-9125-f56f0c20cd83.jpg"
   },
   {
     "id": "82e9cdb4-ae5f-5263-be63-fbd7df2a7a30",
@@ -10521,16 +10456,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/c700bd2c-933c-540e-8293-8de2d440a50b.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/2dc09e55-11e7-55f2-bc20-93cfeac56a29.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "f88b455a-45df-5c34-9910-9d8972231f78",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/8a557d27-5bcc-5706-a513-30920141801f.jpg",
+      "alt_text": "Mosque of Cristo de la Luz, apse, Toledo."
+    },
     "items": [],
     "child_ids": [
       "ea8abd7b-f6f0-5b8c-ad28-d0d7309befc3"
@@ -10763,15 +10698,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/c700bd2c-933c-540e-8293-8de2d440a50b.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/2dc09e55-11e7-55f2-bc20-93cfeac56a29.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/c700bd2c-933c-540e-8293-8de2d440a50b.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/8a557d27-5bcc-5706-a513-30920141801f.jpg"
   },
   {
     "id": "0d74c4e1-c6f2-53b9-9e0b-a9ecaeced570",
@@ -11091,16 +11022,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/ae72e3db-c452-5bd8-adf4-de3485679451.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/f8a1f6b6-0b36-505a-a49a-7d0c4dcb2372.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "1da419d8-fab7-5e95-89c5-2db07f695943",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/596e5c5f-bdd7-53e8-a3a3-23ad912039c0.jpg",
+      "alt_text": "Royal Alcázar, view of the Cenador de la Alcoba, Seville."
+    },
     "items": [],
     "child_ids": [
       "1ff327e8-b4a8-5d22-a8f2-776f50a43a7b"
@@ -11330,15 +11261,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/ae72e3db-c452-5bd8-adf4-de3485679451.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/f8a1f6b6-0b36-505a-a49a-7d0c4dcb2372.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/ae72e3db-c452-5bd8-adf4-de3485679451.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/596e5c5f-bdd7-53e8-a3a3-23ad912039c0.jpg"
   },
   {
     "id": "4ee40894-4b09-5193-aab6-53d2f589a28f",
@@ -11356,16 +11283,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/dacb255b-51d9-5d97-b605-a561fc962503.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/eae27190-7348-53ed-b4b9-82f9b0e31a4c.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "f0fc9de5-efb6-5054-80f9-bbc1aa9433a9",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/c0c0bc05-8a55-51fa-83f7-cbfbd30b18c4.jpg",
+      "alt_text": "Church of San Eustaquio, façade and bell tower, Sanlúcar la Mayor."
+    },
     "items": [],
     "child_ids": [
       "f358ec20-266b-5308-861c-bb7718d9505d",
@@ -11476,15 +11403,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/dacb255b-51d9-5d97-b605-a561fc962503.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/eae27190-7348-53ed-b4b9-82f9b0e31a4c.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/dacb255b-51d9-5d97-b605-a561fc962503.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/c0c0bc05-8a55-51fa-83f7-cbfbd30b18c4.jpg"
   },
   {
     "id": "07f1eb9c-c2c2-5a14-9e1b-0dcf934b3a8e",
@@ -11502,21 +11425,21 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/fd06afd2-fde6-5df7-8de6-a994ca2c5d7e.jpg",
+        "url": "https://inventory.metanull.eu/pub/0b3bc79b-da06-51fb-858f-8b8e44107472.jpg",
         "alt_text": null,
         "display_order": 1
       },
       {
-        "url": "https://inventory.metanull.eu/pub/0b3bc79b-da06-51fb-858f-8b8e44107472.jpg",
-        "alt_text": null,
-        "display_order": 2
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/bef2f94f-1907-5735-81ec-333817601f8d.jpg",
         "alt_text": null,
-        "display_order": 3
+        "display_order": 2
       }
     ],
+    "cover_item_id": "20e54558-938c-5566-9c88-5a377747b8b5",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/dcbda361-8744-5438-ae55-86416c4c0d93.jpg",
+      "alt_text": "Castle-Palace of La Calahorra, general view."
+    },
     "items": [],
     "child_ids": [
       "dcc93ceb-1dd3-5fd8-8f24-574807f2050a",
@@ -11775,10 +11698,6 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/fd06afd2-fde6-5df7-8de6-a994ca2c5d7e.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/0b3bc79b-da06-51fb-858f-8b8e44107472.jpg",
         "captions": {}
       },
@@ -11787,7 +11706,7 @@
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/fd06afd2-fde6-5df7-8de6-a994ca2c5d7e.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/dcbda361-8744-5438-ae55-86416c4c0d93.jpg"
   },
   {
     "id": "bed9579d-2892-5067-b092-8d8fcda4a96a",
@@ -11805,16 +11724,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/0034981c-a784-5a0a-9c31-3d84cde7ec09.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/d021bdb9-81ee-59b7-911d-662140dbb7bf.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "3197b500-4918-5ce2-b695-94784eeb5423",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/efbfafd6-bc82-5ca4-b156-2f29b25e76a1.jpg",
+      "alt_text": "Zisa, main façade and fishpond, Palermo."
+    },
     "items": [],
     "child_ids": [
       "da86dfd1-acfd-5117-994c-815bd6534c00",
@@ -12076,15 +11995,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/0034981c-a784-5a0a-9c31-3d84cde7ec09.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/d021bdb9-81ee-59b7-911d-662140dbb7bf.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/0034981c-a784-5a0a-9c31-3d84cde7ec09.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/efbfafd6-bc82-5ca4-b156-2f29b25e76a1.jpg"
   },
   {
     "id": "1c53d196-0d54-5fe8-8b7b-028ae3d9d542",
@@ -12102,21 +12017,21 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/bac18776-60d4-5bde-93ec-f58c56824f0c.jpg",
+        "url": "https://inventory.metanull.eu/pub/05943aa8-ba07-59f4-98b0-0da65dd2ee48.jpg",
         "alt_text": null,
         "display_order": 1
       },
       {
-        "url": "https://inventory.metanull.eu/pub/05943aa8-ba07-59f4-98b0-0da65dd2ee48.jpg",
-        "alt_text": null,
-        "display_order": 2
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/e6a094c7-e76a-5872-9cdb-14b2bc6bce1c.jpg",
         "alt_text": null,
-        "display_order": 3
+        "display_order": 2
       }
     ],
+    "cover_item_id": "1a18f373-0ece-552a-b6f2-0c04330e7d87",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/9d6926d3-6d1a-58c7-987d-8133e83d60ae.jpg",
+      "alt_text": "Hammam, view of the west façade, Palermo."
+    },
     "items": [],
     "child_ids": [
       "74761751-ad3d-5cb6-bf19-e4479f78c4e8",
@@ -12357,10 +12272,6 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/bac18776-60d4-5bde-93ec-f58c56824f0c.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/05943aa8-ba07-59f4-98b0-0da65dd2ee48.jpg",
         "captions": {}
       },
@@ -12369,7 +12280,7 @@
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/bac18776-60d4-5bde-93ec-f58c56824f0c.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/9d6926d3-6d1a-58c7-987d-8133e83d60ae.jpg"
   },
   {
     "id": "d8bdfea4-62a1-5092-a54b-83db1c252ddc",
@@ -12387,16 +12298,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/7c733284-b53e-5fb6-8b9a-c11725652049.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/8811496e-d13b-561b-8b65-f3a653d15393.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "cd5fe0a0-f9f0-528d-a803-4eaad220aa28",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/ae51aac1-74d0-513b-b9fc-81137e5e64e6.jpg",
+      "alt_text": "Palazzo Reale, east façade of the Torre Pisana, Palermo."
+    },
     "items": [],
     "child_ids": [
       "ed3bc1df-b0e6-5ac9-8038-35cbff09965f",
@@ -12752,15 +12663,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/7c733284-b53e-5fb6-8b9a-c11725652049.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/8811496e-d13b-561b-8b65-f3a653d15393.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/7c733284-b53e-5fb6-8b9a-c11725652049.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/ae51aac1-74d0-513b-b9fc-81137e5e64e6.jpg"
   },
   {
     "id": "2f523f49-5668-51dd-a1ce-3ba3bebbd11e",
@@ -12778,16 +12685,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/26831feb-94fd-5a56-b71c-02493138e778.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/6489b784-c170-5151-975f-993eff4995d6.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "64d3979a-a6a1-5f40-9284-9b87943fc9b1",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/c5bddc0f-bd1b-59ad-9e2b-4e3aa31d53a6.jpg",
+      "alt_text": "Santa Maria dell'Ammiraglio and San Cataldo, general view, Palermo."
+    },
     "items": [],
     "child_ids": [
       "42a27918-10fe-5eb3-86c4-489c0355c6f5"
@@ -12956,15 +12863,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/26831feb-94fd-5a56-b71c-02493138e778.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/6489b784-c170-5151-975f-993eff4995d6.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/26831feb-94fd-5a56-b71c-02493138e778.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/c5bddc0f-bd1b-59ad-9e2b-4e3aa31d53a6.jpg"
   },
   {
     "id": "3be57d33-1082-5450-af95-fe25bd5d835f",
@@ -12982,16 +12885,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/8985ef42-40fa-58e2-bc34-a54a33e735a5.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/c512e409-3fd1-50ee-93fa-f7af2e44bceb.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "8d97a4ac-db22-50cd-aa7c-15c50661be55",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/f2430211-aea3-56fb-9ae1-73976a330cd6.jpg",
+      "alt_text": "Castle, general view, Naro."
+    },
     "items": [],
     "child_ids": [
       "7b23e28e-9da7-5f5b-af36-5b48769d9f04",
@@ -13146,15 +13049,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/8985ef42-40fa-58e2-bc34-a54a33e735a5.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/c512e409-3fd1-50ee-93fa-f7af2e44bceb.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/8985ef42-40fa-58e2-bc34-a54a33e735a5.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/f2430211-aea3-56fb-9ae1-73976a330cd6.jpg"
   },
   {
     "id": "3ff5a2bd-df06-554f-af0a-8906249934d4",
@@ -13172,16 +13071,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/e44da4e2-3239-5229-839e-d098fc9d3eaa.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/b72a2de7-aa8c-585c-b79a-f84e4e7c40c0.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "872aa9e9-9679-5767-8716-0de29c07a464",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/595ca694-818b-555d-a0ad-c8a2e5ac27bb.jpg",
+      "alt_text": "Mosque, view of the remains, Segesta."
+    },
     "items": [],
     "child_ids": [
       "f1622cbf-4a6e-54a2-a586-b4769274d194",
@@ -13404,15 +13303,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/e44da4e2-3239-5229-839e-d098fc9d3eaa.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/b72a2de7-aa8c-585c-b79a-f84e4e7c40c0.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/e44da4e2-3239-5229-839e-d098fc9d3eaa.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/595ca694-818b-555d-a0ad-c8a2e5ac27bb.jpg"
   },
   {
     "id": "62dd7d6b-ff1e-5608-a63e-26e92aa59558",
@@ -13430,16 +13325,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/c74301be-6a7f-592c-bbe5-2013cf665e97.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/84e11500-6592-5379-bf7c-6e9c389c912b.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "85d8b9c3-d7fc-5d17-acdc-d7c655b49d74",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/fc5eb2b8-39eb-555e-a3e5-025efe3f6894.jpg",
+      "alt_text": "Gardens of the Balio and Norman Castle, panoramic view, Erice."
+    },
     "items": [],
     "child_ids": [
       "7294af2e-2611-59cc-8df1-713a9741129e",
@@ -13617,15 +13512,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/c74301be-6a7f-592c-bbe5-2013cf665e97.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/84e11500-6592-5379-bf7c-6e9c389c912b.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/c74301be-6a7f-592c-bbe5-2013cf665e97.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/fc5eb2b8-39eb-555e-a3e5-025efe3f6894.jpg"
   },
   {
     "id": "cc503f4a-4c27-5604-98fb-4ba9b993e3dd",
@@ -13643,21 +13534,21 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/571f886c-b9b2-5dd9-8240-b0ec4d28160d.jpg",
+        "url": "https://inventory.metanull.eu/pub/3a0cb9a9-1014-5550-8b1b-ebd78c9a3cc2.jpg",
         "alt_text": null,
         "display_order": 1
       },
       {
-        "url": "https://inventory.metanull.eu/pub/3a0cb9a9-1014-5550-8b1b-ebd78c9a3cc2.jpg",
-        "alt_text": null,
-        "display_order": 2
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/6a9cab7f-57eb-5898-a473-7afc27f8f839.jpg",
         "alt_text": null,
-        "display_order": 3
+        "display_order": 2
       }
     ],
+    "cover_item_id": "418108f5-8147-5c58-b230-e949fc9cbd6a",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/8c306173-ee4d-58ef-b877-33e65421246f.jpg",
+      "alt_text": "Sakhrat al-Hadid, general view, Campofelice di Roccella."
+    },
     "items": [],
     "child_ids": [
       "5e324c55-9fd9-5301-a247-48afa528bb80",
@@ -13981,10 +13872,6 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/571f886c-b9b2-5dd9-8240-b0ec4d28160d.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/3a0cb9a9-1014-5550-8b1b-ebd78c9a3cc2.jpg",
         "captions": {}
       },
@@ -13993,7 +13880,7 @@
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/571f886c-b9b2-5dd9-8240-b0ec4d28160d.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/8c306173-ee4d-58ef-b877-33e65421246f.jpg"
   },
   {
     "id": "19373892-e376-5ef4-b144-ffd79b932182",
@@ -14011,16 +13898,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/3708b363-606f-50cd-9b88-b5e571d79cf0.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/93708f05-a4d4-59e1-a171-78110c392f13.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "ec26c7fe-efb2-5e96-962c-65acfe02e655",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/965e9128-5ff1-57f9-924e-77119c5f633b.jpg",
+      "alt_text": "San Pietro, general view, Itàla."
+    },
     "items": [],
     "child_ids": [
       "c82d168a-e44f-5ea9-ab7d-88ec29a94c74",
@@ -14264,15 +14151,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/3708b363-606f-50cd-9b88-b5e571d79cf0.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/93708f05-a4d4-59e1-a171-78110c392f13.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/3708b363-606f-50cd-9b88-b5e571d79cf0.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/965e9128-5ff1-57f9-924e-77119c5f633b.jpg"
   },
   {
     "id": "55392897-f498-5442-bcf8-918b5b939622",
@@ -14290,16 +14173,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/91342906-2515-56a2-a46f-4b8460376f47.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/f9a430dc-06f0-5f54-bf52-f08852f4c3bb.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "67ba9761-d250-5068-b791-ee7d857b5546",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/75ab3709-53d9-5aff-8998-a319413b2278.jpg",
+      "alt_text": "Norman Castello, general view, Paternò."
+    },
     "items": [],
     "child_ids": [
       "e27d6068-a800-5bde-8e12-acd26e952ae0",
@@ -14522,15 +14405,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/91342906-2515-56a2-a46f-4b8460376f47.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/f9a430dc-06f0-5f54-bf52-f08852f4c3bb.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/91342906-2515-56a2-a46f-4b8460376f47.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/75ab3709-53d9-5aff-8998-a319413b2278.jpg"
   },
   {
     "id": "e94c60a9-13a6-5707-90f6-aa838bd0810c",
@@ -14548,16 +14427,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/4939eeae-01df-5cee-98d7-86104ff96fd6.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/81fc2148-b8ac-5de9-8761-1ddfbb1ca1b1.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "9d69712c-0ad8-54f1-aa91-d7a7da295a58",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/3d1d35f6-b7e1-5918-b259-a751bc082aac.jpg",
+      "alt_text": "Umayyad Palace, monumental gate, Amman."
+    },
     "items": [],
     "child_ids": [
       "ce5cd5a9-e125-5d01-8dd2-13f042e09135",
@@ -14757,15 +14636,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/4939eeae-01df-5cee-98d7-86104ff96fd6.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/81fc2148-b8ac-5de9-8761-1ddfbb1ca1b1.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/4939eeae-01df-5cee-98d7-86104ff96fd6.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/3d1d35f6-b7e1-5918-b259-a751bc082aac.jpg"
   },
   {
     "id": "55028953-b5d4-5661-9db9-103d279a9c2f",
@@ -14783,16 +14658,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/81a27d3d-5dc4-509c-a5ac-a3b474566df0.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/89f13f17-862d-569e-b444-036381d94dcd.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "b9644768-b1b3-5d7f-b6ad-70038aecbe6b",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/b1060025-124f-53b0-b2dd-724c36e5fe6a.jpg",
+      "alt_text": "Cave of the Seven Sleepers, general view, Amman, (al-Rajib)."
+    },
     "items": [],
     "child_ids": [
       "057b1bdf-4441-5159-b2ba-f756af9a0faf",
@@ -15177,15 +15052,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/81a27d3d-5dc4-509c-a5ac-a3b474566df0.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/89f13f17-862d-569e-b444-036381d94dcd.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/81a27d3d-5dc4-509c-a5ac-a3b474566df0.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/b1060025-124f-53b0-b2dd-724c36e5fe6a.jpg"
   },
   {
     "id": "a225a7a5-389a-5168-8054-a0651793172b",
@@ -15203,21 +15074,21 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/d3e17847-565b-5a13-825c-eaf084c5e12d.jpg",
+        "url": "https://inventory.metanull.eu/pub/439cfeea-7476-5b3b-aaee-4ee72e0105bc.jpg",
         "alt_text": null,
         "display_order": 1
       },
       {
-        "url": "https://inventory.metanull.eu/pub/439cfeea-7476-5b3b-aaee-4ee72e0105bc.jpg",
-        "alt_text": null,
-        "display_order": 2
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/ac1d6ca4-b6fe-56e2-beac-f55abee22695.jpg",
         "alt_text": null,
-        "display_order": 3
+        "display_order": 2
       }
     ],
+    "cover_item_id": "4cd27a88-2473-5a43-b243-58e7a4b67049",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/fffdba30-ea2f-5a85-9045-ad032c02a3c0.jpg",
+      "alt_text": "Qusayr 'Amra, general view, al-Badiya."
+    },
     "items": [],
     "child_ids": [
       "982b3e08-ad18-5456-a5c9-5090901cf171",
@@ -15534,10 +15405,6 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/d3e17847-565b-5a13-825c-eaf084c5e12d.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/439cfeea-7476-5b3b-aaee-4ee72e0105bc.jpg",
         "captions": {}
       },
@@ -15546,7 +15413,7 @@
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/d3e17847-565b-5a13-825c-eaf084c5e12d.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/fffdba30-ea2f-5a85-9045-ad032c02a3c0.jpg"
   },
   {
     "id": "23d7b999-096c-53ae-b3cc-13cfa0bbff60",
@@ -15564,16 +15431,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/122e150d-f446-50cb-ab51-6f00467e43b6.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/ed099b7a-2911-546f-8e6e-b6f4c9c16e67.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "2b7686fb-a993-52b4-8673-1d4a8aa1ad2c",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/3cf1b8c1-b945-5e38-b3c9-4bbe08210a35.jpg",
+      "alt_text": "Oval Piazza and Cardo, Jerash."
+    },
     "items": [],
     "child_ids": [
       "8c5c4af9-973e-5f32-8dd4-4a35501f35a2",
@@ -15958,15 +15825,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/122e150d-f446-50cb-ab51-6f00467e43b6.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/ed099b7a-2911-546f-8e6e-b6f4c9c16e67.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/122e150d-f446-50cb-ab51-6f00467e43b6.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/3cf1b8c1-b945-5e38-b3c9-4bbe08210a35.jpg"
   },
   {
     "id": "c4df9980-50d4-564a-a634-b532a4bdf0c3",
@@ -15984,21 +15847,21 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/eac06cc9-0e5b-578b-a9b5-c1a0b2142fbf.jpg",
+        "url": "https://inventory.metanull.eu/pub/676c2a7f-c2e8-50d1-b6d7-2f4d9c08cd93.jpg",
         "alt_text": null,
         "display_order": 1
       },
       {
-        "url": "https://inventory.metanull.eu/pub/676c2a7f-c2e8-50d1-b6d7-2f4d9c08cd93.jpg",
-        "alt_text": null,
-        "display_order": 2
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/2904e006-23cd-5108-9761-4c82fd8172e2.jpg",
         "alt_text": null,
-        "display_order": 3
+        "display_order": 2
       }
     ],
+    "cover_item_id": "bc771e5c-87ac-5f22-a08f-7c197401c356",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/8f23fb77-26ff-576a-90bc-f10e599a7928.jpg",
+      "alt_text": "Islamic City of Ayla, view of a mosque, Aqaba."
+    },
     "items": [],
     "child_ids": [
       "422310e1-b698-5e49-9b64-ee6a30f98420",
@@ -16174,10 +16037,6 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/eac06cc9-0e5b-578b-a9b5-c1a0b2142fbf.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/676c2a7f-c2e8-50d1-b6d7-2f4d9c08cd93.jpg",
         "captions": {}
       },
@@ -16186,7 +16045,7 @@
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/eac06cc9-0e5b-578b-a9b5-c1a0b2142fbf.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/8f23fb77-26ff-576a-90bc-f10e599a7928.jpg"
   },
   {
     "id": "3020eff9-c05d-5d48-9ae5-0027052ef910",
@@ -16204,16 +16063,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/d7852dc4-9220-50b3-9e57-9d30dbe7e1f0.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/169eef33-9fb8-5b3b-919d-f39616d40672.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "d14020d7-b3ae-5150-b963-26f1ec35f132",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/42dc024d-4058-5603-a950-b9dbf425ff4b.jpg",
+      "alt_text": "Dome of the Ambassadors, exterior view, Meknès."
+    },
     "items": [],
     "child_ids": [
       "24953d37-6b89-595d-8fe0-e6156262b30e",
@@ -16400,15 +16259,11 @@
         "alt_text": "Mulay Idriss Zerhun, panoramic view."
       },
       {
-        "url": "https://inventory.metanull.eu/pub/d7852dc4-9220-50b3-9e57-9d30dbe7e1f0.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/169eef33-9fb8-5b3b-919d-f39616d40672.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/d7852dc4-9220-50b3-9e57-9d30dbe7e1f0.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/42dc024d-4058-5603-a950-b9dbf425ff4b.jpg"
   },
   {
     "id": "0c6cd5c7-fd16-5194-8ecc-0db9141dc895",
@@ -16426,16 +16281,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/16139eaa-2d8d-5f26-af2e-4a35ff298176.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/baf9907f-0497-5b3a-be80-a8a8184290b1.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "032fccff-6de9-53f1-804e-8c0437f2ea93",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/89a2dc78-5412-5b91-9441-3b742b9d29bb.jpg",
+      "alt_text": "Qarawiyin Mosque, aerial view of the courtyard, Fez."
+    },
     "items": [],
     "child_ids": [
       "8720e21c-c4c1-57d0-a1df-8d2a5ff7a14a"
@@ -16666,15 +16521,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/16139eaa-2d8d-5f26-af2e-4a35ff298176.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/baf9907f-0497-5b3a-be80-a8a8184290b1.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/16139eaa-2d8d-5f26-af2e-4a35ff298176.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/89a2dc78-5412-5b91-9441-3b742b9d29bb.jpg"
   },
   {
     "id": "23150a16-0267-519f-b62a-00b76cf07ad0",
@@ -16692,16 +16543,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/54078633-8b3c-5a74-b61d-8bbb2319b9c9.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/5a81d931-3602-5d2a-b847-f60ad09b07c2.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "13a1f70b-c4b2-5599-8006-2ffe31daf3d4",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/ccd7ef9a-4a6b-58d4-b947-1b30687adae4.jpg",
+      "alt_text": "Nejjarin Square, funduq, galleries, Fez."
+    },
     "items": [],
     "child_ids": [
       "d863d7d6-dd8a-5858-a53f-b8dbc7ac4005"
@@ -16909,15 +16760,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/54078633-8b3c-5a74-b61d-8bbb2319b9c9.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/5a81d931-3602-5d2a-b847-f60ad09b07c2.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/54078633-8b3c-5a74-b61d-8bbb2319b9c9.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/ccd7ef9a-4a6b-58d4-b947-1b30687adae4.jpg"
   },
   {
     "id": "6eab7a21-439b-513f-a5ba-df65d324189c",
@@ -16935,16 +16782,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/a188f84f-4816-5d8c-97bd-565514945d7a.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/1e7999f0-ac0f-5e26-ab60-cbb6d155f54f.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "48f4c57e-6a73-5554-aa02-416eaafe1254",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/4000de8d-aea3-5847-a276-f84e17b13cb9.jpg",
+      "alt_text": "Maimonides' House, Fez."
+    },
     "items": [],
     "child_ids": [
       "65bce20c-3b76-59b6-872f-d5080cbb39ea",
@@ -17027,15 +16874,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/a188f84f-4816-5d8c-97bd-565514945d7a.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/1e7999f0-ac0f-5e26-ab60-cbb6d155f54f.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/a188f84f-4816-5d8c-97bd-565514945d7a.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/4000de8d-aea3-5847-a276-f84e17b13cb9.jpg"
   },
   {
     "id": "f5914fa8-725a-5a63-a797-50f6b737438b",
@@ -17053,16 +16896,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/854a1556-9821-5b4f-8a30-8f91f97c52b7.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/4168677c-26ab-5396-bac1-b49edd1f806d.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "3a7b453d-f610-5fbd-946a-e96638ca8063",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/44277b28-72df-5575-8c3b-480637ab555b.jpg",
+      "alt_text": "Great Mosque, general view, Chefchaouen."
+    },
     "items": [],
     "child_ids": [
       "bb2b1406-0b8e-50ba-a268-3e4524e71b35"
@@ -17244,15 +17087,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/854a1556-9821-5b4f-8a30-8f91f97c52b7.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/4168677c-26ab-5396-bac1-b49edd1f806d.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/854a1556-9821-5b4f-8a30-8f91f97c52b7.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/44277b28-72df-5575-8c3b-480637ab555b.jpg"
   },
   {
     "id": "8c8e187a-1654-5755-a814-4bd2620aee1c",
@@ -17270,16 +17109,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/18cc9c69-1d15-51a6-a993-87fa4b73e714.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/8c2ee2c7-3f46-5d33-bebe-a157151bdb2b.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "379ef9d4-0cea-5237-a707-b774ae5d1915",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/5a4da1ba-86e1-57c6-902c-8cad3fa7024e.jpg",
+      "alt_text": "Bab Okla, general view, Tétouan."
+    },
     "items": [],
     "child_ids": [
       "14963752-b48b-5785-8c9a-861ce91a8743"
@@ -17443,15 +17282,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/18cc9c69-1d15-51a6-a993-87fa4b73e714.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/8c2ee2c7-3f46-5d33-bebe-a157151bdb2b.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/18cc9c69-1d15-51a6-a993-87fa4b73e714.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/5a4da1ba-86e1-57c6-902c-8cad3fa7024e.jpg"
   },
   {
     "id": "6dced1bd-8492-5ed2-85ea-9c8180ae1f20",
@@ -17469,26 +17304,26 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/1a8b47ac-2ae3-515c-b952-ba801a93023e.jpg",
+        "url": "https://inventory.metanull.eu/pub/686b75fe-28fd-5f88-9c4c-0fa1f828025a.jpg",
         "alt_text": null,
         "display_order": 1
       },
       {
-        "url": "https://inventory.metanull.eu/pub/686b75fe-28fd-5f88-9c4c-0fa1f828025a.jpg",
+        "url": "https://inventory.metanull.eu/pub/871cebbe-fd32-5f1c-903c-9b7ebcfc1c02.jpg",
         "alt_text": null,
         "display_order": 2
       },
       {
-        "url": "https://inventory.metanull.eu/pub/871cebbe-fd32-5f1c-903c-9b7ebcfc1c02.jpg",
-        "alt_text": null,
-        "display_order": 3
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/8605aa13-3085-5ca5-9bd5-44ff13c31a14.jpg",
         "alt_text": null,
-        "display_order": 4
+        "display_order": 3
       }
     ],
+    "cover_item_id": "6a218e5b-68f9-512c-be71-850910bf7dda",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/106ff069-509f-50e8-bb5b-17daeb6f6f6f.jpg",
+      "alt_text": "Walls and bastions which encircle the medina, Asilah."
+    },
     "items": [],
     "child_ids": [
       "c868f8e9-5dd8-588d-857b-26e5e2a05cfb",
@@ -17737,10 +17572,6 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/1a8b47ac-2ae3-515c-b952-ba801a93023e.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/686b75fe-28fd-5f88-9c4c-0fa1f828025a.jpg",
         "captions": {}
       },
@@ -17753,7 +17584,7 @@
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/1a8b47ac-2ae3-515c-b952-ba801a93023e.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/106ff069-509f-50e8-bb5b-17daeb6f6f6f.jpg"
   },
   {
     "id": "7ff560db-c351-5706-be66-dcb3b221ff57",
@@ -17771,21 +17602,21 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/7d6fdede-35ea-5254-b295-5a8799243d79.jpg",
+        "url": "https://inventory.metanull.eu/pub/1338ff42-5383-51b4-8c07-8482a1aacd86.jpg",
         "alt_text": null,
         "display_order": 1
       },
       {
-        "url": "https://inventory.metanull.eu/pub/1338ff42-5383-51b4-8c07-8482a1aacd86.jpg",
-        "alt_text": null,
-        "display_order": 2
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/13a60272-722f-5a88-97eb-1751ed75f01b.jpg",
         "alt_text": null,
-        "display_order": 3
+        "display_order": 2
       }
     ],
+    "cover_item_id": "7462592b-5f1c-5124-b18c-62e3a2cb425b",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/1f17b1cd-6f0a-5184-9871-4a123a25af35.jpg",
+      "alt_text": "Esplanade of the Hassan Tower, Rabat."
+    },
     "items": [],
     "child_ids": [
       "37d6f9fc-2d1d-58a5-809b-e7326bd1dc23",
@@ -18061,10 +17892,6 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/7d6fdede-35ea-5254-b295-5a8799243d79.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/1338ff42-5383-51b4-8c07-8482a1aacd86.jpg",
         "captions": {}
       },
@@ -18073,7 +17900,7 @@
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/7d6fdede-35ea-5254-b295-5a8799243d79.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/1f17b1cd-6f0a-5184-9871-4a123a25af35.jpg"
   },
   {
     "id": "869748e3-004d-586f-8a80-e739af4a067b",
@@ -18091,16 +17918,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/010312bd-c141-5346-b8aa-b4c563ca1def.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/b8a4a136-dcef-56bc-adea-1ca1eb63c9f7.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "9a0d382d-4125-5c8f-9445-0d072ae06e68",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/11dde93c-d3ef-5314-8e73-ef437668a743.jpg",
+      "alt_text": "The Dome of the Rock, general view, Haram al-Sharif, Jerusalem."
+    },
     "items": [],
     "child_ids": [
       "b8c890e0-ff93-5939-9937-40aad5ec2431"
@@ -18524,15 +18351,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/010312bd-c141-5346-b8aa-b4c563ca1def.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/b8a4a136-dcef-56bc-adea-1ca1eb63c9f7.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/010312bd-c141-5346-b8aa-b4c563ca1def.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/11dde93c-d3ef-5314-8e73-ef437668a743.jpg"
   },
   {
     "id": "7eea863c-7474-5a49-8ac4-56084d8f3339",
@@ -18550,16 +18373,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/7e1444ec-fbaf-5bdf-a3e2-80bc0702a142.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/289cf3c0-2347-52d6-bc90-c2cbe9f6087c.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "f36f3ff6-35a7-5c70-84d7-a88566d330bd",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/29074422-1efc-5d70-8662-bb1409231dfc.jpg",
+      "alt_text": "Ribat Bayram Jawish, inner façade, Jerusalem (© M. Hamilton Burgoyne)."
+    },
     "items": [],
     "child_ids": [
       "d603b6c5-74ca-50d6-8f33-61b1ef767788"
@@ -18709,15 +18532,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/7e1444ec-fbaf-5bdf-a3e2-80bc0702a142.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/289cf3c0-2347-52d6-bc90-c2cbe9f6087c.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/7e1444ec-fbaf-5bdf-a3e2-80bc0702a142.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/29074422-1efc-5d70-8662-bb1409231dfc.jpg"
   },
   {
     "id": "0191ce63-2079-5b3c-88b0-de8c2961961f",
@@ -18735,16 +18554,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/6cc26f60-d68a-54e2-8d0e-a53a499dfae3.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/dea34882-f29c-5b0f-9cd5-399d0ef4dadf.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "6429c829-7b2c-58e9-8984-0900015919f0",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/1af41391-248d-5c52-8a70-e63ba09edd18.jpg",
+      "alt_text": "Madrasa al-Mawardiyya, entrance, Jerusalem (© Sonia Halliday Photographs)."
+    },
     "items": [],
     "child_ids": [
       "6f992478-7151-5cb4-968c-bc9ea630498e"
@@ -18924,15 +18743,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/6cc26f60-d68a-54e2-8d0e-a53a499dfae3.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/dea34882-f29c-5b0f-9cd5-399d0ef4dadf.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/6cc26f60-d68a-54e2-8d0e-a53a499dfae3.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/1af41391-248d-5c52-8a70-e63ba09edd18.jpg"
   },
   {
     "id": "3531776d-d170-5be6-ac85-c1c4e61d0eeb",
@@ -18950,16 +18765,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/3b768518-9a0d-5d6a-8885-4c91a7104759.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/9ad5116f-00ea-55cf-a7f2-a43383915372.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "b3a000af-1e03-5cc4-8f95-d8e929c8a16a",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/ae690ccb-b937-5ef6-a5b5-e5a6bf93c0b3.jpg",
+      "alt_text": "Qasr Khirbat al-Mafjar, mosaic floor near bathing hall, Jericho (Ettinghausen 1977)."
+    },
     "items": [],
     "child_ids": [
       "dfcdcf0f-42fb-5291-b313-122230c57e85",
@@ -19145,15 +18960,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/3b768518-9a0d-5d6a-8885-4c91a7104759.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/9ad5116f-00ea-55cf-a7f2-a43383915372.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/3b768518-9a0d-5d6a-8885-4c91a7104759.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/ae690ccb-b937-5ef6-a5b5-e5a6bf93c0b3.jpg"
   },
   {
     "id": "3966d538-38d9-5643-81e2-57be70636a6d",
@@ -19171,16 +18982,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/62c8e9e2-2f70-58a3-9b3b-76aaf55cca8a.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/41e93100-f7ac-5baf-8388-12e5611092be.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "4c573a92-dafe-57be-811c-0d3ab4a46708",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/1df86085-0ca1-54f9-a43b-abc56c520ecc.jpg",
+      "alt_text": "Maqam Nabi Yahya, north façade seen from the interior of the courtyard, Sebastia."
+    },
     "items": [],
     "child_ids": [
       "53ce2326-fe78-5521-9ebf-2bfdb3a74c5a",
@@ -19336,15 +19147,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/62c8e9e2-2f70-58a3-9b3b-76aaf55cca8a.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/41e93100-f7ac-5baf-8388-12e5611092be.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/62c8e9e2-2f70-58a3-9b3b-76aaf55cca8a.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/1df86085-0ca1-54f9-a43b-abc56c520ecc.jpg"
   },
   {
     "id": "7d4bec77-00b3-5f91-958e-6e56a2627fa7",
@@ -19362,16 +19169,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/beef5c57-cc97-567a-abf5-51654f8f48cb.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/3c1cd6a7-3bed-588c-bf58-b1c6579e5db8.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "3456e92b-4b99-5ed2-98cf-98cb108fe629",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/1f6d539f-2bac-53c9-9614-04cc166cd6dc.jpg",
+      "alt_text": "Tuqan Family Soap Factory, upper floor with soap paste spread out to dry, general view, Nablus."
+    },
     "items": [],
     "child_ids": [
       "77bee8e1-d70b-5f37-8936-c8c9d12c4a9a"
@@ -19601,15 +19408,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/beef5c57-cc97-567a-abf5-51654f8f48cb.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/3c1cd6a7-3bed-588c-bf58-b1c6579e5db8.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/beef5c57-cc97-567a-abf5-51654f8f48cb.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/1f6d539f-2bac-53c9-9614-04cc166cd6dc.jpg"
   },
   {
     "id": "fad52620-599c-5381-b9ec-eaf3e72485fe",
@@ -19627,16 +19430,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/b5faa0f5-1aee-56df-bea1-c2f1b0009cdb.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/38ffc111-01ad-59df-af1c-3aa96bd4a410.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "ddc27852-d8e6-5016-820d-e752898fbf53",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/586fbb4f-eb23-5d8e-9ba5-e7a45c5ea559.jpg",
+      "alt_text": "Solomon's Pools, general view (© Sonia Halliday Photographs)."
+    },
     "items": [],
     "child_ids": [
       "f58daaac-fac8-5275-a2b3-16bd47a778de",
@@ -19789,15 +19592,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/b5faa0f5-1aee-56df-bea1-c2f1b0009cdb.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/38ffc111-01ad-59df-af1c-3aa96bd4a410.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/b5faa0f5-1aee-56df-bea1-c2f1b0009cdb.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/586fbb4f-eb23-5d8e-9ba5-e7a45c5ea559.jpg"
   },
   {
     "id": "99906a77-6657-5493-a39c-9c4cc6138904",
@@ -19815,16 +19614,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/db44d19e-0ae9-5602-bfac-afdd1c0a1e51.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/837803f5-c1ec-5c2d-8e98-86841f6ea3ea.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "abe4aa8c-2e9e-5003-afa4-13ad6ddd4d98",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/4d77c4b4-5313-55df-9989-4c0c31a91dc0.jpg",
+      "alt_text": "Al-Haram al-Ibrahimi Mosque, aerial view (Tomb of the Patriarchs), Hebron (© Sonia Halliday Photographs)."
+    },
     "items": [],
     "child_ids": [
       "47816189-5f31-51b2-b2d6-87ab88873e6d"
@@ -19984,15 +19783,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/db44d19e-0ae9-5602-bfac-afdd1c0a1e51.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/837803f5-c1ec-5c2d-8e98-86841f6ea3ea.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/db44d19e-0ae9-5602-bfac-afdd1c0a1e51.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/4d77c4b4-5313-55df-9989-4c0c31a91dc0.jpg"
   },
   {
     "id": "e12fe4d4-d3e4-58a0-b2fe-b140388762a0",
@@ -20010,16 +19805,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/0a6c0141-c7c3-58a1-819a-54396601c358.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/c77bfa0d-2f7d-5bc6-868f-f7e99f53d306.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "16e37a64-c29d-5864-aaf0-ae53e59c2e2a",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/71f99b21-3374-5742-ba03-6edc01c50ecb.jpg",
+      "alt_text": "Khan of Amir Yunis al-Nawruzi, general view, Gaza."
+    },
     "items": [],
     "child_ids": [
       "075f8f8f-bfd5-5fa5-9ce4-d22b136be76b",
@@ -20210,15 +20005,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/0a6c0141-c7c3-58a1-819a-54396601c358.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/c77bfa0d-2f7d-5bc6-868f-f7e99f53d306.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/0a6c0141-c7c3-58a1-819a-54396601c358.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/71f99b21-3374-5742-ba03-6edc01c50ecb.jpg"
   },
   {
     "id": "6b60179f-af9e-5109-8889-c8a0d9d4d3c3",
@@ -20236,16 +20027,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/0ddf9596-2149-5d0c-90ba-a3577744139c.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/e21a78f4-7a32-5ec2-b2a5-fef4ae30eb8e.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "a327fd1a-30e7-5685-b7c2-100d3af3395b",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/286b76da-8643-5bef-9e98-a9cc68e84adb.jpg",
+      "alt_text": "Vila Palace, Sintra."
+    },
     "items": [],
     "child_ids": [
       "ca7fe0c9-a2dc-52fb-8eb6-e7bac567b5fd",
@@ -20514,15 +20305,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/0ddf9596-2149-5d0c-90ba-a3577744139c.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/e21a78f4-7a32-5ec2-b2a5-fef4ae30eb8e.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/0ddf9596-2149-5d0c-90ba-a3577744139c.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/286b76da-8643-5bef-9e98-a9cc68e84adb.jpg"
   },
   {
     "id": "f5b0db03-b510-5021-bb9f-ac29336b0b67",
@@ -20540,16 +20327,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/30557402-e8fd-5240-8209-5cbe1a831b23.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/13f0986c-961a-5a63-96e4-df8610b56feb.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "678d7b9d-e906-5276-a3f5-4074d8c58741",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/87801d18-d045-5f8e-ab71-2f341d41c4c6.jpg",
+      "alt_text": "Parish Church of San Pedro, exterior, Lourosa."
+    },
     "items": [],
     "child_ids": [
       "6646f14c-5bbf-50cd-9780-c676b1e8d95e",
@@ -20657,15 +20444,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/30557402-e8fd-5240-8209-5cbe1a831b23.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/13f0986c-961a-5a63-96e4-df8610b56feb.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/30557402-e8fd-5240-8209-5cbe1a831b23.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/87801d18-d045-5f8e-ab71-2f341d41c4c6.jpg"
   },
   {
     "id": "45400fdb-6345-5659-af00-08a7003df5e9",
@@ -20683,16 +20466,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/cba746f3-8fc4-5a8c-b38d-cfb766b25095.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/b0917fe4-c62d-5ab9-a80d-c25699d952a7.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "bb7af3a8-6adf-5a1f-bdd2-11414de9c9b3",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/e5ee2a88-1903-52b0-9c51-2b7b855693af.jpg",
+      "alt_text": "Cathedral (former mosque), exterior, Idanha-a-Velha."
+    },
     "items": [],
     "child_ids": [
       "5b3ac4ec-aaff-551d-8427-be733a063659",
@@ -20873,15 +20656,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/cba746f3-8fc4-5a8c-b38d-cfb766b25095.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/b0917fe4-c62d-5ab9-a80d-c25699d952a7.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/cba746f3-8fc4-5a8c-b38d-cfb766b25095.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/e5ee2a88-1903-52b0-9c51-2b7b855693af.jpg"
   },
   {
     "id": "5dde73f8-5d6c-582a-b3ce-a722a506c34a",
@@ -20899,16 +20678,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/cf9a9578-3b82-5226-bdf8-3abb44262184.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/e3ded992-1ae2-50de-9a65-3d70ad28f372.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "ca5f2b7a-d8cd-5d8c-9d63-d3d85e496295",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/1f72214d-5244-5316-9bf4-b89a503b759b.jpg",
+      "alt_text": "Fortification, Juromenha."
+    },
     "items": [],
     "child_ids": [
       "a26e1cdc-e8e0-50df-a5ff-2cc85e86aaf3",
@@ -21047,15 +20826,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/cf9a9578-3b82-5226-bdf8-3abb44262184.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/e3ded992-1ae2-50de-9a65-3d70ad28f372.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/cf9a9578-3b82-5226-bdf8-3abb44262184.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/1f72214d-5244-5316-9bf4-b89a503b759b.jpg"
   },
   {
     "id": "1b9860bd-5046-5c48-9d7b-f703180d9c24",
@@ -21073,16 +20848,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/1f48f566-4283-5b99-9361-9f7449b86174.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/8b4f4b4a-8dfe-57b3-ae2d-4126d40c9f4f.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "dc029e65-2ea5-5aef-94b6-ffc923e193f0",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/ad49aaaf-83aa-5591-81b4-56d4546a1126.jpg",
+      "alt_text": "Castle, Tower of the Homage, Mértola."
+    },
     "items": [],
     "child_ids": [
       "ed1aef49-1c7c-5fbf-b80d-6c129ea65682",
@@ -21343,15 +21118,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/1f48f566-4283-5b99-9361-9f7449b86174.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/8b4f4b4a-8dfe-57b3-ae2d-4126d40c9f4f.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/1f48f566-4283-5b99-9361-9f7449b86174.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/ad49aaaf-83aa-5591-81b4-56d4546a1126.jpg"
   },
   {
     "id": "f4a643af-5fa5-5562-a297-5bbb80e1a791",
@@ -21369,16 +21140,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/f0a12f3e-2580-5de1-b1c2-ecac0ed0ba02.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/7b27b3ce-a9f7-57c4-a1f0-35b389343a9a.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "18051e63-5411-51cf-a5c8-fe0fa8cbbc36",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/38f75d69-616f-5f04-bb03-b029bcf6beb1.jpg",
+      "alt_text": "Octagonal Tower, Tavira."
+    },
     "items": [],
     "child_ids": [
       "a7991eae-1d5a-568e-b7c2-10138130a810",
@@ -21491,15 +21262,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/f0a12f3e-2580-5de1-b1c2-ecac0ed0ba02.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/7b27b3ce-a9f7-57c4-a1f0-35b389343a9a.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/f0a12f3e-2580-5de1-b1c2-ecac0ed0ba02.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/38f75d69-616f-5f04-bb03-b029bcf6beb1.jpg"
   },
   {
     "id": "4947f931-5b2b-5c74-a40c-755d000e82fd",
@@ -21517,16 +21284,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/1ed5ef98-cef3-506e-9085-5a7713d1f6db.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/e5c18ebd-20d6-546e-b6bc-cf6dd0369cbb.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "2cf34821-94b0-5a66-aa64-9d1ad6edd997",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/4774a3a7-7415-5bff-9627-b1912553a0bc.jpg",
+      "alt_text": "Castle, general view, Paderne."
+    },
     "items": [],
     "child_ids": [
       "439fce29-6fb5-52b1-ab0a-8ff0dd1c62d4",
@@ -21729,15 +21496,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/1ed5ef98-cef3-506e-9085-5a7713d1f6db.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/e5c18ebd-20d6-546e-b6bc-cf6dd0369cbb.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/1ed5ef98-cef3-506e-9085-5a7713d1f6db.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/4774a3a7-7415-5bff-9627-b1912553a0bc.jpg"
   },
   {
     "id": "915221a7-476c-530d-9980-0af655db0595",
@@ -21755,16 +21518,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/78ad52ea-c5aa-547d-aeba-c55dfe737fa7.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/713a73a9-e5d4-5525-88fe-ef753356f686.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "d77cf250-879d-52ee-a08a-f47bb0b4fb24",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/2afe7ad4-ecdb-5b63-93ed-d6ba37aa477a.jpg",
+      "alt_text": "Chapel of Nossa Senhora da Rocha, Porches."
+    },
     "items": [],
     "child_ids": [
       "54f3557a-f461-5e80-9858-4d48823dfd96",
@@ -21846,15 +21609,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/78ad52ea-c5aa-547d-aeba-c55dfe737fa7.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/713a73a9-e5d4-5525-88fe-ef753356f686.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/78ad52ea-c5aa-547d-aeba-c55dfe737fa7.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/2afe7ad4-ecdb-5b63-93ed-d6ba37aa477a.jpg"
   },
   {
     "id": "ff4c0137-1c1b-5f21-86c7-956ade0ed678",
@@ -21872,16 +21631,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/42cfdb5f-b105-5c89-b7bb-8012022d99be.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/09796610-6a13-5d21-aafb-cc8108d609c2.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "7c0b6aad-fa62-5257-9543-787eef01554f",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/83a2979a-7aff-5117-8c79-361823997c1f.jpg",
+      "alt_text": "Castle, general view, Aljezur."
+    },
     "items": [],
     "child_ids": [
       "e8d089e6-fce5-514d-8f3e-000a86d3437d",
@@ -21942,15 +21701,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/42cfdb5f-b105-5c89-b7bb-8012022d99be.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/09796610-6a13-5d21-aafb-cc8108d609c2.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/42cfdb5f-b105-5c89-b7bb-8012022d99be.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/83a2979a-7aff-5117-8c79-361823997c1f.jpg"
   },
   {
     "id": "6b745e0b-faa3-5e70-9bed-8dc578db4af7",
@@ -23040,16 +22795,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/fc7701fd-78af-5f2c-bc24-71c2de594863.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/e3952a2d-b7be-5ba0-b2c8-720fff51b321.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "22edae92-54d2-5140-94b8-a6ce7172b5c7",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/6623e326-b78d-5f2c-9c4f-2a8985a79fa7.jpg",
+      "alt_text": "Dar 'Uthman, patio, Tunis."
+    },
     "items": [],
     "child_ids": [
       "2478c0bb-a87a-580e-9718-c41bd569c5b3"
@@ -23279,15 +23034,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/fc7701fd-78af-5f2c-bc24-71c2de594863.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/e3952a2d-b7be-5ba0-b2c8-720fff51b321.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/fc7701fd-78af-5f2c-bc24-71c2de594863.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/6623e326-b78d-5f2c-9c4f-2a8985a79fa7.jpg"
   },
   {
     "id": "ba1c9a38-e9dd-54c4-bd0f-d116650415bc",
@@ -23305,16 +23056,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/af54fbd1-f457-54c7-b0d3-fe3614caaa35.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/60aac9c4-1827-5af9-9204-e45986efbad2.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "c535a0b1-0587-5977-bc53-ac3818ba3255",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/5ea6d0c0-7ed3-518d-b262-a918583ac4b3.jpg",
+      "alt_text": "Al-'Abdelliya, north-east wing, La Marsa."
+    },
     "items": [],
     "child_ids": [
       "ecb04545-3b09-5d83-8ba2-b02e1345154e",
@@ -23430,15 +23181,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/af54fbd1-f457-54c7-b0d3-fe3614caaa35.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/60aac9c4-1827-5af9-9204-e45986efbad2.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/af54fbd1-f457-54c7-b0d3-fe3614caaa35.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/5ea6d0c0-7ed3-518d-b262-a918583ac4b3.jpg"
   },
   {
     "id": "5a201cf8-acf6-50a0-bf83-b34838be99e7",
@@ -23456,21 +23203,21 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/b349f4ab-cc1d-55b8-81d7-21c2b3273157.jpg",
+        "url": "https://inventory.metanull.eu/pub/8cb01d7c-c65e-50c9-9d23-f8c582508d47.jpg",
         "alt_text": null,
         "display_order": 1
       },
       {
-        "url": "https://inventory.metanull.eu/pub/8cb01d7c-c65e-50c9-9d23-f8c582508d47.jpg",
-        "alt_text": null,
-        "display_order": 2
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/ec5c6088-9c33-5c7a-af48-dd2f755f49c0.jpg",
         "alt_text": null,
-        "display_order": 3
+        "display_order": 2
       }
     ],
+    "cover_item_id": "50f0bf8a-af60-53c8-aa87-60db33c26cdb",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/39b36c2e-f565-5475-bfa3-f94996f73f54.jpg",
+      "alt_text": "The kasbah, viewed from the quay, Bizerte."
+    },
     "items": [],
     "child_ids": [
       "993034ab-4b19-549e-b9cc-0dddc44f13b3",
@@ -23679,10 +23426,6 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/b349f4ab-cc1d-55b8-81d7-21c2b3273157.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/8cb01d7c-c65e-50c9-9d23-f8c582508d47.jpg",
         "captions": {}
       },
@@ -23691,7 +23434,7 @@
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/b349f4ab-cc1d-55b8-81d7-21c2b3273157.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/39b36c2e-f565-5475-bfa3-f94996f73f54.jpg"
   },
   {
     "id": "f74a28ff-d658-5587-aac9-f24f4062f901",
@@ -23709,16 +23452,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/025ce23a-d806-5a9a-baed-f87d9f8b8b07.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/c0919b65-187c-5ea5-940a-5f85ae84c042.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "5fe8422f-0822-568a-8b68-ce30d242b8db",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/caa3799f-8f62-58a0-8bff-51fd73513214.jpg",
+      "alt_text": "The Rahmaniya Zawiya, music room, al-Kef."
+    },
     "items": [],
     "child_ids": [
       "21392f64-6c52-5dcf-a442-d9e7f2eb504d",
@@ -23824,15 +23567,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/025ce23a-d806-5a9a-baed-f87d9f8b8b07.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/c0919b65-187c-5ea5-940a-5f85ae84c042.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/025ce23a-d806-5a9a-baed-f87d9f8b8b07.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/caa3799f-8f62-58a0-8bff-51fd73513214.jpg"
   },
   {
     "id": "16854dd4-39bf-5dc6-ae82-f5263cfa1dfb",
@@ -23850,16 +23589,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/ce5b2d18-d1f9-57fc-9748-b7e6b1ada555.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/cc4aff59-ae29-514b-a0ac-f15ce05ba12c.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "7bda1844-5bf8-59ae-99b7-ecca27fec222",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/50701716-42d7-54c3-a0d5-364f9e15dda1.jpg",
+      "alt_text": "The Great Mosque, narthex, Kairouan."
+    },
     "items": [],
     "child_ids": [
       "5a009e41-c8d2-5db8-bcca-3197baa98889"
@@ -24039,15 +23778,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/ce5b2d18-d1f9-57fc-9748-b7e6b1ada555.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/cc4aff59-ae29-514b-a0ac-f15ce05ba12c.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/ce5b2d18-d1f9-57fc-9748-b7e6b1ada555.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/50701716-42d7-54c3-a0d5-364f9e15dda1.jpg"
   },
   {
     "id": "e5b3e721-ce52-52b4-8ae2-a2a9f32c281e",
@@ -24065,16 +23800,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/34c8667d-4f93-5e9b-8b10-325a1f3e93e4.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/19875fb4-0690-5e25-befb-477396788f3f.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "ac6d7afa-ae04-58b8-82ce-1b674234af34",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/c23250fe-2586-5e86-a500-2dd0cc08453c.jpg",
+      "alt_text": "View of the Great Mosque from the coast, Mahdia."
+    },
     "items": [],
     "child_ids": [
       "d1766915-85cb-588d-8318-5b24f706081e",
@@ -24195,15 +23930,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/34c8667d-4f93-5e9b-8b10-325a1f3e93e4.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/19875fb4-0690-5e25-befb-477396788f3f.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/34c8667d-4f93-5e9b-8b10-325a1f3e93e4.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/c23250fe-2586-5e86-a500-2dd0cc08453c.jpg"
   },
   {
     "id": "e4dc9f14-0f10-5f11-8794-0990611e2669",
@@ -24221,16 +23952,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/d59cbc18-bd69-515d-9c10-d6ce8da70716.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/ecf71a05-80be-5a16-9fb3-c86774084ff9.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "055c9923-7b76-5289-9d58-cb25d1b3efaf",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/1d3fe059-05ec-5369-805c-245e782e9341.jpg",
+      "alt_text": "The Ribat, corner tower, Sousse."
+    },
     "items": [],
     "child_ids": [
       "5d285c79-3144-5251-bbd7-36cbc66f17a2",
@@ -24452,15 +24183,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/d59cbc18-bd69-515d-9c10-d6ce8da70716.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/ecf71a05-80be-5a16-9fb3-c86774084ff9.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/d59cbc18-bd69-515d-9c10-d6ce8da70716.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/1d3fe059-05ec-5369-805c-245e782e9341.jpg"
   },
   {
     "id": "210ea390-8761-513e-9ce5-c9d5134a766b",
@@ -24478,16 +24205,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/1a640d79-aaa7-57dc-a3be-d6a358ea4b58.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/73f0fd9a-e862-5f53-bb6a-007a92ebd7fe.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "61d1591c-7deb-54ee-857d-6559baeb6445",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/0c352762-e58b-50cc-9f0a-a878591c0ea7.jpg",
+      "alt_text": "The southern ramparts, general overview, Sfax."
+    },
     "items": [],
     "child_ids": [
       "c65278e2-4679-54e8-b11f-f905208f95b6"
@@ -24677,15 +24404,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/1a640d79-aaa7-57dc-a3be-d6a358ea4b58.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/73f0fd9a-e862-5f53-bb6a-007a92ebd7fe.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/1a640d79-aaa7-57dc-a3be-d6a358ea4b58.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/0c352762-e58b-50cc-9f0a-a878591c0ea7.jpg"
   },
   {
     "id": "1b500318-a26d-5184-bb2f-387923f555e3",
@@ -25435,16 +25158,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/60ab0bda-00ef-5d13-952f-31b7bbae2804.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/87d2e87e-0ee1-5f4d-b1ac-f9997fe135d6.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "552b6c93-2b9c-5a24-a6ef-9d3d8618c561",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/25223a48-d9af-5975-9f97-614a5fa6ffeb.jpg",
+      "alt_text": "Great Mosque, west façade, 1378, Ahmet Gazi, Milas."
+    },
     "items": [],
     "child_ids": [
       "b305bb73-74da-5b24-820b-89a7fe76e906",
@@ -25647,15 +25370,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/60ab0bda-00ef-5d13-952f-31b7bbae2804.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/87d2e87e-0ee1-5f4d-b1ac-f9997fe135d6.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/60ab0bda-00ef-5d13-952f-31b7bbae2804.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/25223a48-d9af-5975-9f97-614a5fa6ffeb.jpg"
   },
   {
     "id": "a3ff2487-1da6-520a-b6db-29c879d1e2ab",
@@ -25673,16 +25392,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/bc08dc8b-2640-5670-b864-8460a985e72a.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/f6d279d4-5404-57d4-bb8e-80277ed23570.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "38c043de-9dc3-56b9-a0ca-a0a077de524f",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/7cc9feb0-887f-5799-a14b-031a25b210af.jpg",
+      "alt_text": "İsa Bey Mosque, view from the northeast, 1375, İsa Bey, Selçuk."
+    },
     "items": [],
     "child_ids": [
       "9ac899da-b170-56dc-abc7-2f5bdd89f7a6",
@@ -25974,15 +25693,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/bc08dc8b-2640-5670-b864-8460a985e72a.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/f6d279d4-5404-57d4-bb8e-80277ed23570.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/bc08dc8b-2640-5670-b864-8460a985e72a.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/7cc9feb0-887f-5799-a14b-031a25b210af.jpg"
   },
   {
     "id": "a57cd83b-c650-519c-95f3-eed1bef4ddec",
@@ -26000,16 +25715,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/ccdd8498-115e-5ca9-aa4b-a1c69ee51ab7.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/b5b8355a-b7a5-5b5d-a7b4-9e0f9f8000ed.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "34f68541-f446-5111-b59e-299961680b73",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/42159c1e-f04b-558d-a9d0-66ec9b3a1d28.jpg",
+      "alt_text": "Hatuniye Complex, general view of the mosque from the northeast, 1491, Hüsnüşah Hatun, Manisa."
+    },
     "items": [],
     "child_ids": [
       "30fb6fbc-4986-5621-9d1d-2a2759f051f9",
@@ -26170,15 +25885,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/ccdd8498-115e-5ca9-aa4b-a1c69ee51ab7.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/b5b8355a-b7a5-5b5d-a7b4-9e0f9f8000ed.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/ccdd8498-115e-5ca9-aa4b-a1c69ee51ab7.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/42159c1e-f04b-558d-a9d0-66ec9b3a1d28.jpg"
   },
   {
     "id": "719ac295-fd18-54a2-9784-7f2f50009373",
@@ -26196,16 +25907,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/bd9a5fc2-e84f-5fb4-b8e3-26351313722f.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/60a55f96-6bb4-5e8e-91dd-6f7de2e7254d.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "a5fc0323-a7a5-52f9-8708-73c6dcf56edf",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/a46f0267-691d-5ffa-a4b8-5502d7f9ec3e.jpg",
+      "alt_text": "Yıldırım Madrasa, east and south fronts, 1389-99, Bayezid I, Bursa."
+    },
     "items": [],
     "child_ids": [
       "df8de2dc-6e2a-5fc3-8a3c-3a0eb453cafb"
@@ -26655,15 +26366,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/bd9a5fc2-e84f-5fb4-b8e3-26351313722f.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/60a55f96-6bb4-5e8e-91dd-6f7de2e7254d.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/bd9a5fc2-e84f-5fb4-b8e3-26351313722f.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/a46f0267-691d-5ffa-a4b8-5502d7f9ec3e.jpg"
   },
   {
     "id": "7e3db6a9-439b-56f9-8735-a06eb856fbc4",
@@ -26681,16 +26388,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/c882352e-5818-5e9f-8327-e826f5630b47.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/a120a4a0-ae57-5d41-8351-c5eb70136963.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "e89cb9cb-312f-5f96-8dda-8499ec66e609",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/7cd7a077-f5d5-5a1a-93ad-e6b3d1d26742.jpg",
+      "alt_text": "Nilüfer Hatun İmaret (İznik Museum), general view from the southeast, 1388, Murad I, İznik."
+    },
     "items": [],
     "child_ids": [
       "6d2bb3f2-9a47-5a1f-b429-480eb82732bf"
@@ -26840,15 +26547,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/c882352e-5818-5e9f-8327-e826f5630b47.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/a120a4a0-ae57-5d41-8351-c5eb70136963.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/c882352e-5818-5e9f-8327-e826f5630b47.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/7cd7a077-f5d5-5a1a-93ad-e6b3d1d26742.jpg"
   },
   {
     "id": "7f6b93f3-968b-5971-98d0-836d2271b419",
@@ -26866,16 +26569,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/cb4123e0-8cb8-5c3d-8cd2-a3c7ac8d45b5.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/3e94dd53-4386-5323-867c-0bc5e854a17b.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "aa7833ba-87c7-5284-a30d-df460a07d793",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/a288c550-d88c-55e9-bd52-2ca74c12c3ce.jpg",
+      "alt_text": "İshak Pasha Complex, view of mosque and türbe from the northwest, 1476, İshak Pasha, İnegöl."
+    },
     "items": [],
     "child_ids": [
       "062ccc09-1fdd-59fa-bf21-99d0da0bc783",
@@ -26957,15 +26660,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/cb4123e0-8cb8-5c3d-8cd2-a3c7ac8d45b5.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/3e94dd53-4386-5323-867c-0bc5e854a17b.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/cb4123e0-8cb8-5c3d-8cd2-a3c7ac8d45b5.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/a288c550-d88c-55e9-bd52-2ca74c12c3ce.jpg"
   },
   {
     "id": "a6d1c4c3-49fd-572a-b3ed-96fe2224678d",
@@ -26983,16 +26682,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/6cf9f89c-8aa6-592d-bcbe-68855512c023.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/022ca736-b491-5932-aa91-9f57b3518f4d.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "d18b8614-4973-5de1-b383-ae8429123a60",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/7dac4115-6fed-5eb0-856d-5b179b4c9c1e.jpg",
+      "alt_text": "Kilitbahir Fortress, view from the east, 1463, Mehmed II, Eceabat."
+    },
     "items": [],
     "child_ids": [
       "21986c03-3d57-5ecc-a058-74b71081698b",
@@ -27105,15 +26804,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/6cf9f89c-8aa6-592d-bcbe-68855512c023.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/022ca736-b491-5932-aa91-9f57b3518f4d.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/6cf9f89c-8aa6-592d-bcbe-68855512c023.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/7dac4115-6fed-5eb0-856d-5b179b4c9c1e.jpg"
   },
   {
     "id": "763d827a-6cfb-5a26-9498-6fc9b1894fb7",
@@ -27131,16 +26826,16 @@
     "extra": null,
     "images": [
       {
-        "url": "https://inventory.metanull.eu/pub/526db5ef-2605-5dd4-8797-156c51151f27.jpg",
-        "alt_text": null,
-        "display_order": 1
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/781a5d4d-bd14-5eef-9059-6690c740a29f.jpg",
         "alt_text": null,
-        "display_order": 2
+        "display_order": 1
       }
     ],
+    "cover_item_id": "1dde3239-4cd8-56bd-8fdf-b62416aeeee4",
+    "cover_image": {
+      "url": "https://inventory.metanull.eu/pub/af701eb4-dd16-590f-a96b-d4a619a9cae2.jpg",
+      "alt_text": "Bayezid II Complex, Darüşşifa, view from the east, 1488, Bayezid II, Edirne."
+    },
     "items": [],
     "child_ids": [
       "0c535e33-48f4-59a4-89a4-4af3958d19af"
@@ -27390,15 +27085,11 @@
         }
       },
       {
-        "url": "https://inventory.metanull.eu/pub/526db5ef-2605-5dd4-8797-156c51151f27.jpg",
-        "captions": {}
-      },
-      {
         "url": "https://inventory.metanull.eu/pub/781a5d4d-bd14-5eef-9059-6690c740a29f.jpg",
         "captions": {}
       }
     ],
-    "cover_url": "https://inventory.metanull.eu/pub/526db5ef-2605-5dd4-8797-156c51151f27.jpg"
+    "cover_url": "https://inventory.metanull.eu/pub/af701eb4-dd16-590f-a96b-d4a619a9cae2.jpg"
   },
   {
     "id": "4d00dee5-30d3-5829-a228-751fe6bd293b",
@@ -31301,37 +30992,6 @@
       },
       {
         "id": "e4b16ecf-122f-575e-90b9-a28f38ce6812",
-        "display_order": 3
-      }
-    ],
-    "child_ids": []
-  },
-  {
-    "id": "9d402977-0ef1-5c95-9140-158adbcc97a8",
-    "type": "location",
-    "purpose": null,
-    "internal_name": "travels:location:IAM:es:1:II:b",
-    "backward_compatibility": "mwnf3_travels:location:IAM:es:1:II:b",
-    "parent_id": "279c71f8-d900-5531-a5e4-7b0f14a86d4d",
-    "country_id": null,
-    "display_order": null,
-    "latitude": null,
-    "longitude": null,
-    "map_zoom": null,
-    "days": null,
-    "extra": null,
-    "images": [],
-    "items": [
-      {
-        "id": "da9e8fcc-06db-5d3a-89d3-e9d6ed80c6ce",
-        "display_order": 1
-      },
-      {
-        "id": "e45447cd-83e5-596b-a39a-d9f0522c29ac",
-        "display_order": 2
-      },
-      {
-        "id": "400e8d7f-dd3e-58c7-8647-00d3f8848e34",
         "display_order": 3
       }
     ],
