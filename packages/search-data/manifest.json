@@ -90,19 +90,19 @@
     }
   ],
   "counts": {
-    "documents": 9405,
+    "documents": 9403,
     "excluded_no_site": 328,
     "by_type": {
       "detail": 882,
-      "monument": 2064,
-      "object": 6459
+      "monument": 2063,
+      "object": 6458
     },
     "by_language": {
       "ar": 2447,
       "cs": 264,
       "de": 780,
       "el": 50,
-      "en": 9400,
+      "en": 9398,
       "es": 1989,
       "fr": 2459,
       "he": 1,
@@ -116,83 +116,83 @@
   "shards": [
     {
       "file": "documents/0.ndjson",
-      "documents": 594,
-      "sha256": "d389a3a7793d6afbc92fd2c6c92d79b44cdce6c31e0f5b56453095806c9fff5f"
+      "documents": 592,
+      "sha256": "0d95c3e95e86974438bc3b1309b35bd8b910b5127b0de12bfc93c19124dbb6d9"
     },
     {
       "file": "documents/1.ndjson",
       "documents": 581,
-      "sha256": "cf26057935e18f3428d48b25426cf5c3a588e4e9976e9f158a836c02b1e6112d"
+      "sha256": "65384d9f295d79e8ac5fde9111a28ed68302b1a635ea6d604d51f0538dd78869"
     },
     {
       "file": "documents/2.ndjson",
       "documents": 568,
-      "sha256": "f805b4079c75183410133e45674aa85db2064fb643872dec2302d673170ded4e"
+      "sha256": "8c6a899525077c898323699e453699675e05f39861706ba006a9343778882c86"
     },
     {
       "file": "documents/3.ndjson",
       "documents": 578,
-      "sha256": "46c9759023996ac6bc65a6f956a9d96d38e24fb0cd0d3719d1a4b6a9f937ce41"
+      "sha256": "711a37ac74665a7e7bf9ea052c98c5b75480cc8cea62a75d142bc0c170dc7f47"
     },
     {
       "file": "documents/4.ndjson",
       "documents": 594,
-      "sha256": "1954af640fb652b1fc24012fadb83d9a488bd20bc26131bf6a33c0e1ed1e01a4"
+      "sha256": "9e803768ac3409d936087c80d14908f42a6733026a359e55fe96c5997b2e6de8"
     },
     {
       "file": "documents/5.ndjson",
       "documents": 622,
-      "sha256": "525e0bcf068fe779c0dce47e1655f986738382402c7f2a6ad3d711985c959aee"
+      "sha256": "64ebad11fd88cdfeabf24e4f37e0c41866c9564aff9035759364a07245b6f9d4"
     },
     {
       "file": "documents/6.ndjson",
       "documents": 616,
-      "sha256": "d031b611ed032d5a4e056e5e9dd3727d8ea0c241f67666b4bcbe23707f7b6f92"
+      "sha256": "124ee0284fe9cfe6cf0029d2251ca8172dbc6842d3ad59715b901c289114019e"
     },
     {
       "file": "documents/7.ndjson",
       "documents": 538,
-      "sha256": "d81283ab59de4f5d5a54ead5b979d0090e9b8fd9a5d25c9d51a4f6232dbf5ef3"
+      "sha256": "7381d7a5bdce988840869746cf48c55d35b7d101e5df0d9dec9fdb6b5d4e32e3"
     },
     {
       "file": "documents/8.ndjson",
       "documents": 656,
-      "sha256": "e092ee0a46b53524e1b93931be9480443435908a9404582f909e1aea995a82f7"
+      "sha256": "3066bd8b6c4fcb7aa2aa1fdfd45bc54ec9f14bc5c5e85c22198f965c2fc93961"
     },
     {
       "file": "documents/9.ndjson",
       "documents": 594,
-      "sha256": "64fe2ecb0aed5b8681cc1bbb48dab5b91943aa12ce4f25e659f64f4ffdc1eb57"
+      "sha256": "45783c03cb7f35fd47188aeb9f663812e43ec4e190f35caae1bb078b8c3a27a2"
     },
     {
       "file": "documents/a.ndjson",
       "documents": 583,
-      "sha256": "b1168231a2701ce82df553b60701c2e1f34d4668a4851e5462548c433a72bf12"
+      "sha256": "0b862d94d4ff6deeafbc36acb636420bf2d922ef6b486f3053a4bf12b3fbd61d"
     },
     {
       "file": "documents/b.ndjson",
       "documents": 602,
-      "sha256": "7f3113d49837dc94857370a2b82e5b50d7caf0d34b17f631b53e01fe44946aaf"
+      "sha256": "ed6ecef4bdf4101106e0f296b6a9a62f25c25a973497f9d53e82dd7a194960c0"
     },
     {
       "file": "documents/c.ndjson",
       "documents": 550,
-      "sha256": "c486cfb86f3854b97cc70cec282d26b2ee1942da68ddb167d74eb67a62c51f64"
+      "sha256": "d41db44ec25f75ae6d51ebef6189305282122aa83e1fbe5dc723a1210ab37c3d"
     },
     {
       "file": "documents/d.ndjson",
       "documents": 549,
-      "sha256": "35dc6c6730ca8fd55db2a9a8292cc58cacf3fc733329705077446a9c1b109f41"
+      "sha256": "d23be5982ccc2483c5c5178c8420d3f6ef04ae03384ad457111212fbfdbb9020"
     },
     {
       "file": "documents/e.ndjson",
       "documents": 605,
-      "sha256": "782f95d2cc50c914de625b7d13a4cca0dabfbc67f3ed7b09edf488c9e4af0259"
+      "sha256": "ac1af415d2d8c7686374280077fbcd9aaa266f7390b2cfe30f1adfdab683dbd1"
     },
     {
       "file": "documents/f.ndjson",
       "documents": 575,
-      "sha256": "7b5ed82b013cf0e21678ffbd6e2cc0f6dd2a8d62b9d2b2f8a92c76c7c3a250f3"
+      "sha256": "401bb096584e991cbc00aa1a57e3607c091ba0d0ba6607c268940a4f77bcfc2b"
     }
   ]
 }
