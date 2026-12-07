@@ -2049,10 +2049,6 @@
     ],
     "related_items": [
       {
-        "id": "4b8ffd8e-ec58-5468-9e97-3c950ff7e6c9",
-        "justifications": {}
-      },
-      {
         "id": "79968466-a94b-5053-a5e9-1155df32e285",
         "justifications": {
           "ar": "ربما كان حوض المتحف البريطاني هذا مزود بجرة مطابقة، يشبه هذا المثال القطعة الموجودة في برلين.",
@@ -2060,6 +2056,10 @@
           "fr": "Le bassin du British Museum avait probablement une cruche assortie, similaire à l’exemplaire de Berlin.",
           "es": "La jofaina del Museo Británico probablemente fue fabricada en conjunto con un aguamanil similar a este ejemplo de Berlín."
         }
+      },
+      {
+        "id": "4b8ffd8e-ec58-5468-9e97-3c950ff7e6c9",
+        "justifications": {}
       }
     ],
     "tags": [
@@ -4848,6 +4848,10 @@
     ],
     "related_items": [
       {
+        "id": "79968466-a94b-5053-a5e9-1155df32e285",
+        "justifications": {}
+      },
+      {
         "id": "55fc5107-27bd-5be8-8051-2257dd0d3ecc",
         "justifications": {
           "ar": "مثل ابريق بلاكاس، تم تزيين هذه المبخرة أيضًا بسلسلة من الميداليات التي تحتوي على أشخاص يمارسون أنشطة مختلفة.",
@@ -4855,10 +4859,6 @@
           "fr": "Tout comme l’aiguière de Blacas, ce brûleur d’encens est également décoré d’une série de médaillons contenant des personnages occupés à différentes activités.",
           "es": "Al igual que el aguamanil de Blacas, este incensario también está decorado con medallones con figuras en distintas actividades."
         }
-      },
-      {
-        "id": "79968466-a94b-5053-a5e9-1155df32e285",
-        "justifications": {}
       }
     ],
     "tags": [
@@ -7082,15 +7082,15 @@
         }
       },
       {
-        "id": "d37a1bc2-10db-5fb2-9a7c-831f2a1d6997",
-        "justifications": {}
-      },
-      {
         "id": "bde1bb31-4ed9-500e-8ed0-c80c51d8d0cd",
         "justifications": {}
       },
       {
         "id": "95f0e5c9-0936-55b5-ae88-631dafd406d1",
+        "justifications": {}
+      },
+      {
+        "id": "d37a1bc2-10db-5fb2-9a7c-831f2a1d6997",
         "justifications": {}
       }
     ],
@@ -10721,21 +10721,21 @@
     ],
     "related_items": [
       {
-        "id": "d5f6e50a-98c0-5ed7-8aca-8f6313966465",
-        "justifications": {
-          "ar": "هذا الحوض من العصر المملوكي يظهر شكل مشابه جدا و لكن مزين فقط بكتابات.",
-          "en": "This basin of the Mamluk period shows a very similar shape but is decorated only with inscriptions.",
-          "fr": "Cette vasque d’époque mamelouke est très proche par la forme mais n’est ornée que d’inscriptions.",
-          "es": "Esta jofaina del periodo mameluco muestra una forma similar pero está decorada solo con inscripciones."
-        }
-      },
-      {
         "id": "e5089d3e-3231-5064-9958-45c0890fde1c",
         "justifications": {
           "ar": "إبريق بشكل مختلف له تصميم  شكلي ملحوظ بسبب رغبات الأمير الذي صنع من أجله.",
           "en": "This differently shaped ewer has a remarkable figural programme due to the wishes of the prince for whom it was made.",
           "fr": "Cette aiguière d’une autre forme présente un programme figuratif remarquable selon les vœux du prince pour qui elle a été faite.",
           "es": "Este aguamanil con una forma diferente destaca por su proyecto decorativo extraordinario que obedece a los deseos del príncipe para el cual fue elaborado."
+        }
+      },
+      {
+        "id": "d5f6e50a-98c0-5ed7-8aca-8f6313966465",
+        "justifications": {
+          "ar": "هذا الحوض من العصر المملوكي يظهر شكل مشابه جدا و لكن مزين فقط بكتابات.",
+          "en": "This basin of the Mamluk period shows a very similar shape but is decorated only with inscriptions.",
+          "fr": "Cette vasque d’époque mamelouke est très proche par la forme mais n’est ornée que d’inscriptions.",
+          "es": "Esta jofaina del periodo mameluco muestra una forma similar pero está decorada solo con inscripciones."
         }
       }
     ],
@@ -11220,229 +11220,6 @@
     ],
     "sort_key": 99,
     "export_filename": "monument_86f3dd23-4280-5e7b-b48d-4f7697b93d60"
-  },
-  {
-    "id": "b35cbc07-d87d-5f89-b803-e7930fc1b57b",
-    "type": "monument",
-    "internal_name": "*Sabil* of Sultan Qaytbay.",
-    "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:18",
-    "parent_id": null,
-    "partner_id": "9d61c11b-d2fa-5227-9f73-d450019497be",
-    "country_id": "pse",
-    "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-    "owner_reference": null,
-    "mwnf_reference": "PA 18",
-    "start_date": 1450,
-    "end_date": 1500,
-    "latitude": 31.778116,
-    "longitude": 35.235993,
-    "images": [
-      {
-        "url": "https://inventory.metanull.eu/pub/f53c8648-df91-5c9f-97a8-713a3cff3341.jpg",
-        "display_order": 1,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/c5b65874-9be8-53cf-87f4-951913c4b9c9.jpg",
-        "display_order": 2,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/961f36af-4e95-5e5a-b8e2-766256044a32.jpg",
-        "display_order": 3,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/1bc6f997-35d5-57d2-a08b-c8cf42d27227.jpg",
-        "display_order": 4,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/ee8be729-9ce2-5ac2-9e42-fa46ce78805f.jpg",
-        "display_order": 5,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/837cb90a-682a-58b7-8912-a06fa5170a93.jpg",
-        "display_order": 1,
-        "picture_type": "plan",
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/46452a4d-3687-5057-a3a2-bdd932998252.jpg",
-        "display_order": 2,
-        "picture_type": "plan",
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      }
-    ],
-    "dynasty_ids": [
-      "cc058ff2-1729-58a0-be91-e1ac612c1fe2",
-      "f1cbe826-876f-50ce-b965-80fab0039660"
-    ],
-    "related_items": [
-      {
-        "id": "1757e7cf-1d29-556c-9e11-f2696aaa848e",
-        "justifications": {
-          "ar": "مدرسة ومسجد السلطان قايتباي، نفس الباني.",
-          "en": "The *madrasa* and mosque of Sultan Qaytbay, the same builder.",
-          "fr": "La mosquée-*madrasa* du sultan Qaytbay, le même constructeur.",
-          "es": "La madrasa y mezquita del sultán Qaytbay, el mismo constructor."
-        }
-      },
-      {
-        "id": "dfeaa5f1-63bf-55dd-a784-98bce952f149",
-        "justifications": {
-          "ar": "يعود المنبر إلى فترة السلطان قايتباي.",
-          "en": "The *minbar* goes back to the period of Sultan Qaytbay.",
-          "fr": "Le *minbar* remonte à la période du sultan Qaytbay.",
-          "es": "El minbar data del período del sultán Qaytbay."
-        }
-      }
-    ],
-    "tags": [
-      "écriture naskhi",
-      "écriture naskhi mamelouke",
-      "Education",
-      "escritura nasji",
-      "escritura nasji mameluca",
-      "fontaines",
-      "fuente.",
-      "Islamic | Abbasid",
-      "Islamic | All",
-      "Islamic | Ayyubid",
-      "Islamic | Fatimid",
-      "Islamic | Mamluk",
-      "Islamic | Muslim West",
-      "Islamic | Ottoman",
-      "Islamic | Umayyad",
-      "Mamluk naskhi script",
-      "naskhi script",
-      "Religious",
-      "sabil",
-      "sabil",
-      "sabil",
-      "Secular",
-      "water fountain",
-      "خط نسخ",
-      "خط نسخ مملوكي",
-      "سبيل، سبيل السلطان قايتباي",
-      "مياه."
-    ],
-    "glossary_ids": [
-      "0f3fb66d-a491-591b-a0c2-56e11ec481aa",
-      "44562f82-b0b6-5353-939a-47fccfb7fa3c",
-      "455c1318-16a9-50f2-9c44-6643a9de238c",
-      "76676210-58c4-5de1-89e6-594e4175ceac",
-      "8ffa05a8-a165-5e2c-b72e-27e8d5f953ac",
-      "a8525513-1742-5e9f-85de-bb2067ad9fb6",
-      "aea62142-bf4f-5655-8c52-b1e856151ce7",
-      "b8c40deb-d541-5941-870e-bbb5a22c7520",
-      "bd2ffd1a-1d12-5fc1-ab6b-b186e0622cb6",
-      "c39cd815-3b51-5b89-a4e4-5e9f2c0ca622",
-      "c98013e1-9336-5b90-9d71-2658cca1e0ca",
-      "cc92b83e-cb72-55df-b6de-8ddaf5a44e3f",
-      "cccf5396-0f64-5785-9f34-bb8b7a5ffd5b",
-      "d71360cd-eac1-5408-b6b3-59ad3d8464b9",
-      "dc0561a2-2592-560f-8a87-20cd58a96753",
-      "ddce3372-545d-5166-8dfc-c8bb72ab9fe8",
-      "e2af48f9-49cb-51b7-84fd-bbcca177f07b",
-      "e99f9b90-c624-5aa1-815f-a47f478f7da3",
-      "fb4643f3-3421-5aaa-8b4f-85806f394bac"
-    ],
-    "artist_names": [],
-    "thg_galleries": [
-      {
-        "id": "8635ee08-9015-5583-8d09-526c932e8d36",
-        "name": "Water in Islam",
-        "names": {
-          "en": "Water in Islam"
-        }
-      }
-    ],
-    "media": [],
-    "languages": [
-      "ar",
-      "en",
-      "es",
-      "fr"
-    ],
-    "sort_key": 115,
-    "export_filename": "monument_b35cbc07-d87d-5f89-b803-e7930fc1b57b"
   },
   {
     "id": "4150a4e5-e339-5229-a33a-a26b868c4c5e",
@@ -12388,135 +12165,6 @@
     "export_filename": "monument_b4282608-816b-5584-9be6-fad156695025"
   },
   {
-    "id": "2a96e20e-2325-5bea-be93-cd4c4d73eac0",
-    "type": "monument",
-    "internal_name": "Citadel of Salah al-Din al-Ayyubi.",
-    "backward_compatibility": "mwnf3:monuments:ISL:eg:Mon01:8",
-    "parent_id": null,
-    "partner_id": "bc3696f3-8f77-5a5a-8d83-cb8445448b36",
-    "country_id": "egy",
-    "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-    "owner_reference": null,
-    "mwnf_reference": "ET 08",
-    "start_date": 1175,
-    "end_date": 1225,
-    "latitude": 30.029894,
-    "longitude": 31.260813,
-    "images": [
-      {
-        "url": "https://inventory.metanull.eu/pub/4cb88f23-2f47-5425-a26f-ade59cbc9bdc.jpg",
-        "display_order": 1,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/b80d38ba-fb6b-50e6-b97d-9331303d18db.jpg",
-        "display_order": 2,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/8b391f3b-af78-579d-9dc8-c2610d431855.jpg",
-        "display_order": 3,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      }
-    ],
-    "dynasty_ids": [
-      "b812e3d9-24d7-5ef1-bfc7-8031d0fa5144"
-    ],
-    "related_items": [],
-    "tags": [
-      "architecture militaire",
-      "arquitectura militar",
-      "citadel.",
-      "citadelles",
-      "ciudadela.",
-      "Islamic | All",
-      "Islamic | Ayyubid",
-      "Military",
-      "military architecture",
-      "muralla",
-      "torre",
-      "tours",
-      "Tower",
-      "wall",
-      "برج",
-      "سور",
-      "عمارة حربية",
-      "قلعة."
-    ],
-    "glossary_ids": [
-      "0f3fb66d-a491-591b-a0c2-56e11ec481aa",
-      "13e5a720-86da-5489-8550-6975b61c89fd",
-      "1967d28e-68f6-5e68-b680-9a66e81477fb",
-      "2003ec95-a720-51cb-9dcd-774d9dc9f389",
-      "34f3c711-7719-5478-a311-2b54051f81d0",
-      "3d299572-ee10-5a78-93a1-b50bfe645ec5",
-      "441e3156-be30-517c-a195-12e2d3486ed8",
-      "4c2bb21c-6364-5e2c-ad76-cc117a2e1056",
-      "53b06a4c-1741-53c4-bd23-415aa3ce7613",
-      "a25816af-9610-5a9b-a762-50fcfbbe7fee",
-      "ac325296-5e0b-5e3e-b8c7-d6a3a6d559ca",
-      "afa2f843-fdd4-5a67-9298-c7381518b3c8",
-      "bd6ee598-f323-5770-a786-0151295aea83",
-      "c47920b0-c22e-53d0-aa8c-93eb3956ca0e",
-      "d741661c-846f-560d-a11c-19720819ac9a",
-      "e99f9b90-c624-5aa1-815f-a47f478f7da3",
-      "ea9e06ca-7872-5541-9ac2-11302f8890c2",
-      "f21a9ff0-ae8f-5ff9-be18-36b4a4db6794"
-    ],
-    "artist_names": [],
-    "thg_galleries": [
-      {
-        "id": "e7ab71b7-4e32-5d7e-88bc-6dbffbaa4bb2",
-        "name": "The Table Is Set",
-        "names": {
-          "en": "The Table Is Set"
-        }
-      }
-    ],
-    "media": [],
-    "languages": [
-      "ar",
-      "en",
-      "es",
-      "fr"
-    ],
-    "sort_key": 63,
-    "export_filename": "monument_2a96e20e-2325-5bea-be93-cd4c4d73eac0"
-  },
-  {
     "id": "cf78c574-7208-5c14-a505-10a6c1bbdb24",
     "type": "monument",
     "internal_name": "Djama’a al-Kebir (Great Mosque).",
@@ -12780,348 +12428,6 @@
     ],
     "sort_key": 45,
     "export_filename": "monument_cf78c574-7208-5c14-a505-10a6c1bbdb24"
-  },
-  {
-    "id": "912b204e-c92a-58e3-8cab-b04e1caa9f7e",
-    "type": "monument",
-    "internal_name": "Dome of the Rock.",
-    "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:4",
-    "parent_id": null,
-    "partner_id": "9d61c11b-d2fa-5227-9f73-d450019497be",
-    "country_id": "pse",
-    "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-    "owner_reference": null,
-    "mwnf_reference": "PA 04",
-    "start_date": 675,
-    "end_date": 725,
-    "latitude": null,
-    "longitude": null,
-    "images": [
-      {
-        "url": "https://inventory.metanull.eu/pub/fb68e98f-0564-54a2-b63c-b8008159833b.jpg",
-        "display_order": 1,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/9327bd12-d140-5068-ba46-841ec0f93682.jpg",
-        "display_order": 2,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/bb3a87bb-ccce-5878-91cb-e1c734a956b1.jpg",
-        "display_order": 3,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/767f88a9-3ce2-5ad1-98f6-e0ad6892c433.jpg",
-        "display_order": 4,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/462b2c74-f3c1-5c05-b11a-91a765dd2f4b.jpg",
-        "display_order": 5,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/ebcc9b46-4e90-550b-9e22-b2b5f4fa34c0.jpg",
-        "display_order": 6,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/c865ecdd-11bb-52dd-906b-7d7a761c03d1.jpg",
-        "display_order": 7,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/a0501163-16b1-53bb-ac7f-379bae45c01f.jpg",
-        "display_order": 8,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/7ae98bad-75ac-5799-9e78-c1f6e34918aa.jpg",
-        "display_order": 9,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/bffaad55-84aa-5c2a-8d69-d17be5354757.jpg",
-        "display_order": 10,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/f61bc9d2-8ed4-5cf1-911a-61eab174dea9.jpg",
-        "display_order": 11,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/a7cfe57c-cc4a-5476-98d3-0df679c1e31d.jpg",
-        "display_order": 1,
-        "picture_type": "plan",
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      }
-    ],
-    "dynasty_ids": [
-      "b372ff12-6d26-5b7b-84e0-c0679b12cfbb"
-    ],
-    "related_items": [
-      {
-        "id": "423ba8e5-2a5f-5713-a133-86900cda8eda",
-        "justifications": {
-          "ar": "يحمل الدينار اسم الخليفة عبد الملك بن مروان باني قبة الصخرة.",
-          "en": "The *dinar* bears the name of Caliph ‘Abd al-Malik ibn Marwan, builder of the Dome of the Rock.",
-          "fr": "Le *dinar* porte le nom du calife Abd al-Malik ibn Marwan, qui fit construire le Dôme du Rocher.",
-          "es": "El dinar porta el nombre del califa Abd al-Malik ibn Marwan, constructor de la Cúpula de la Roca."
-        }
-      }
-    ],
-    "tags": [
-      "Azulejo de cerámica",
-      "Carreaux en céramique",
-      "ceramic tile",
-      "chapado en oro.",
-      "cobre",
-      "Copper",
-      "cuivre",
-      "cúpula",
-      "cúpula de madera",
-      "doble cúpula",
-      "dome",
-      "dômes",
-      "dômes en bois",
-      "double dome",
-      "doubles-dômes",
-      "Education",
-      "gold-plate",
-      "Islamic | Abbasid",
-      "Islamic | All",
-      "Islamic | Ayyubid",
-      "Islamic | Fatimid",
-      "Islamic | Mamluk",
-      "Islamic | Muslim West",
-      "Islamic | Ottoman",
-      "Islamic | Umayyad",
-      "Isra’",
-      "Isra’",
-      "kachani",
-      "kashani (azulejos de cerámica)",
-      "kashani (ceramic tiles)",
-      "Mi’raj",
-      "Mi’raj",
-      "Mi’ray",
-      "mosaic",
-      "mosaico",
-      "mosaïques",
-      "Octagonal",
-      "octogonal",
-      "octogones",
-      "placage d’or",
-      "Religious",
-      "roca",
-      "roca del al-bayt al-muqaddas",
-      "rocher",
-      "rocher de al-Bayt al-Muqqadas",
-      "rock",
-      "rock of bayt al-muqaddas",
-      "Secular",
-      "wooden dome",
-      "الإسراء والمعراج",
-      "الصخرة",
-      "بلاط خزفي",
-      "صخرة بيت المقدس",
-      "فسيفساء",
-      "قاشاني",
-      "قبة",
-      "قبة خشبية",
-      "قبة مزدوجة",
-      "مثمّن",
-      "نحاس",
-      "نحاس مطلي بالذهب."
-    ],
-    "glossary_ids": [
-      "0f3fb66d-a491-591b-a0c2-56e11ec481aa",
-      "117026df-c5dc-512a-9991-1ed2c434ee26",
-      "1bcff5a5-1586-5d9e-a84e-b16a4a88bdae",
-      "220ac6c9-5bbb-5494-a7d7-a1992e0113c3",
-      "32178605-4854-58d8-b7b4-f35cf3cf68f4",
-      "44562f82-b0b6-5353-939a-47fccfb7fa3c",
-      "59b4beee-e4d9-52ef-99f1-2a66945a3694",
-      "8f750e3f-a3f4-5b39-8f9c-97cbf1eb56ec",
-      "95fc5a14-1b29-5364-810a-69fc76087256",
-      "a95bf8cd-02b1-5d88-b68d-c21999469de6",
-      "aea62142-bf4f-5655-8c52-b1e856151ce7",
-      "c2953466-916b-57e9-9f3b-409c9af9afa1",
-      "c39cd815-3b51-5b89-a4e4-5e9f2c0ca622",
-      "cccf5396-0f64-5785-9f34-bb8b7a5ffd5b",
-      "d741661c-846f-560d-a11c-19720819ac9a",
-      "dc0561a2-2592-560f-8a87-20cd58a96753",
-      "ddce3372-545d-5166-8dfc-c8bb72ab9fe8",
-      "eeddc1f9-aa34-58f7-8a63-ff3e19765ad6",
-      "f176a992-6546-55ba-a3e5-6877adc61b76"
-    ],
-    "artist_names": [],
-    "thg_galleries": [
-      {
-        "id": "0a393936-e887-535c-bf34-e7741e566c1d",
-        "name": "Arts in Dialogue",
-        "names": {
-          "en": "Arts in Dialogue"
-        }
-      },
-      {
-        "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
-        "name": "The Hijaz Railway",
-        "names": {
-          "en": "The Hijaz Railway"
-        }
-      },
-      {
-        "id": "3854e510-66bb-5f9a-a6b8-dd1193551c88",
-        "name": "The Use of Colours in Art",
-        "names": {
-          "de": "Die Verwendung von Farben in der Kunst",
-          "en": "The Use of Colours in Art"
-        }
-      }
-    ],
-    "media": [],
-    "languages": [
-      "ar",
-      "en",
-      "es",
-      "fr"
-    ],
-    "sort_key": 5,
-    "export_filename": "monument_912b204e-c92a-58e3-8cab-b04e1caa9f7e"
   },
   {
     "id": "44b290c8-b90d-5697-8121-191ef4470a5b",
@@ -14152,18 +13458,18 @@
         }
       },
       {
-        "id": "3c0a8afd-9a9e-52f1-a2f3-a48c17f4d63f",
+        "id": "7071b851-7d36-5699-a554-c47d6c0caa29",
         "justifications": {
-          "ar": "التزيين المحفور لهذا المنبر مشابه للرسوم المحفورة على المناهل الخشبية في هذا المسجد.",
+          "ar": "المسجد الكبير مشابه لهذه المساجد.",
           "en": "The Great Mosque is comparable to these mosques.",
           "fr": "La typologie est comparable.",
           "es": "La Mezquita Mayor pertenece a la misma tipología que estas mezquitas."
         }
       },
       {
-        "id": "7071b851-7d36-5699-a554-c47d6c0caa29",
+        "id": "3c0a8afd-9a9e-52f1-a2f3-a48c17f4d63f",
         "justifications": {
-          "ar": "المسجد الكبير مشابه لهذه المساجد.",
+          "ar": "التزيين المحفور لهذا المنبر مشابه للرسوم المحفورة على المناهل الخشبية في هذا المسجد.",
           "en": "The Great Mosque is comparable to these mosques.",
           "fr": "La typologie est comparable.",
           "es": "La Mezquita Mayor pertenece a la misma tipología que estas mezquitas."
@@ -14450,7 +13756,7 @@
         }
       },
       {
-        "id": "824bc44a-ecba-5266-8efa-c68c70d08dec",
+        "id": "7071b851-7d36-5699-a554-c47d6c0caa29",
         "justifications": {
           "ar": "مشابه في الطراز للمساجد الأفريقية.",
           "en": "Similar in style to Ifriqiyan mosques.",
@@ -14459,7 +13765,7 @@
         }
       },
       {
-        "id": "7071b851-7d36-5699-a554-c47d6c0caa29",
+        "id": "824bc44a-ecba-5266-8efa-c68c70d08dec",
         "justifications": {
           "ar": "مشابه في الطراز للمساجد الأفريقية.",
           "en": "Similar in style to Ifriqiyan mosques.",
@@ -17930,242 +17236,6 @@
     ],
     "sort_key": 28,
     "export_filename": "monument_60137658-1077-54a3-a33c-f070301a21b6"
-  },
-  {
-    "id": "afc571f4-5986-5e46-b1ec-3dde40394350",
-    "type": "monument",
-    "internal_name": "Mosque of al-Azhar.",
-    "backward_compatibility": "mwnf3:monuments:ISL:eg:Mon01:3",
-    "parent_id": null,
-    "partner_id": "bc3696f3-8f77-5a5a-8d83-cb8445448b36",
-    "country_id": "egy",
-    "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-    "owner_reference": null,
-    "mwnf_reference": "ET 03",
-    "start_date": 950,
-    "end_date": 1000,
-    "latitude": 30.045725,
-    "longitude": 31.262696,
-    "images": [
-      {
-        "url": "https://inventory.metanull.eu/pub/abc2d1e0-687d-5320-ae87-a3af72ced3c5.jpg",
-        "display_order": 1,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/88b57eee-93d2-50d4-92a4-fbc174e2d658.jpg",
-        "display_order": 2,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/01c1a32f-a8fb-5aca-9270-1452ccb9a11c.jpg",
-        "display_order": 3,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/59ba0923-e7af-51a9-a751-b4b084dcca9f.jpg",
-        "display_order": 4,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/e5620f4d-676c-576f-92ef-7f5a0bd61c65.jpg",
-        "display_order": 5,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/c8073ec6-68b5-554e-867c-cd6e6182632c.jpg",
-        "display_order": 6,
-        "picture_type": null,
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      },
-      {
-        "url": "https://inventory.metanull.eu/pub/2a5d554d-5a67-5e7d-bb88-321114e733dd.jpg",
-        "display_order": 1,
-        "picture_type": "plan",
-        "languages": [
-          "ar",
-          "en",
-          "es",
-          "fr"
-        ],
-        "captions": {},
-        "photographers": {},
-        "copyrights": {},
-        "photographer": null,
-        "copyright": null
-      }
-    ],
-    "dynasty_ids": [
-      "c86e40a5-f47d-5f06-8a89-26f52f632eb0"
-    ],
-    "related_items": [
-      {
-        "id": "84f6b107-47b2-5cd1-a520-3a4f89856221",
-        "justifications": {
-          "ar": "يتميز الجامع الأموي بدمشق بوجود ممر في إيوان القبلة.",
-          "en": "The Umayyad Mosque in Damascus is distinguished by the presence of a passageway in the *qibla* *iwan*.",
-          "fr": "La Mosquée Omeyyade de Damas se distingue par l’existence d’un passage dans l’*iwan* de *qibla*.",
-          "es": "La mezquita de los Omeyas en Damasco se distingue por un pasaje en el *qibla iwan*."
-        }
-      },
-      {
-        "id": "7071b851-7d36-5699-a554-c47d6c0caa29",
-        "justifications": {
-          "ar": "يحتوي جامع الزيتونة ايضا على قبتين في جهة القبلة.",
-          "en": "The Zituna Mosque also has two domes on the *qibla* side.",
-          "fr": "La mosquée Zitouna a elle aussi deux dômes sur le côté de la *qibla*.",
-          "es": "La mezquita de Zituna también tiene dos cúpulas en el lado *qibla*."
-        }
-      },
-      {
-        "id": "b55d65e0-7851-5d7f-94f3-89e36361d38d",
-        "justifications": {
-          "ar": "تبرع الفاطمي الحاكم بأمر الله بهذا الباب لجامع الأزهر.",
-          "en": "The Fatimid Hakim bi-Amrillah donated this door to al-Azhar Mosque.",
-          "fr": "Le Fatimide Hakim bi Amrillah fit donation de cette porte pour la mosquée al-Azhar.",
-          "es": "El fatimí Hakim bi-Amrillah donó esta puerta a la mezquita de al-Azhar."
-        }
-      }
-    ],
-    "tags": [
-      "adornos vegetales",
-      "architecture pour l’enseignement",
-      "architecture religieuse",
-      "arquitectura educacional",
-      "arquitectura religiosa",
-      "congregational mosque.",
-      "décoration végétale",
-      "écriture coufique",
-      "Education",
-      "educational architecture",
-      "escritura cúfica",
-      "inscripción",
-      "inscription",
-      "inscriptions",
-      "Islamic | All",
-      "Islamic | Fatimid",
-      "Islamic | Mamluk",
-      "kufic script",
-      "mezquita aljama.",
-      "mosquée de congrégation",
-      "Religious",
-      "religious architecture",
-      "transept",
-      "transept aisle",
-      "transepto",
-      "universidad",
-      "universités",
-      "university",
-      "vegetal decoration",
-      "جامع",
-      "جامعة",
-      "زخرفة كتابيّة",
-      "زخرفة نباتيّة",
-      "عمارة تعليمية",
-      "عمارة دينيّة",
-      "مجاز."
-    ],
-    "glossary_ids": [
-      "0089ce74-d5cd-57d2-bbe4-c8de79b156c9",
-      "070e713b-f503-5f87-be41-16cb73c070b4",
-      "0f3fb66d-a491-591b-a0c2-56e11ec481aa",
-      "16131753-740a-5b87-bfb9-06606e67de19",
-      "3d198a73-3a55-5a34-b209-561c8dc2c58e",
-      "3f35b372-188c-5440-a3a1-24902734c0d8",
-      "44562f82-b0b6-5353-939a-47fccfb7fa3c",
-      "455c1318-16a9-50f2-9c44-6643a9de238c",
-      "577792e7-dcb2-5783-bc01-836c6f2cded6",
-      "811580e5-c0b8-5c27-8c10-3a3a36bee143",
-      "82f05a30-a07c-5d4f-83a3-2156afc3ed35",
-      "8f750e3f-a3f4-5b39-8f9c-97cbf1eb56ec",
-      "95fc5a14-1b29-5364-810a-69fc76087256",
-      "a7da3b34-cced-5cac-bca5-7cde2160fdbf",
-      "a95bf8cd-02b1-5d88-b68d-c21999469de6",
-      "aace2213-b96e-55dc-90b1-8852a726d654",
-      "aea62142-bf4f-5655-8c52-b1e856151ce7",
-      "b6c3a09c-964b-5dd3-a091-e608967fe6ff",
-      "c39cd815-3b51-5b89-a4e4-5e9f2c0ca622",
-      "c77b27a2-a0b9-5b4b-903b-008ba93b0842",
-      "dc0561a2-2592-560f-8a87-20cd58a96753",
-      "e7f7d170-9ce3-5eb5-8c00-b201155164d8",
-      "e99f9b90-c624-5aa1-815f-a47f478f7da3"
-    ],
-    "artist_names": [],
-    "thg_galleries": [],
-    "media": [],
-    "languages": [
-      "ar",
-      "en",
-      "es",
-      "fr"
-    ],
-    "sort_key": 35,
-    "export_filename": "monument_afc571f4-5986-5e46-b1ec-3dde40394350"
   },
   {
     "id": "e9446de8-0118-5c68-aa90-cc7965c9040a",
@@ -23940,5 +23010,935 @@
     ],
     "sort_key": 61,
     "export_filename": "monument_4a195ed6-f6a1-5d77-b47a-6fcc6207735d"
+  },
+  {
+    "id": "2a96e20e-2325-5bea-be93-cd4c4d73eac0",
+    "type": "monument",
+    "internal_name": "Citadel of Salah al-Din al-Ayyubi.",
+    "backward_compatibility": "mwnf3:monuments:ISL:eg:Mon01:8",
+    "parent_id": "6a52adda-dec5-5943-815f-929ebbdef5b9",
+    "partner_id": "bc3696f3-8f77-5a5a-8d83-cb8445448b36",
+    "country_id": "egy",
+    "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+    "owner_reference": null,
+    "mwnf_reference": "ET 08",
+    "start_date": 1175,
+    "end_date": 1225,
+    "latitude": null,
+    "longitude": null,
+    "images": [
+      {
+        "url": "https://inventory.metanull.eu/pub/4cb88f23-2f47-5425-a26f-ade59cbc9bdc.jpg",
+        "display_order": 1,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/b80d38ba-fb6b-50e6-b97d-9331303d18db.jpg",
+        "display_order": 2,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/8b391f3b-af78-579d-9dc8-c2610d431855.jpg",
+        "display_order": 3,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      }
+    ],
+    "dynasty_ids": [
+      "b812e3d9-24d7-5ef1-bfc7-8031d0fa5144"
+    ],
+    "related_items": [],
+    "tags": [
+      "architecture militaire",
+      "arquitectura militar",
+      "citadel.",
+      "citadelles",
+      "ciudadela.",
+      "Islamic | All",
+      "Islamic | Ayyubid",
+      "Military",
+      "military architecture",
+      "muralla",
+      "torre",
+      "tours",
+      "Tower",
+      "wall",
+      "برج",
+      "سور",
+      "عمارة حربية",
+      "قلعة."
+    ],
+    "glossary_ids": [
+      "0f3fb66d-a491-591b-a0c2-56e11ec481aa",
+      "13e5a720-86da-5489-8550-6975b61c89fd",
+      "1967d28e-68f6-5e68-b680-9a66e81477fb",
+      "2003ec95-a720-51cb-9dcd-774d9dc9f389",
+      "34f3c711-7719-5478-a311-2b54051f81d0",
+      "3d299572-ee10-5a78-93a1-b50bfe645ec5",
+      "441e3156-be30-517c-a195-12e2d3486ed8",
+      "4c2bb21c-6364-5e2c-ad76-cc117a2e1056",
+      "53b06a4c-1741-53c4-bd23-415aa3ce7613",
+      "a25816af-9610-5a9b-a762-50fcfbbe7fee",
+      "ac325296-5e0b-5e3e-b8c7-d6a3a6d559ca",
+      "afa2f843-fdd4-5a67-9298-c7381518b3c8",
+      "bd6ee598-f323-5770-a786-0151295aea83",
+      "c47920b0-c22e-53d0-aa8c-93eb3956ca0e",
+      "d741661c-846f-560d-a11c-19720819ac9a",
+      "e99f9b90-c624-5aa1-815f-a47f478f7da3",
+      "ea9e06ca-7872-5541-9ac2-11302f8890c2",
+      "f21a9ff0-ae8f-5ff9-be18-36b4a4db6794"
+    ],
+    "artist_names": [],
+    "thg_galleries": [
+      {
+        "id": "e7ab71b7-4e32-5d7e-88bc-6dbffbaa4bb2",
+        "name": "The Table Is Set",
+        "names": {
+          "en": "The Table Is Set"
+        }
+      }
+    ],
+    "media": [],
+    "languages": [
+      "ar",
+      "en",
+      "es",
+      "fr"
+    ],
+    "sort_key": 63,
+    "export_filename": "monument_2a96e20e-2325-5bea-be93-cd4c4d73eac0"
+  },
+  {
+    "id": "afc571f4-5986-5e46-b1ec-3dde40394350",
+    "type": "monument",
+    "internal_name": "Mosque of al-Azhar.",
+    "backward_compatibility": "mwnf3:monuments:ISL:eg:Mon01:3",
+    "parent_id": "69058557-66e2-56aa-b36c-92abafe9b680",
+    "partner_id": "bc3696f3-8f77-5a5a-8d83-cb8445448b36",
+    "country_id": "egy",
+    "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+    "owner_reference": null,
+    "mwnf_reference": "ET 03",
+    "start_date": 950,
+    "end_date": 1000,
+    "latitude": null,
+    "longitude": null,
+    "images": [
+      {
+        "url": "https://inventory.metanull.eu/pub/abc2d1e0-687d-5320-ae87-a3af72ced3c5.jpg",
+        "display_order": 1,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/88b57eee-93d2-50d4-92a4-fbc174e2d658.jpg",
+        "display_order": 2,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/01c1a32f-a8fb-5aca-9270-1452ccb9a11c.jpg",
+        "display_order": 3,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/59ba0923-e7af-51a9-a751-b4b084dcca9f.jpg",
+        "display_order": 4,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/e5620f4d-676c-576f-92ef-7f5a0bd61c65.jpg",
+        "display_order": 5,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/c8073ec6-68b5-554e-867c-cd6e6182632c.jpg",
+        "display_order": 6,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/2a5d554d-5a67-5e7d-bb88-321114e733dd.jpg",
+        "display_order": 1,
+        "picture_type": "plan",
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      }
+    ],
+    "dynasty_ids": [
+      "c86e40a5-f47d-5f06-8a89-26f52f632eb0"
+    ],
+    "related_items": [
+      {
+        "id": "84f6b107-47b2-5cd1-a520-3a4f89856221",
+        "justifications": {
+          "ar": "يتميز الجامع الأموي بدمشق بوجود ممر في إيوان القبلة.",
+          "en": "The Umayyad Mosque in Damascus is distinguished by the presence of a passageway in the *qibla* *iwan*.",
+          "fr": "La Mosquée Omeyyade de Damas se distingue par l’existence d’un passage dans l’*iwan* de *qibla*.",
+          "es": "La mezquita de los Omeyas en Damasco se distingue por un pasaje en el *qibla iwan*."
+        }
+      },
+      {
+        "id": "7071b851-7d36-5699-a554-c47d6c0caa29",
+        "justifications": {
+          "ar": "يحتوي جامع الزيتونة ايضا على قبتين في جهة القبلة.",
+          "en": "The Zituna Mosque also has two domes on the *qibla* side.",
+          "fr": "La mosquée Zitouna a elle aussi deux dômes sur le côté de la *qibla*.",
+          "es": "La mezquita de Zituna también tiene dos cúpulas en el lado *qibla*."
+        }
+      },
+      {
+        "id": "b55d65e0-7851-5d7f-94f3-89e36361d38d",
+        "justifications": {
+          "ar": "تبرع الفاطمي الحاكم بأمر الله بهذا الباب لجامع الأزهر.",
+          "en": "The Fatimid Hakim bi-Amrillah donated this door to al-Azhar Mosque.",
+          "fr": "Le Fatimide Hakim bi Amrillah fit donation de cette porte pour la mosquée al-Azhar.",
+          "es": "El fatimí Hakim bi-Amrillah donó esta puerta a la mezquita de al-Azhar."
+        }
+      }
+    ],
+    "tags": [
+      "adornos vegetales",
+      "architecture pour l’enseignement",
+      "architecture religieuse",
+      "arquitectura educacional",
+      "arquitectura religiosa",
+      "congregational mosque.",
+      "décoration végétale",
+      "écriture coufique",
+      "Education",
+      "educational architecture",
+      "escritura cúfica",
+      "inscripción",
+      "inscription",
+      "inscriptions",
+      "Islamic | All",
+      "Islamic | Fatimid",
+      "Islamic | Mamluk",
+      "kufic script",
+      "mezquita aljama.",
+      "mosquée de congrégation",
+      "Religious",
+      "religious architecture",
+      "transept",
+      "transept aisle",
+      "transepto",
+      "universidad",
+      "universités",
+      "university",
+      "vegetal decoration",
+      "جامع",
+      "جامعة",
+      "زخرفة كتابيّة",
+      "زخرفة نباتيّة",
+      "عمارة تعليمية",
+      "عمارة دينيّة",
+      "مجاز."
+    ],
+    "glossary_ids": [
+      "0089ce74-d5cd-57d2-bbe4-c8de79b156c9",
+      "070e713b-f503-5f87-be41-16cb73c070b4",
+      "0f3fb66d-a491-591b-a0c2-56e11ec481aa",
+      "16131753-740a-5b87-bfb9-06606e67de19",
+      "3d198a73-3a55-5a34-b209-561c8dc2c58e",
+      "3f35b372-188c-5440-a3a1-24902734c0d8",
+      "44562f82-b0b6-5353-939a-47fccfb7fa3c",
+      "455c1318-16a9-50f2-9c44-6643a9de238c",
+      "577792e7-dcb2-5783-bc01-836c6f2cded6",
+      "811580e5-c0b8-5c27-8c10-3a3a36bee143",
+      "82f05a30-a07c-5d4f-83a3-2156afc3ed35",
+      "8f750e3f-a3f4-5b39-8f9c-97cbf1eb56ec",
+      "95fc5a14-1b29-5364-810a-69fc76087256",
+      "a7da3b34-cced-5cac-bca5-7cde2160fdbf",
+      "a95bf8cd-02b1-5d88-b68d-c21999469de6",
+      "aace2213-b96e-55dc-90b1-8852a726d654",
+      "aea62142-bf4f-5655-8c52-b1e856151ce7",
+      "b6c3a09c-964b-5dd3-a091-e608967fe6ff",
+      "c39cd815-3b51-5b89-a4e4-5e9f2c0ca622",
+      "c77b27a2-a0b9-5b4b-903b-008ba93b0842",
+      "dc0561a2-2592-560f-8a87-20cd58a96753",
+      "e7f7d170-9ce3-5eb5-8c00-b201155164d8",
+      "e99f9b90-c624-5aa1-815f-a47f478f7da3"
+    ],
+    "artist_names": [],
+    "thg_galleries": [],
+    "media": [],
+    "languages": [
+      "ar",
+      "en",
+      "es",
+      "fr"
+    ],
+    "sort_key": 35,
+    "export_filename": "monument_afc571f4-5986-5e46-b1ec-3dde40394350"
+  },
+  {
+    "id": "912b204e-c92a-58e3-8cab-b04e1caa9f7e",
+    "type": "monument",
+    "internal_name": "Dome of the Rock.",
+    "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:4",
+    "parent_id": "8e0f513a-de1f-5e96-b829-036fc1463005",
+    "partner_id": "9d61c11b-d2fa-5227-9f73-d450019497be",
+    "country_id": "pse",
+    "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+    "owner_reference": null,
+    "mwnf_reference": "PA 04",
+    "start_date": 675,
+    "end_date": 725,
+    "latitude": 31.778045,
+    "longitude": 35.235396,
+    "images": [
+      {
+        "url": "https://inventory.metanull.eu/pub/fb68e98f-0564-54a2-b63c-b8008159833b.jpg",
+        "display_order": 1,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/9327bd12-d140-5068-ba46-841ec0f93682.jpg",
+        "display_order": 2,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/bb3a87bb-ccce-5878-91cb-e1c734a956b1.jpg",
+        "display_order": 3,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/767f88a9-3ce2-5ad1-98f6-e0ad6892c433.jpg",
+        "display_order": 4,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/462b2c74-f3c1-5c05-b11a-91a765dd2f4b.jpg",
+        "display_order": 5,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/ebcc9b46-4e90-550b-9e22-b2b5f4fa34c0.jpg",
+        "display_order": 6,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/c865ecdd-11bb-52dd-906b-7d7a761c03d1.jpg",
+        "display_order": 7,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/a0501163-16b1-53bb-ac7f-379bae45c01f.jpg",
+        "display_order": 8,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/7ae98bad-75ac-5799-9e78-c1f6e34918aa.jpg",
+        "display_order": 9,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/bffaad55-84aa-5c2a-8d69-d17be5354757.jpg",
+        "display_order": 10,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/f61bc9d2-8ed4-5cf1-911a-61eab174dea9.jpg",
+        "display_order": 11,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/a7cfe57c-cc4a-5476-98d3-0df679c1e31d.jpg",
+        "display_order": 1,
+        "picture_type": "plan",
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      }
+    ],
+    "dynasty_ids": [
+      "b372ff12-6d26-5b7b-84e0-c0679b12cfbb"
+    ],
+    "related_items": [
+      {
+        "id": "423ba8e5-2a5f-5713-a133-86900cda8eda",
+        "justifications": {
+          "ar": "يحمل الدينار اسم الخليفة عبد الملك بن مروان باني قبة الصخرة.",
+          "en": "The *dinar* bears the name of Caliph ‘Abd al-Malik ibn Marwan, builder of the Dome of the Rock.",
+          "fr": "Le *dinar* porte le nom du calife Abd al-Malik ibn Marwan, qui fit construire le Dôme du Rocher.",
+          "es": "El dinar porta el nombre del califa Abd al-Malik ibn Marwan, constructor de la Cúpula de la Roca."
+        }
+      }
+    ],
+    "tags": [
+      "Azulejo de cerámica",
+      "Carreaux en céramique",
+      "ceramic tile",
+      "chapado en oro.",
+      "cobre",
+      "Copper",
+      "cuivre",
+      "cúpula",
+      "cúpula de madera",
+      "doble cúpula",
+      "dome",
+      "dômes",
+      "dômes en bois",
+      "double dome",
+      "doubles-dômes",
+      "Education",
+      "gold-plate",
+      "Islamic | Abbasid",
+      "Islamic | All",
+      "Islamic | Ayyubid",
+      "Islamic | Fatimid",
+      "Islamic | Mamluk",
+      "Islamic | Muslim West",
+      "Islamic | Ottoman",
+      "Islamic | Umayyad",
+      "Isra’",
+      "Isra’",
+      "kachani",
+      "kashani (azulejos de cerámica)",
+      "kashani (ceramic tiles)",
+      "Mi’raj",
+      "Mi’raj",
+      "Mi’ray",
+      "mosaic",
+      "mosaico",
+      "mosaïques",
+      "Octagonal",
+      "octogonal",
+      "octogones",
+      "placage d’or",
+      "Religious",
+      "roca",
+      "roca del al-bayt al-muqaddas",
+      "rocher",
+      "rocher de al-Bayt al-Muqqadas",
+      "rock",
+      "rock of bayt al-muqaddas",
+      "Secular",
+      "wooden dome",
+      "الإسراء والمعراج",
+      "الصخرة",
+      "بلاط خزفي",
+      "صخرة بيت المقدس",
+      "فسيفساء",
+      "قاشاني",
+      "قبة",
+      "قبة خشبية",
+      "قبة مزدوجة",
+      "مثمّن",
+      "نحاس",
+      "نحاس مطلي بالذهب."
+    ],
+    "glossary_ids": [
+      "0f3fb66d-a491-591b-a0c2-56e11ec481aa",
+      "117026df-c5dc-512a-9991-1ed2c434ee26",
+      "1bcff5a5-1586-5d9e-a84e-b16a4a88bdae",
+      "220ac6c9-5bbb-5494-a7d7-a1992e0113c3",
+      "32178605-4854-58d8-b7b4-f35cf3cf68f4",
+      "44562f82-b0b6-5353-939a-47fccfb7fa3c",
+      "59b4beee-e4d9-52ef-99f1-2a66945a3694",
+      "8f750e3f-a3f4-5b39-8f9c-97cbf1eb56ec",
+      "95fc5a14-1b29-5364-810a-69fc76087256",
+      "a95bf8cd-02b1-5d88-b68d-c21999469de6",
+      "aea62142-bf4f-5655-8c52-b1e856151ce7",
+      "c2953466-916b-57e9-9f3b-409c9af9afa1",
+      "c39cd815-3b51-5b89-a4e4-5e9f2c0ca622",
+      "cccf5396-0f64-5785-9f34-bb8b7a5ffd5b",
+      "d741661c-846f-560d-a11c-19720819ac9a",
+      "dc0561a2-2592-560f-8a87-20cd58a96753",
+      "ddce3372-545d-5166-8dfc-c8bb72ab9fe8",
+      "eeddc1f9-aa34-58f7-8a63-ff3e19765ad6",
+      "f176a992-6546-55ba-a3e5-6877adc61b76"
+    ],
+    "artist_names": [],
+    "thg_galleries": [
+      {
+        "id": "0a393936-e887-535c-bf34-e7741e566c1d",
+        "name": "Arts in Dialogue",
+        "names": {
+          "en": "Arts in Dialogue"
+        }
+      },
+      {
+        "id": "9884c4d0-416a-5d95-8365-a92d158c2065",
+        "name": "The Hijaz Railway",
+        "names": {
+          "en": "The Hijaz Railway"
+        }
+      },
+      {
+        "id": "3854e510-66bb-5f9a-a6b8-dd1193551c88",
+        "name": "The Use of Colours in Art",
+        "names": {
+          "de": "Die Verwendung von Farben in der Kunst",
+          "en": "The Use of Colours in Art"
+        }
+      }
+    ],
+    "media": [],
+    "languages": [
+      "ar",
+      "en",
+      "es",
+      "fr"
+    ],
+    "sort_key": 5,
+    "export_filename": "monument_912b204e-c92a-58e3-8cab-b04e1caa9f7e"
+  },
+  {
+    "id": "b35cbc07-d87d-5f89-b803-e7930fc1b57b",
+    "type": "monument",
+    "internal_name": "*Sabil* of Sultan Qaytbay.",
+    "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:18",
+    "parent_id": "8e0f513a-de1f-5e96-b829-036fc1463005",
+    "partner_id": "9d61c11b-d2fa-5227-9f73-d450019497be",
+    "country_id": "pse",
+    "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+    "owner_reference": null,
+    "mwnf_reference": "PA 18",
+    "start_date": 1450,
+    "end_date": 1500,
+    "latitude": null,
+    "longitude": null,
+    "images": [
+      {
+        "url": "https://inventory.metanull.eu/pub/f53c8648-df91-5c9f-97a8-713a3cff3341.jpg",
+        "display_order": 1,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/c5b65874-9be8-53cf-87f4-951913c4b9c9.jpg",
+        "display_order": 2,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/961f36af-4e95-5e5a-b8e2-766256044a32.jpg",
+        "display_order": 3,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/1bc6f997-35d5-57d2-a08b-c8cf42d27227.jpg",
+        "display_order": 4,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/ee8be729-9ce2-5ac2-9e42-fa46ce78805f.jpg",
+        "display_order": 5,
+        "picture_type": null,
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/837cb90a-682a-58b7-8912-a06fa5170a93.jpg",
+        "display_order": 1,
+        "picture_type": "plan",
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      },
+      {
+        "url": "https://inventory.metanull.eu/pub/46452a4d-3687-5057-a3a2-bdd932998252.jpg",
+        "display_order": 2,
+        "picture_type": "plan",
+        "languages": [
+          "ar",
+          "en",
+          "es",
+          "fr"
+        ],
+        "captions": {},
+        "photographers": {},
+        "copyrights": {},
+        "photographer": null,
+        "copyright": null
+      }
+    ],
+    "dynasty_ids": [
+      "cc058ff2-1729-58a0-be91-e1ac612c1fe2",
+      "f1cbe826-876f-50ce-b965-80fab0039660"
+    ],
+    "related_items": [
+      {
+        "id": "1757e7cf-1d29-556c-9e11-f2696aaa848e",
+        "justifications": {
+          "ar": "مدرسة ومسجد السلطان قايتباي، نفس الباني.",
+          "en": "The *madrasa* and mosque of Sultan Qaytbay, the same builder.",
+          "fr": "La mosquée-*madrasa* du sultan Qaytbay, le même constructeur.",
+          "es": "La madrasa y mezquita del sultán Qaytbay, el mismo constructor."
+        }
+      },
+      {
+        "id": "dfeaa5f1-63bf-55dd-a784-98bce952f149",
+        "justifications": {
+          "ar": "يعود المنبر إلى فترة السلطان قايتباي.",
+          "en": "The *minbar* goes back to the period of Sultan Qaytbay.",
+          "fr": "Le *minbar* remonte à la période du sultan Qaytbay.",
+          "es": "El minbar data del período del sultán Qaytbay."
+        }
+      }
+    ],
+    "tags": [
+      "écriture naskhi",
+      "écriture naskhi mamelouke",
+      "Education",
+      "escritura nasji",
+      "escritura nasji mameluca",
+      "fontaines",
+      "fuente.",
+      "Islamic | Abbasid",
+      "Islamic | All",
+      "Islamic | Ayyubid",
+      "Islamic | Fatimid",
+      "Islamic | Mamluk",
+      "Islamic | Muslim West",
+      "Islamic | Ottoman",
+      "Islamic | Umayyad",
+      "Mamluk naskhi script",
+      "naskhi script",
+      "Religious",
+      "sabil",
+      "sabil",
+      "sabil",
+      "Secular",
+      "water fountain",
+      "خط نسخ",
+      "خط نسخ مملوكي",
+      "سبيل، سبيل السلطان قايتباي",
+      "مياه."
+    ],
+    "glossary_ids": [
+      "0f3fb66d-a491-591b-a0c2-56e11ec481aa",
+      "44562f82-b0b6-5353-939a-47fccfb7fa3c",
+      "455c1318-16a9-50f2-9c44-6643a9de238c",
+      "76676210-58c4-5de1-89e6-594e4175ceac",
+      "8ffa05a8-a165-5e2c-b72e-27e8d5f953ac",
+      "a8525513-1742-5e9f-85de-bb2067ad9fb6",
+      "aea62142-bf4f-5655-8c52-b1e856151ce7",
+      "b8c40deb-d541-5941-870e-bbb5a22c7520",
+      "bd2ffd1a-1d12-5fc1-ab6b-b186e0622cb6",
+      "c39cd815-3b51-5b89-a4e4-5e9f2c0ca622",
+      "c98013e1-9336-5b90-9d71-2658cca1e0ca",
+      "cc92b83e-cb72-55df-b6de-8ddaf5a44e3f",
+      "cccf5396-0f64-5785-9f34-bb8b7a5ffd5b",
+      "d71360cd-eac1-5408-b6b3-59ad3d8464b9",
+      "dc0561a2-2592-560f-8a87-20cd58a96753",
+      "ddce3372-545d-5166-8dfc-c8bb72ab9fe8",
+      "e2af48f9-49cb-51b7-84fd-bbcca177f07b",
+      "e99f9b90-c624-5aa1-815f-a47f478f7da3",
+      "fb4643f3-3421-5aaa-8b4f-85806f394bac"
+    ],
+    "artist_names": [],
+    "thg_galleries": [
+      {
+        "id": "8635ee08-9015-5583-8d09-526c932e8d36",
+        "name": "Water in Islam",
+        "names": {
+          "en": "Water in Islam"
+        }
+      }
+    ],
+    "media": [],
+    "languages": [
+      "ar",
+      "en",
+      "es",
+      "fr"
+    ],
+    "sort_key": 115,
+    "export_filename": "monument_b35cbc07-d87d-5f89-b803-e7930fc1b57b"
   }
 ]
