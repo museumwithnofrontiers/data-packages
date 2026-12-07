@@ -362,18 +362,44 @@
     "media": [],
     "related_items": [
       {
-        "id": "d861eea4-5eaf-5a74-81c8-1ecb64d9a358",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:2",
+        "id": "e1497659-518a-54a8-b03c-6d046f84fa2f",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:4",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
+        "in_package": false,
         "justifications": {
-          "ar": "ضمن القصر الأموي الجص الأرضي وجد و الذي يظهر موسيقيين.",
-          "en": "Within this Umayyad palace, floor frescos were found which show musicians.",
-          "fr": "Peintures de sol montrant des musiciens mises au jour à l’intérieur du palais omeyyade.",
-          "es": "Dentro de este palacio omeya, se han encontrado frescos en el suelo que muestran músicos."
+          "ar": "البناء الذي جلبت منه مشغولات الجص الذي يرى هنا هو من عفر في الصحراء الأردنية.",
+          "en": "The building from which the fresco comes is here seen from afar in the Jordanian desert.",
+          "fr": "L’édifice d’où provient la fresque, vu ici de loin dans le désert jordanien.",
+          "es": "La construcción de la cual proviene este fresco se puede observar a distancia en el desierto de Jordania."
         },
-        "url": null
+        "names": {
+          "ar": "قصير عمرة.",
+          "en": "Qusayr ‘Amra.",
+          "fr": "Qousayr Amra.",
+          "es": "Qusayr Amra"
+        },
+        "country_id": "jor",
+        "image": "https://inventory.metanull.eu/pub/2021187c-f05f-5964-ae3d-e58f825c5bc9.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e1497659-518a-54a8-b03c-6d046f84fa2f"
+      },
+      {
+        "id": "4c2db764-43bb-574c-9e09-b5f486e451c3",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:de:Mus01:2",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {},
+        "names": {
+          "ar": "أسد رابض من المْشّتّى.",
+          "de": "Liegender Löwe aus Mschatta.",
+          "en": "Lion from the Palace of Mushatta.",
+          "fr": "Lion couché de Mchatta.",
+          "es": "León del palacio de Mushatta."
+        },
+        "country_id": "deu",
+        "image": "https://inventory.metanull.eu/pub/cdd45886-6c7f-5189-8805-5364504402de.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4c2db764-43bb-574c-9e09-b5f486e451c3"
       },
       {
         "id": "d2379132-91f2-5a63-8508-ac615d5bf783",
@@ -392,78 +418,6 @@
         "country_id": "deu",
         "image": "https://inventory.metanull.eu/pub/810738d2-f6ab-561f-80c5-1d37ced4b601.jpg",
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/d2379132-91f2-5a63-8508-ac615d5bf783"
-      },
-      {
-        "id": "703bcca9-4c28-508b-8d25-b6f6138c138c",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:50",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {},
-        "url": null
-      },
-      {
-        "id": "56acaf8e-1d2d-5882-9b67-7d024e5744ff",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:48",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "هذا الراقص من الجص هو من جزء مختلف من نفس القصر.",
-          "en": "This fresco of a dancer comes from a different part of the same palace.",
-          "fr": "Cette fresque à la danseuse provient d’une autre partie du même palais."
-        },
-        "url": null
-      },
-      {
-        "id": "3a0eac5c-b039-57d4-9958-f23bbfce364b",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:46",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "الموسيقي هو من نفس القصر.",
-          "en": "The musician is from the same palace.",
-          "fr": "Le musicien provient du même palais.",
-          "es": "El músico pertenece al mismo palacio."
-        },
-        "url": null
-      },
-      {
-        "id": "3ef00d87-7d99-5046-8489-348689e5698a",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:49",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {},
-        "url": null
-      },
-      {
-        "id": "ab5f529a-54db-5914-b779-6e088fe95b11",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:5",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {},
-        "url": null
-      },
-      {
-        "id": "952ab9d3-ae66-55d8-89bd-8e1f14d55203",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:47",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {},
-        "url": null
-      },
-      {
-        "id": "4cd253cf-44cf-56c0-9d8c-9c6924980524",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:45",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {},
-        "url": null
       },
       {
         "id": "3c8378b6-b15a-5c21-874e-d7a334e3dab5",
@@ -502,44 +456,90 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/7fd24a74-b039-5ba4-b6a9-6fe4522c585f"
       },
       {
-        "id": "4c2db764-43bb-574c-9e09-b5f486e451c3",
+        "id": "ab5f529a-54db-5914-b779-6e088fe95b11",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:de:Mus01:2",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:5",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
+        "in_package": true,
         "justifications": {},
-        "names": {
-          "ar": "أسد رابض من المْشّتّى.",
-          "de": "Liegender Löwe aus Mschatta.",
-          "en": "Lion from the Palace of Mushatta.",
-          "fr": "Lion couché de Mchatta.",
-          "es": "León del palacio de Mushatta."
-        },
-        "country_id": "deu",
-        "image": "https://inventory.metanull.eu/pub/cdd45886-6c7f-5189-8805-5364504402de.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4c2db764-43bb-574c-9e09-b5f486e451c3"
+        "url": null
       },
       {
-        "id": "e1497659-518a-54a8-b03c-6d046f84fa2f",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:4",
+        "id": "4cd253cf-44cf-56c0-9d8c-9c6924980524",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:45",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
+        "in_package": true,
+        "justifications": {},
+        "url": null
+      },
+      {
+        "id": "3a0eac5c-b039-57d4-9958-f23bbfce364b",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:46",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
         "justifications": {
-          "ar": "البناء الذي جلبت منه مشغولات الجص الذي يرى هنا هو من عفر في الصحراء الأردنية.",
-          "en": "The building from which the fresco comes is here seen from afar in the Jordanian desert.",
-          "fr": "L’édifice d’où provient la fresque, vu ici de loin dans le désert jordanien.",
-          "es": "La construcción de la cual proviene este fresco se puede observar a distancia en el desierto de Jordania."
+          "ar": "الموسيقي هو من نفس القصر.",
+          "en": "The musician is from the same palace.",
+          "fr": "Le musicien provient du même palais.",
+          "es": "El músico pertenece al mismo palacio."
         },
-        "names": {
-          "ar": "قصير عمرة.",
-          "en": "Qusayr ‘Amra.",
-          "fr": "Qousayr Amra.",
-          "es": "Qusayr Amra"
+        "url": null
+      },
+      {
+        "id": "952ab9d3-ae66-55d8-89bd-8e1f14d55203",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:47",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {},
+        "url": null
+      },
+      {
+        "id": "56acaf8e-1d2d-5882-9b67-7d024e5744ff",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:48",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "هذا الراقص من الجص هو من جزء مختلف من نفس القصر.",
+          "en": "This fresco of a dancer comes from a different part of the same palace.",
+          "fr": "Cette fresque à la danseuse provient d’une autre partie du même palais."
         },
-        "country_id": "jor",
-        "image": "https://inventory.metanull.eu/pub/2021187c-f05f-5964-ae3d-e58f825c5bc9.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e1497659-518a-54a8-b03c-6d046f84fa2f"
+        "url": null
+      },
+      {
+        "id": "3ef00d87-7d99-5046-8489-348689e5698a",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:49",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {},
+        "url": null
+      },
+      {
+        "id": "703bcca9-4c28-508b-8d25-b6f6138c138c",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:50",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {},
+        "url": null
+      },
+      {
+        "id": "d861eea4-5eaf-5a74-81c8-1ecb64d9a358",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:2",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "ضمن القصر الأموي الجص الأرضي وجد و الذي يظهر موسيقيين.",
+          "en": "Within this Umayyad palace, floor frescos were found which show musicians.",
+          "fr": "Peintures de sol montrant des musiciens mises au jour à l’intérieur du palais omeyyade.",
+          "es": "Dentro de este palacio omeya, se han encontrado frescos en el suelo que muestran músicos."
+        },
+        "url": null
       }
     ],
     "gallery_references": [
@@ -694,26 +694,48 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/7c7c2cda-78e1-597a-b911-718576ff198a"
       },
       {
-        "id": "bf493827-b9c5-5274-9a0c-39fb761a93e1",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:tr:Mus01:3",
+        "id": "e1497659-518a-54a8-b03c-6d046f84fa2f",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:4",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {
-          "ar": "قطعة معمارية تطهر زينة تشخيصية .",
-          "en": "Architectural fragment displaying extensive figurative decoration.",
-          "es": "Fragmento arquitectónico que exhibe una extensa decoración metafórica."
+          "ar": "يضم القصر لوحات جداريه على الجص تجسد الحياة اليومية والبشر.",
+          "en": "The palace contains wall paintings on plaster portraying daily life and people.",
+          "fr": "Ces monuments contiennent des peintures murales sur plâtre décrivant des scènes et des gens de la vie quotidienne.",
+          "es": "El palacio contiene murales en escayola que muestran a personas y sus vidas cotidianas."
         },
         "names": {
-          "ar": "حلية معمارية.",
-          "en": "Figurative architectural fragment.",
-          "fr": "Fragment architectural à décor figuratif.",
-          "es": "Fragmento arquitectónico con decoración figurativa",
-          "tr": "Figürlü Mimari Parça."
+          "ar": "قصير عمرة.",
+          "en": "Qusayr ‘Amra.",
+          "fr": "Qousayr Amra.",
+          "es": "Qusayr Amra"
         },
-        "country_id": "tur",
-        "image": "https://inventory.metanull.eu/pub/aa930161-a168-5efd-8c74-bccf17416093.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/bf493827-b9c5-5274-9a0c-39fb761a93e1"
+        "country_id": "jor",
+        "image": "https://inventory.metanull.eu/pub/2021187c-f05f-5964-ae3d-e58f825c5bc9.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e1497659-518a-54a8-b03c-6d046f84fa2f"
+      },
+      {
+        "id": "10e14593-faff-5437-b999-efaa138e0262",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:13",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "حمام.",
+          "en": "A bathhouse.",
+          "fr": "Ces monuments contiennent des peintures murales sur plâtre décrivant des scènes et des gens de la vie quotidienne.",
+          "es": "Casa de baño."
+        },
+        "names": {
+          "ar": "حمام نور الدين.",
+          "en": "Hammam Nur al-Din",
+          "fr": "Hammam Nour al-Din.",
+          "es": "*Hammam* de Nur al-Din."
+        },
+        "country_id": "syr",
+        "image": "https://inventory.metanull.eu/pub/d7effca6-123d-5c9b-816f-06ba76bbb9b5.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/10e14593-faff-5437-b999-efaa138e0262"
       },
       {
         "id": "57c9e92a-cab4-5c9c-a712-2d7757fdd1cc",
@@ -739,18 +761,26 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/57c9e92a-cab4-5c9c-a712-2d7757fdd1cc"
       },
       {
-        "id": "a821e620-0be1-566e-9efd-535d3a1c2fcd",
+        "id": "f182ff55-9430-5024-a039-37fa558855a8",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:45",
+        "backward_compatibility": "mwnf3:objects:ISL:eg:Mus01:38",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
+        "in_package": false,
         "justifications": {
-          "ar": "أسلوب الزينة مشابه.",
-          "en": "Similar decorative style.",
+          "ar": "أسلوب زينة مشابه وتمثيل الحياة اليومية عن طريق صور حيوانات وبشر.",
+          "en": "Similar decorative style and representation of daily life through animal and human depictions.",
           "fr": "Ces pièces ont été rapprochées sur la base de leur style décoratif et de la représentation de la vie quotidienne à travers des peintures animales et humaines.",
-          "es": "Estilo decorativo similar."
+          "es": "Estilo decorativo y representación de la vida cotidiana similares, se demuestra con imágenes de humanos y animales."
         },
-        "url": null
+        "names": {
+          "ar": "طبق كبير.",
+          "en": "Large dish.",
+          "fr": "Grande assiette",
+          "es": "Fuente."
+        },
+        "country_id": "egy",
+        "image": "https://inventory.metanull.eu/pub/858ed108-a00b-5f84-9bfc-9b9d4668cec8.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/f182ff55-9430-5024-a039-37fa558855a8"
       },
       {
         "id": "3a0eac5c-b039-57d4-9958-f23bbfce364b",
@@ -781,48 +811,18 @@
         "url": null
       },
       {
-        "id": "10e14593-faff-5437-b999-efaa138e0262",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:13",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "حمام.",
-          "en": "A bathhouse.",
-          "fr": "Ces monuments contiennent des peintures murales sur plâtre décrivant des scènes et des gens de la vie quotidienne.",
-          "es": "Casa de baño."
-        },
-        "names": {
-          "ar": "حمام نور الدين.",
-          "en": "Hammam Nur al-Din",
-          "fr": "Hammam Nour al-Din.",
-          "es": "*Hammam* de Nur al-Din."
-        },
-        "country_id": "syr",
-        "image": "https://inventory.metanull.eu/pub/d7effca6-123d-5c9b-816f-06ba76bbb9b5.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/10e14593-faff-5437-b999-efaa138e0262"
-      },
-      {
-        "id": "f182ff55-9430-5024-a039-37fa558855a8",
+        "id": "a821e620-0be1-566e-9efd-535d3a1c2fcd",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:eg:Mus01:38",
+        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:45",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
+        "in_package": true,
         "justifications": {
-          "ar": "أسلوب زينة مشابه وتمثيل الحياة اليومية عن طريق صور حيوانات وبشر.",
-          "en": "Similar decorative style and representation of daily life through animal and human depictions.",
+          "ar": "أسلوب الزينة مشابه.",
+          "en": "Similar decorative style.",
           "fr": "Ces pièces ont été rapprochées sur la base de leur style décoratif et de la représentation de la vie quotidienne à travers des peintures animales et humaines.",
-          "es": "Estilo decorativo y representación de la vida cotidiana similares, se demuestra con imágenes de humanos y animales."
+          "es": "Estilo decorativo similar."
         },
-        "names": {
-          "ar": "طبق كبير.",
-          "en": "Large dish.",
-          "fr": "Grande assiette",
-          "es": "Fuente."
-        },
-        "country_id": "egy",
-        "image": "https://inventory.metanull.eu/pub/858ed108-a00b-5f84-9bfc-9b9d4668cec8.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/f182ff55-9430-5024-a039-37fa558855a8"
+        "url": null
       },
       {
         "id": "fcbd9f29-7966-5d95-9485-7fe900be4b80",
@@ -847,26 +847,26 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/fcbd9f29-7966-5d95-9485-7fe900be4b80"
       },
       {
-        "id": "e1497659-518a-54a8-b03c-6d046f84fa2f",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:4",
+        "id": "bf493827-b9c5-5274-9a0c-39fb761a93e1",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:tr:Mus01:3",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {
-          "ar": "يضم القصر لوحات جداريه على الجص تجسد الحياة اليومية والبشر.",
-          "en": "The palace contains wall paintings on plaster portraying daily life and people.",
-          "fr": "Ces monuments contiennent des peintures murales sur plâtre décrivant des scènes et des gens de la vie quotidienne.",
-          "es": "El palacio contiene murales en escayola que muestran a personas y sus vidas cotidianas."
+          "ar": "قطعة معمارية تطهر زينة تشخيصية .",
+          "en": "Architectural fragment displaying extensive figurative decoration.",
+          "es": "Fragmento arquitectónico que exhibe una extensa decoración metafórica."
         },
         "names": {
-          "ar": "قصير عمرة.",
-          "en": "Qusayr ‘Amra.",
-          "fr": "Qousayr Amra.",
-          "es": "Qusayr Amra"
+          "ar": "حلية معمارية.",
+          "en": "Figurative architectural fragment.",
+          "fr": "Fragment architectural à décor figuratif.",
+          "es": "Fragmento arquitectónico con decoración figurativa",
+          "tr": "Figürlü Mimari Parça."
         },
-        "country_id": "jor",
-        "image": "https://inventory.metanull.eu/pub/2021187c-f05f-5964-ae3d-e58f825c5bc9.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e1497659-518a-54a8-b03c-6d046f84fa2f"
+        "country_id": "tur",
+        "image": "https://inventory.metanull.eu/pub/aa930161-a168-5efd-8c74-bccf17416093.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/bf493827-b9c5-5274-9a0c-39fb761a93e1"
       }
     ],
     "gallery_references": [
@@ -1267,18 +1267,26 @@
     "media": [],
     "related_items": [
       {
-        "id": "3a0eac5c-b039-57d4-9958-f23bbfce364b",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:46",
+        "id": "e1497659-518a-54a8-b03c-6d046f84fa2f",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:4",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
+        "in_package": false,
         "justifications": {
-          "ar": "تحمل اللوحتين نفس الفكرة الرئيسة وهي العزف على الآلات الموسيقية.",
-          "en": "Both frescos have the same theme of playing musical instruments.",
-          "fr": "Les deux fresques ont les mêmes thèmes, des musiciens jouant de leurs instruments.",
-          "es": "Ambos frescos tienen la misma temática de los músicos tocando instrumentos."
+          "ar": "هذه اللوحة جزء من لوحات الفريسكو الخاصة بقُصير عمرة.",
+          "en": "The panel is part of the fresco paintings from Qusayr Amra.",
+          "fr": "Le panneau appartient aux fresques peintes de Qousayr Amra.",
+          "es": "El panel forma parte de los frescos de Qusayr Amra."
         },
-        "url": null
+        "names": {
+          "ar": "قصير عمرة.",
+          "en": "Qusayr ‘Amra.",
+          "fr": "Qousayr Amra.",
+          "es": "Qusayr Amra"
+        },
+        "country_id": "jor",
+        "image": "https://inventory.metanull.eu/pub/2021187c-f05f-5964-ae3d-e58f825c5bc9.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e1497659-518a-54a8-b03c-6d046f84fa2f"
       },
       {
         "id": "4cec7fd2-9c51-5d92-b223-cc2c061e7fc9",
@@ -1325,28 +1333,6 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/13951807-1976-5889-bda1-2525eb1918f4"
       },
       {
-        "id": "e1497659-518a-54a8-b03c-6d046f84fa2f",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:4",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "هذه اللوحة جزء من لوحات الفريسكو الخاصة بقُصير عمرة.",
-          "en": "The panel is part of the fresco paintings from Qusayr Amra.",
-          "fr": "Le panneau appartient aux fresques peintes de Qousayr Amra.",
-          "es": "El panel forma parte de los frescos de Qusayr Amra."
-        },
-        "names": {
-          "ar": "قصير عمرة.",
-          "en": "Qusayr ‘Amra.",
-          "fr": "Qousayr Amra.",
-          "es": "Qusayr Amra"
-        },
-        "country_id": "jor",
-        "image": "https://inventory.metanull.eu/pub/2021187c-f05f-5964-ae3d-e58f825c5bc9.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e1497659-518a-54a8-b03c-6d046f84fa2f"
-      },
-      {
         "id": "f968ffa7-16a4-52b6-80b2-1fcd031e5841",
         "type": "object",
         "backward_compatibility": "mwnf3:objects:ISL:de:Mus01:23",
@@ -1368,6 +1354,20 @@
         "country_id": "deu",
         "image": "https://inventory.metanull.eu/pub/5ae694fb-9f84-5638-8aef-caf984f351c1.jpg",
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/f968ffa7-16a4-52b6-80b2-1fcd031e5841"
+      },
+      {
+        "id": "3a0eac5c-b039-57d4-9958-f23bbfce364b",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:46",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "تحمل اللوحتين نفس الفكرة الرئيسة وهي العزف على الآلات الموسيقية.",
+          "en": "Both frescos have the same theme of playing musical instruments.",
+          "fr": "Les deux fresques ont les mêmes thèmes, des musiciens jouant de leurs instruments.",
+          "es": "Ambos frescos tienen la misma temática de los músicos tocando instrumentos."
+        },
+        "url": null
       }
     ],
     "gallery_references": [
@@ -1529,18 +1529,49 @@
     "media": [],
     "related_items": [
       {
-        "id": "d861eea4-5eaf-5a74-81c8-1ecb64d9a358",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:2",
+        "id": "17d6e18b-8628-5642-bf1b-3e753e6d63d6",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:it:Mon01:10",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
+        "in_package": false,
         "justifications": {
-          "ar": "تظهر القطعتان صورًا بشرية مطبوعة على لوحة جصية تعود للسلالة الحاكمة ذاتها.",
-          "en": "Both represent human figures in fresco from the same dynasty.",
-          "fr": "Les deux représentent des figures humaines sur fresque de même dynastie.",
-          "es": "Ambas representan figuras humanas en un fresco de la misma dinastía."
+          "ar": "تمّ رسم كلا اللوحتين من قِبل فنانين ذوي أصول إيرانية وساسانية تأثروا بالثقافة الشرقية.",
+          "en": "Both works were painted by artists of Iranian and Sassanian descent and were influenced by Eastern culture.",
+          "fr": "Les deux œuvres sont peintes par des artistes d’origine iranienne et sassanide et étaient influencées par la culture orientale.",
+          "es": "Ambas obras fueron pintadas por artistas de ascendencia iraní y sasánida y estuvieron influenciados por la cultura oriental."
         },
-        "url": null
+        "names": {
+          "ar": "سقف خشبي ملون في كنيسة البالاتينا.",
+          "en": "Painted wooden ceiling of the Palatine Chapel.",
+          "fr": "Plafond en bois peint de la chapelle Palatine.",
+          "it": "Soffitto ligneo dipinto della Cappella Palatina.",
+          "es": "Techumbre pintada de la Capilla Palatina"
+        },
+        "country_id": "ita",
+        "image": "https://inventory.metanull.eu/pub/d0959f0b-34a3-51bb-8ed0-5c1de28bdcf0.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/17d6e18b-8628-5642-bf1b-3e753e6d63d6"
+      },
+      {
+        "id": "e1497659-518a-54a8-b03c-6d046f84fa2f",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:4",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "تُعتبر اللوحات الجصية أي الفريسكو, جزء من اللوحات الجدارية الخاصة بقصير عمرة.",
+          "en": "The fresco is part of the wall paintings of Qusayr Amra.",
+          "fr": "La fresque fait partie des peintures murales de Qousayr Amra.",
+          "es": "El fresco es parte de las pinturas de la pared de Qusayr Amra."
+        },
+        "names": {
+          "ar": "قصير عمرة.",
+          "en": "Qusayr ‘Amra.",
+          "fr": "Qousayr Amra.",
+          "es": "Qusayr Amra"
+        },
+        "country_id": "jor",
+        "image": "https://inventory.metanull.eu/pub/2021187c-f05f-5964-ae3d-e58f825c5bc9.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e1497659-518a-54a8-b03c-6d046f84fa2f"
       },
       {
         "id": "4cec7fd2-9c51-5d92-b223-cc2c061e7fc9",
@@ -1565,73 +1596,6 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4cec7fd2-9c51-5d92-b223-cc2c061e7fc9"
       },
       {
-        "id": "8473d6b1-ff39-54e8-aa27-a77f671d0068",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:5",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تظهر القطعتان صورًا لُحكام مطبوعة على لوحة جصية تعود للسلالة الحاكمة ذاتها.",
-          "en": "Both works represent figures of rulers from the same dynasty.",
-          "fr": "Les deux œuvres représentent des souverains de la même dynastie.",
-          "es": "Ambas obras representan figuras de gobernadores de la misma dinastía."
-        },
-        "names": {
-          "ar": "القسم السفلي من تمثال.",
-          "en": "Lower half of a sculpturesque high relief.",
-          "fr": "Moitié inférieure d’un haut-relief.",
-          "es": "Mitad inferior de un altorrelieve."
-        },
-        "country_id": "syr",
-        "image": "https://inventory.metanull.eu/pub/43baf1f9-498d-5776-8844-f509c630b641.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/8473d6b1-ff39-54e8-aa27-a77f671d0068"
-      },
-      {
-        "id": "17d6e18b-8628-5642-bf1b-3e753e6d63d6",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:it:Mon01:10",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تمّ رسم كلا اللوحتين من قِبل فنانين ذوي أصول إيرانية وساسانية تأثروا بالثقافة الشرقية.",
-          "en": "Both works were painted by artists of Iranian and Sassanian descent and were influenced by Eastern culture.",
-          "fr": "Les deux œuvres sont peintes par des artistes d’origine iranienne et sassanide et étaient influencées par la culture orientale.",
-          "es": "Ambas obras fueron pintadas por artistas de ascendencia iraní y sasánida y estuvieron influenciados por la cultura oriental."
-        },
-        "names": {
-          "ar": "سقف خشبي ملون في كنيسة البالاتينا.",
-          "en": "Painted wooden ceiling of the Palatine Chapel.",
-          "fr": "Plafond en bois peint de la chapelle Palatine.",
-          "it": "Soffitto ligneo dipinto della Cappella Palatina.",
-          "es": "Techumbre pintada de la Capilla Palatina"
-        },
-        "country_id": "ita",
-        "image": "https://inventory.metanull.eu/pub/d0959f0b-34a3-51bb-8ed0-5c1de28bdcf0.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/17d6e18b-8628-5642-bf1b-3e753e6d63d6"
-      },
-      {
-        "id": "ed505641-7fab-598f-a27b-c58fb38cc49e",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:uk:Mus03:24",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تحمل القطعتان صورًا لٌحكام مُسلمين.",
-          "en": "Both works depict Muslim rulers.",
-          "fr": "Les deux œuvres représentent des souverains musulmans.",
-          "es": "Ambas obras representan gobernadores musulmanes."
-        },
-        "names": {
-          "ar": "لوحة شخصية للسلطان العثماني أحمد الأول.",
-          "en": "Portrait of the Ottoman Sultan Ahmed I.",
-          "fr": "Portrait du sultan ottoman Ahmed Ier.",
-          "es": "Retrato del Sultán otomano Ahmed I"
-        },
-        "country_id": "gbr",
-        "image": "https://inventory.metanull.eu/pub/d8dd2a47-9d19-502e-ab69-bde158c47d50.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/ed505641-7fab-598f-a27b-c58fb38cc49e"
-      },
-      {
         "id": "13951807-1976-5889-bda1-2525eb1918f4",
         "type": "monument",
         "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:28",
@@ -1654,26 +1618,62 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/13951807-1976-5889-bda1-2525eb1918f4"
       },
       {
-        "id": "e1497659-518a-54a8-b03c-6d046f84fa2f",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:4",
+        "id": "d861eea4-5eaf-5a74-81c8-1ecb64d9a358",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:2",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "تظهر القطعتان صورًا بشرية مطبوعة على لوحة جصية تعود للسلالة الحاكمة ذاتها.",
+          "en": "Both represent human figures in fresco from the same dynasty.",
+          "fr": "Les deux représentent des figures humaines sur fresque de même dynastie.",
+          "es": "Ambas representan figuras humanas en un fresco de la misma dinastía."
+        },
+        "url": null
+      },
+      {
+        "id": "8473d6b1-ff39-54e8-aa27-a77f671d0068",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:5",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {
-          "ar": "تُعتبر اللوحات الجصية أي الفريسكو, جزء من اللوحات الجدارية الخاصة بقصير عمرة.",
-          "en": "The fresco is part of the wall paintings of Qusayr Amra.",
-          "fr": "La fresque fait partie des peintures murales de Qousayr Amra.",
-          "es": "El fresco es parte de las pinturas de la pared de Qusayr Amra."
+          "ar": "تظهر القطعتان صورًا لُحكام مطبوعة على لوحة جصية تعود للسلالة الحاكمة ذاتها.",
+          "en": "Both works represent figures of rulers from the same dynasty.",
+          "fr": "Les deux œuvres représentent des souverains de la même dynastie.",
+          "es": "Ambas obras representan figuras de gobernadores de la misma dinastía."
         },
         "names": {
-          "ar": "قصير عمرة.",
-          "en": "Qusayr ‘Amra.",
-          "fr": "Qousayr Amra.",
-          "es": "Qusayr Amra"
+          "ar": "القسم السفلي من تمثال.",
+          "en": "Lower half of a sculpturesque high relief.",
+          "fr": "Moitié inférieure d’un haut-relief.",
+          "es": "Mitad inferior de un altorrelieve."
         },
-        "country_id": "jor",
-        "image": "https://inventory.metanull.eu/pub/2021187c-f05f-5964-ae3d-e58f825c5bc9.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e1497659-518a-54a8-b03c-6d046f84fa2f"
+        "country_id": "syr",
+        "image": "https://inventory.metanull.eu/pub/43baf1f9-498d-5776-8844-f509c630b641.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/8473d6b1-ff39-54e8-aa27-a77f671d0068"
+      },
+      {
+        "id": "ed505641-7fab-598f-a27b-c58fb38cc49e",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:uk:Mus03:24",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "تحمل القطعتان صورًا لٌحكام مُسلمين.",
+          "en": "Both works depict Muslim rulers.",
+          "fr": "Les deux œuvres représentent des souverains musulmans.",
+          "es": "Ambas obras representan gobernadores musulmanes."
+        },
+        "names": {
+          "ar": "لوحة شخصية للسلطان العثماني أحمد الأول.",
+          "en": "Portrait of the Ottoman Sultan Ahmed I.",
+          "fr": "Portrait du sultan ottoman Ahmed Ier.",
+          "es": "Retrato del Sultán otomano Ahmed I"
+        },
+        "country_id": "gbr",
+        "image": "https://inventory.metanull.eu/pub/d8dd2a47-9d19-502e-ab69-bde158c47d50.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/ed505641-7fab-598f-a27b-c58fb38cc49e"
       }
     ],
     "gallery_references": [
@@ -1815,99 +1815,27 @@
     "media": [],
     "related_items": [
       {
-        "id": "2ce846c0-44cf-593b-a417-5ec441dd4212",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:tn:Mus01_A:35",
+        "id": "17d6e18b-8628-5642-bf1b-3e753e6d63d6",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:it:Mon01:10",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {
-          "ar": "تحمل اللوحتان نفس الموضوع الرئيس ألا وهو العزف على الآلات الموسيقية مثل الناي.",
-          "en": "Both works depict the theme of playing music with a flute.",
-          "fr": "Les deux œuvres illustrent le fait de jouer de la flûte.",
-          "es": "Ambos frescos representan la temática de tocar instrumentos musicales con una flauta."
+          "ar": "تحمل بعض اللوحات الخاصة بسقف الكنيسة صورًا لعازفي الناي.",
+          "en": "The painted ceiling of the chapel depicts figures of musicians playing flutes.",
+          "fr": "Le plafond peint de la chapelle représente des musiciens jouant de la flûte.",
+          "es": "La techumbre pintada de la capilla representa figuras de músicos tocando flautas."
         },
         "names": {
-          "ar": "نحت غائر من الرخام المنحوت.",
-          "en": "Bas-relief in carved marble.",
-          "fr": "Bas-relief en marbre sculpté.",
-          "es": "Relieve en mármol."
+          "ar": "سقف خشبي ملون في كنيسة البالاتينا.",
+          "en": "Painted wooden ceiling of the Palatine Chapel.",
+          "fr": "Plafond en bois peint de la chapelle Palatine.",
+          "it": "Soffitto ligneo dipinto della Cappella Palatina.",
+          "es": "Techumbre pintada de la Capilla Palatina"
         },
-        "country_id": "tun",
-        "image": "https://inventory.metanull.eu/pub/bc69951f-b123-5391-b062-dc2e32e3aada.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/2ce846c0-44cf-593b-a417-5ec441dd4212"
-      },
-      {
-        "id": "d861eea4-5eaf-5a74-81c8-1ecb64d9a358",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:2",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "تحمل اللوحتان نفس الموضوع الرئيس ألا وهو العزف على الآلات الموسيقية كما أنهما مرتبطان تقنيًا وزمنيًا.",
-          "en": "Both works depict the theme of playing musical instruments and are technically and chronologically related.",
-          "fr": "Les deux œuvres illustrent le fait de jouer d’un instrument de musique et sont en rapport au plan technique et chronologique.",
-          "es": "Ambos frescos representan la temática de tocar instrumentos musicales y están relacionados técnica y cronológicamente."
-        },
-        "url": null
-      },
-      {
-        "id": "57c9e92a-cab4-5c9c-a712-2d7757fdd1cc",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:de:Mus01:8",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تحمل اللوحتان نفس الموضوع الرئيس ألا وهو العزف على الآلات الموسيقية.",
-          "en": "Both works depict the theme of playing musical instruments.",
-          "fr": "Les deux œuvres illustrent le fait de jouer d’un instrument de musique.",
-          "es": "Ambos frescos representan la temática de tocar instrumentos musicales."
-        },
-        "names": {
-          "ar": "أربعة قضبان عاجية.",
-          "de": "Vier Elfenbeinleisten.",
-          "en": "Four ivory panels.",
-          "fr": "Quatre panneaux d’ivoire.",
-          "es": "Cuatro placas de marfil."
-        },
-        "country_id": "deu",
-        "image": "https://inventory.metanull.eu/pub/87df936f-56c3-54dd-a8e2-2d9363e1633c.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/57c9e92a-cab4-5c9c-a712-2d7757fdd1cc"
-      },
-      {
-        "id": "ab5f529a-54db-5914-b779-6e088fe95b11",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:5",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "تحمل اللوحتان نفس الموضوع الرئيس ألا وهو العزف على الآلات الموسيقية.",
-          "en": "Both frescos depict the theme of playing a musical instrument.",
-          "fr": "Les deux fresques illustrent le fait de jouer d’un instrument de musique.",
-          "es": "Ambos frescos representan la temática de tocar instrumentos musicales."
-        },
-        "url": null
-      },
-      {
-        "id": "f182ff55-9430-5024-a039-37fa558855a8",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:eg:Mus01:38",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تحمل اللوحتان نفس الموضوع الرئيس ألا وهو العزف على الآلات الموسيقية.",
-          "en": "Both works depict the theme of playing musical instruments.",
-          "fr": "Les deux œuvres illustrent le fait de jouer d’instruments de musique.",
-          "es": "Ambos frescos representan la temática de tocar instrumentos musicales."
-        },
-        "names": {
-          "ar": "طبق كبير.",
-          "en": "Large dish.",
-          "fr": "Grande assiette",
-          "es": "Fuente."
-        },
-        "country_id": "egy",
-        "image": "https://inventory.metanull.eu/pub/858ed108-a00b-5f84-9bfc-9b9d4668cec8.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/f182ff55-9430-5024-a039-37fa558855a8"
+        "country_id": "ita",
+        "image": "https://inventory.metanull.eu/pub/d0959f0b-34a3-51bb-8ed0-5c1de28bdcf0.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/17d6e18b-8628-5642-bf1b-3e753e6d63d6"
       },
       {
         "id": "daf6de83-e39d-5737-9268-1b7c8b56066e",
@@ -1933,27 +1861,99 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/daf6de83-e39d-5737-9268-1b7c8b56066e"
       },
       {
-        "id": "17d6e18b-8628-5642-bf1b-3e753e6d63d6",
+        "id": "e1497659-518a-54a8-b03c-6d046f84fa2f",
         "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:it:Mon01:10",
+        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:4",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {
-          "ar": "تحمل بعض اللوحات الخاصة بسقف الكنيسة صورًا لعازفي الناي.",
-          "en": "The painted ceiling of the chapel depicts figures of musicians playing flutes.",
-          "fr": "Le plafond peint de la chapelle représente des musiciens jouant de la flûte.",
-          "es": "La techumbre pintada de la capilla representa figuras de músicos tocando flautas."
+          "ar": "وُجدت لوحات الفريسكو بموقع ما داخل القصر.",
+          "en": "The fresco is found *in situ* at the palace.",
+          "fr": "La fresque se trouve *in situ* au palais.",
+          "es": "El fresco se encontró *in situ* en el palacio."
         },
         "names": {
-          "ar": "سقف خشبي ملون في كنيسة البالاتينا.",
-          "en": "Painted wooden ceiling of the Palatine Chapel.",
-          "fr": "Plafond en bois peint de la chapelle Palatine.",
-          "it": "Soffitto ligneo dipinto della Cappella Palatina.",
-          "es": "Techumbre pintada de la Capilla Palatina"
+          "ar": "قصير عمرة.",
+          "en": "Qusayr ‘Amra.",
+          "fr": "Qousayr Amra.",
+          "es": "Qusayr Amra"
         },
-        "country_id": "ita",
-        "image": "https://inventory.metanull.eu/pub/d0959f0b-34a3-51bb-8ed0-5c1de28bdcf0.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/17d6e18b-8628-5642-bf1b-3e753e6d63d6"
+        "country_id": "jor",
+        "image": "https://inventory.metanull.eu/pub/2021187c-f05f-5964-ae3d-e58f825c5bc9.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e1497659-518a-54a8-b03c-6d046f84fa2f"
+      },
+      {
+        "id": "57c9e92a-cab4-5c9c-a712-2d7757fdd1cc",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:de:Mus01:8",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "تحمل اللوحتان نفس الموضوع الرئيس ألا وهو العزف على الآلات الموسيقية.",
+          "en": "Both works depict the theme of playing musical instruments.",
+          "fr": "Les deux œuvres illustrent le fait de jouer d’un instrument de musique.",
+          "es": "Ambos frescos representan la temática de tocar instrumentos musicales."
+        },
+        "names": {
+          "ar": "أربعة قضبان عاجية.",
+          "de": "Vier Elfenbeinleisten.",
+          "en": "Four ivory panels.",
+          "fr": "Quatre panneaux d’ivoire.",
+          "es": "Cuatro placas de marfil."
+        },
+        "country_id": "deu",
+        "image": "https://inventory.metanull.eu/pub/87df936f-56c3-54dd-a8e2-2d9363e1633c.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/57c9e92a-cab4-5c9c-a712-2d7757fdd1cc"
+      },
+      {
+        "id": "f182ff55-9430-5024-a039-37fa558855a8",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:eg:Mus01:38",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "تحمل اللوحتان نفس الموضوع الرئيس ألا وهو العزف على الآلات الموسيقية.",
+          "en": "Both works depict the theme of playing musical instruments.",
+          "fr": "Les deux œuvres illustrent le fait de jouer d’instruments de musique.",
+          "es": "Ambos frescos representan la temática de tocar instrumentos musicales."
+        },
+        "names": {
+          "ar": "طبق كبير.",
+          "en": "Large dish.",
+          "fr": "Grande assiette",
+          "es": "Fuente."
+        },
+        "country_id": "egy",
+        "image": "https://inventory.metanull.eu/pub/858ed108-a00b-5f84-9bfc-9b9d4668cec8.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/f182ff55-9430-5024-a039-37fa558855a8"
+      },
+      {
+        "id": "ab5f529a-54db-5914-b779-6e088fe95b11",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:5",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "تحمل اللوحتان نفس الموضوع الرئيس ألا وهو العزف على الآلات الموسيقية.",
+          "en": "Both frescos depict the theme of playing a musical instrument.",
+          "fr": "Les deux fresques illustrent le fait de jouer d’un instrument de musique.",
+          "es": "Ambos frescos representan la temática de tocar instrumentos musicales."
+        },
+        "url": null
+      },
+      {
+        "id": "d861eea4-5eaf-5a74-81c8-1ecb64d9a358",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:2",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "تحمل اللوحتان نفس الموضوع الرئيس ألا وهو العزف على الآلات الموسيقية كما أنهما مرتبطان تقنيًا وزمنيًا.",
+          "en": "Both works depict the theme of playing musical instruments and are technically and chronologically related.",
+          "fr": "Les deux œuvres illustrent le fait de jouer d’un instrument de musique et sont en rapport au plan technique et chronologique.",
+          "es": "Ambos frescos representan la temática de tocar instrumentos musicales y están relacionados técnica y cronológicamente."
+        },
+        "url": null
       },
       {
         "id": "b6b54e1a-238d-59fb-8fc0-bf1b0cd6d93c",
@@ -1978,26 +1978,26 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/b6b54e1a-238d-59fb-8fc0-bf1b0cd6d93c"
       },
       {
-        "id": "e1497659-518a-54a8-b03c-6d046f84fa2f",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:4",
+        "id": "2ce846c0-44cf-593b-a417-5ec441dd4212",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:tn:Mus01_A:35",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {
-          "ar": "وُجدت لوحات الفريسكو بموقع ما داخل القصر.",
-          "en": "The fresco is found *in situ* at the palace.",
-          "fr": "La fresque se trouve *in situ* au palais.",
-          "es": "El fresco se encontró *in situ* en el palacio."
+          "ar": "تحمل اللوحتان نفس الموضوع الرئيس ألا وهو العزف على الآلات الموسيقية مثل الناي.",
+          "en": "Both works depict the theme of playing music with a flute.",
+          "fr": "Les deux œuvres illustrent le fait de jouer de la flûte.",
+          "es": "Ambos frescos representan la temática de tocar instrumentos musicales con una flauta."
         },
         "names": {
-          "ar": "قصير عمرة.",
-          "en": "Qusayr ‘Amra.",
-          "fr": "Qousayr Amra.",
-          "es": "Qusayr Amra"
+          "ar": "نحت غائر من الرخام المنحوت.",
+          "en": "Bas-relief in carved marble.",
+          "fr": "Bas-relief en marbre sculpté.",
+          "es": "Relieve en mármol."
         },
-        "country_id": "jor",
-        "image": "https://inventory.metanull.eu/pub/2021187c-f05f-5964-ae3d-e58f825c5bc9.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e1497659-518a-54a8-b03c-6d046f84fa2f"
+        "country_id": "tun",
+        "image": "https://inventory.metanull.eu/pub/bc69951f-b123-5391-b062-dc2e32e3aada.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/2ce846c0-44cf-593b-a417-5ec441dd4212"
       }
     ],
     "gallery_references": [
@@ -2201,6 +2201,50 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/7c7c2cda-78e1-597a-b911-718576ff198a"
       },
       {
+        "id": "e1497659-518a-54a8-b03c-6d046f84fa2f",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:4",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "هذه اللوحة, جزء من لوحات الفريسكو الخاصة بقصير عمرة.",
+          "en": "The fresco is part of the Qusayr Amra frescos.",
+          "fr": "La fresque fait partie des fresques de Qousayr Amra.",
+          "es": "El fresco forma parte de los frescos de Qusayr Amra."
+        },
+        "names": {
+          "ar": "قصير عمرة.",
+          "en": "Qusayr ‘Amra.",
+          "fr": "Qousayr Amra.",
+          "es": "Qusayr Amra"
+        },
+        "country_id": "jor",
+        "image": "https://inventory.metanull.eu/pub/2021187c-f05f-5964-ae3d-e58f825c5bc9.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e1497659-518a-54a8-b03c-6d046f84fa2f"
+      },
+      {
+        "id": "10e14593-faff-5437-b999-efaa138e0262",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:13",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "تشتمل اللوحة على مشهدٍ للاستحمام حيثُ ترتبط السمة الأسلوبية لديه بالمنتجع الصحي حاليًا.",
+          "en": "The fresco depicts a bathing scene, thematically relating it to the baths.",
+          "fr": "La fresque représente une scène de bain, lien thématique avec les bains.",
+          "es": "El fresco representa una escena de baño, temáticamente relacionado con los baños."
+        },
+        "names": {
+          "ar": "حمام نور الدين.",
+          "en": "Hammam Nur al-Din",
+          "fr": "Hammam Nour al-Din.",
+          "es": "*Hammam* de Nur al-Din."
+        },
+        "country_id": "syr",
+        "image": "https://inventory.metanull.eu/pub/d7effca6-123d-5c9b-816f-06ba76bbb9b5.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/10e14593-faff-5437-b999-efaa138e0262"
+      },
+      {
         "id": "9a7fa76c-bd60-5ec6-bd2e-183cdefb20a9",
         "type": "monument",
         "backward_compatibility": "mwnf3:monuments:ISL:tr:Mon01:17",
@@ -2222,28 +2266,6 @@
         "country_id": "tur",
         "image": "https://inventory.metanull.eu/pub/5c9e2e53-5b24-54fd-9a14-0b9e08db6379.jpg",
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/9a7fa76c-bd60-5ec6-bd2e-183cdefb20a9"
-      },
-      {
-        "id": "8845579c-c381-5bae-bc18-01294691208f",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:tn:Mus01_B:43",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تظهر عليهما صورًا لنساء شبه عارية.",
-          "en": "Both works represent a semi-naked woman.",
-          "fr": "Les deux œuvres représentent une femme mi-dévêtue.",
-          "es": "Ambas obras representan una mujer semidesnuda."
-        },
-        "names": {
-          "ar": "دمية على هيئة راقصة.",
-          "en": "Figure of a dancer.",
-          "fr": "Figurine d’une danseuse.",
-          "es": "Figura de bailarina"
-        },
-        "country_id": "tun",
-        "image": "https://inventory.metanull.eu/pub/9215c22a-777c-5c68-be9f-4ee5e84015bb.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/8845579c-c381-5bae-bc18-01294691208f"
       },
       {
         "id": "d2379132-91f2-5a63-8508-ac615d5bf783",
@@ -2283,28 +2305,6 @@
         "url": null
       },
       {
-        "id": "10e14593-faff-5437-b999-efaa138e0262",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:13",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تشتمل اللوحة على مشهدٍ للاستحمام حيثُ ترتبط السمة الأسلوبية لديه بالمنتجع الصحي حاليًا.",
-          "en": "The fresco depicts a bathing scene, thematically relating it to the baths.",
-          "fr": "La fresque représente une scène de bain, lien thématique avec les bains.",
-          "es": "El fresco representa una escena de baño, temáticamente relacionado con los baños."
-        },
-        "names": {
-          "ar": "حمام نور الدين.",
-          "en": "Hammam Nur al-Din",
-          "fr": "Hammam Nour al-Din.",
-          "es": "*Hammam* de Nur al-Din."
-        },
-        "country_id": "syr",
-        "image": "https://inventory.metanull.eu/pub/d7effca6-123d-5c9b-816f-06ba76bbb9b5.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/10e14593-faff-5437-b999-efaa138e0262"
-      },
-      {
         "id": "94369548-7782-52b0-adae-f3a0d1f1caf6",
         "type": "object",
         "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01:32",
@@ -2327,26 +2327,26 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/94369548-7782-52b0-adae-f3a0d1f1caf6"
       },
       {
-        "id": "e1497659-518a-54a8-b03c-6d046f84fa2f",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:4",
+        "id": "8845579c-c381-5bae-bc18-01294691208f",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:tn:Mus01_B:43",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {
-          "ar": "هذه اللوحة, جزء من لوحات الفريسكو الخاصة بقصير عمرة.",
-          "en": "The fresco is part of the Qusayr Amra frescos.",
-          "fr": "La fresque fait partie des fresques de Qousayr Amra.",
-          "es": "El fresco forma parte de los frescos de Qusayr Amra."
+          "ar": "تظهر عليهما صورًا لنساء شبه عارية.",
+          "en": "Both works represent a semi-naked woman.",
+          "fr": "Les deux œuvres représentent une femme mi-dévêtue.",
+          "es": "Ambas obras representan una mujer semidesnuda."
         },
         "names": {
-          "ar": "قصير عمرة.",
-          "en": "Qusayr ‘Amra.",
-          "fr": "Qousayr Amra.",
-          "es": "Qusayr Amra"
+          "ar": "دمية على هيئة راقصة.",
+          "en": "Figure of a dancer.",
+          "fr": "Figurine d’une danseuse.",
+          "es": "Figura de bailarina"
         },
-        "country_id": "jor",
-        "image": "https://inventory.metanull.eu/pub/2021187c-f05f-5964-ae3d-e58f825c5bc9.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e1497659-518a-54a8-b03c-6d046f84fa2f"
+        "country_id": "tun",
+        "image": "https://inventory.metanull.eu/pub/9215c22a-777c-5c68-be9f-4ee5e84015bb.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/8845579c-c381-5bae-bc18-01294691208f"
       }
     ],
     "gallery_references": [
@@ -2583,97 +2583,27 @@
     "media": [],
     "related_items": [
       {
-        "id": "7bf56987-b874-51e5-91e1-bf19f3afba07",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:es:Mus01:33",
+        "id": "17d6e18b-8628-5642-bf1b-3e753e6d63d6",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:it:Mon01:10",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {
-          "ar": "تمثل القطعتان الفن التصويري الإسلامي.",
-          "en": "Both works represent Islamic figurative art.",
-          "fr": "Les deux œuvres représentent l’art figuratif islamique.",
-          "es": "Ambas obras representan el arte islámico figurativo."
+          "ar": "تحمل اللوحات الخاصة بسقف الكنيسة صورًا لفتيات راقصة.",
+          "en": "The painted ceiling of the chapel depicts figures of dancing girls.",
+          "fr": "Le plafond peint de la chapelle représente des danseuses.",
+          "es": "La techumbre pintada de esta capilla representa figuras de muchachas danzando."
         },
         "names": {
-          "ar": "جسر أفقي.",
-          "en": "*Tabica* (small board).",
-          "fr": "Tasseau.",
-          "es": "Tabica."
+          "ar": "سقف خشبي ملون في كنيسة البالاتينا.",
+          "en": "Painted wooden ceiling of the Palatine Chapel.",
+          "fr": "Plafond en bois peint de la chapelle Palatine.",
+          "it": "Soffitto ligneo dipinto della Cappella Palatina.",
+          "es": "Techumbre pintada de la Capilla Palatina"
         },
-        "country_id": "esp",
-        "image": "https://inventory.metanull.eu/pub/7636cc08-4ea4-56e4-9b27-f95bd9d73633.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/7bf56987-b874-51e5-91e1-bf19f3afba07"
-      },
-      {
-        "id": "ce544eac-b951-5657-9a7f-51c32a2f26c6",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:tr:Mus01:5",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تُعدّ الطبلة شكل من أشكال الآلات الموسيقية التي تصاحب الرقص.",
-          "en": "The drum as a musical instrument could be used to accompany dancing.",
-          "fr": "Le tambour en tant qu’instrument de musique pouvait accompagner la danse.",
-          "es": "El tambor como instrumento musical se podía utilizar para acompañar la danza."
-        },
-        "names": {
-          "ar": "طبل.",
-          "en": "Drum.",
-          "fr": "Tambour.",
-          "es": "Tambor.",
-          "tr": "Davul."
-        },
-        "country_id": "tur",
-        "image": "https://inventory.metanull.eu/pub/9b5a5dd5-f527-53ff-ac38-94a06d6f7224.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/ce544eac-b951-5657-9a7f-51c32a2f26c6"
-      },
-      {
-        "id": "1db2b71c-1b13-500e-b0ba-c510c7396de5",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:3",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "تحمل اللوحتان العنصر الأنثوي والذي يعود أصله للفترة الأموية.",
-          "en": "Both works are fresco paintings of female figures from Umayyad palaces.",
-          "fr": "Les deux fresques représentent des figures féminines d’un palais omeyyade.",
-          "es": "Ambas obras son frescos representando figuras femeninas de palacios omeyas."
-        },
-        "url": null
-      },
-      {
-        "id": "0c3648d9-9762-55ae-85a2-34844ebd664f",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:de:Mus01:3",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "يعود أصل اللوحتان لنفس القصر كما تظهر عليهما عنصرًا أنثوي في مساحة مُحددة.",
-          "en": "Both frescos are from the same palace and represent a female figure within a defined space.",
-          "fr": "Les deux fresques proviennent du même palais et représentent une figure féminine dans un espace clos.",
-          "es": "Ambos frescos provienen del mismo palacio y representan una figura femenina dentro de un espacio específico."
-        },
-        "url": null
-      },
-      {
-        "id": "f0a22720-4486-5cd9-b830-526d7c53d494",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:se:Mus01_A:32",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تُعدّ الطبلة شكل من أشكال الآلات الموسيقية التي تصاحب الرقص.",
-          "en": "The drum as a musical instrument could be used to accompany dancing."
-        },
-        "names": {
-          "ar": "طبلة.",
-          "en": "Kettledrum.",
-          "fr": "Timbale de fauconnier",
-          "es": "Timbal."
-        },
-        "country_id": "swe",
-        "image": "https://inventory.metanull.eu/pub/a2864616-9a49-5461-89cb-12733a6d7a56.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/f0a22720-4486-5cd9-b830-526d7c53d494"
+        "country_id": "ita",
+        "image": "https://inventory.metanull.eu/pub/d0959f0b-34a3-51bb-8ed0-5c1de28bdcf0.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/17d6e18b-8628-5642-bf1b-3e753e6d63d6"
       },
       {
         "id": "daf6de83-e39d-5737-9268-1b7c8b56066e",
@@ -2699,29 +2629,6 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/daf6de83-e39d-5737-9268-1b7c8b56066e"
       },
       {
-        "id": "17d6e18b-8628-5642-bf1b-3e753e6d63d6",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:it:Mon01:10",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تحمل اللوحات الخاصة بسقف الكنيسة صورًا لفتيات راقصة.",
-          "en": "The painted ceiling of the chapel depicts figures of dancing girls.",
-          "fr": "Le plafond peint de la chapelle représente des danseuses.",
-          "es": "La techumbre pintada de esta capilla representa figuras de muchachas danzando."
-        },
-        "names": {
-          "ar": "سقف خشبي ملون في كنيسة البالاتينا.",
-          "en": "Painted wooden ceiling of the Palatine Chapel.",
-          "fr": "Plafond en bois peint de la chapelle Palatine.",
-          "it": "Soffitto ligneo dipinto della Cappella Palatina.",
-          "es": "Techumbre pintada de la Capilla Palatina"
-        },
-        "country_id": "ita",
-        "image": "https://inventory.metanull.eu/pub/d0959f0b-34a3-51bb-8ed0-5c1de28bdcf0.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/17d6e18b-8628-5642-bf1b-3e753e6d63d6"
-      },
-      {
         "id": "e1497659-518a-54a8-b03c-6d046f84fa2f",
         "type": "monument",
         "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:4",
@@ -2742,6 +2649,99 @@
         "country_id": "jor",
         "image": "https://inventory.metanull.eu/pub/2021187c-f05f-5964-ae3d-e58f825c5bc9.jpg",
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e1497659-518a-54a8-b03c-6d046f84fa2f"
+      },
+      {
+        "id": "0c3648d9-9762-55ae-85a2-34844ebd664f",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:de:Mus01:3",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "يعود أصل اللوحتان لنفس القصر كما تظهر عليهما عنصرًا أنثوي في مساحة مُحددة.",
+          "en": "Both frescos are from the same palace and represent a female figure within a defined space.",
+          "fr": "Les deux fresques proviennent du même palais et représentent une figure féminine dans un espace clos.",
+          "es": "Ambos frescos provienen del mismo palacio y representan una figura femenina dentro de un espacio específico."
+        },
+        "url": null
+      },
+      {
+        "id": "7bf56987-b874-51e5-91e1-bf19f3afba07",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:es:Mus01:33",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "تمثل القطعتان الفن التصويري الإسلامي.",
+          "en": "Both works represent Islamic figurative art.",
+          "fr": "Les deux œuvres représentent l’art figuratif islamique.",
+          "es": "Ambas obras representan el arte islámico figurativo."
+        },
+        "names": {
+          "ar": "جسر أفقي.",
+          "en": "*Tabica* (small board).",
+          "fr": "Tasseau.",
+          "es": "Tabica."
+        },
+        "country_id": "esp",
+        "image": "https://inventory.metanull.eu/pub/7636cc08-4ea4-56e4-9b27-f95bd9d73633.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/7bf56987-b874-51e5-91e1-bf19f3afba07"
+      },
+      {
+        "id": "f0a22720-4486-5cd9-b830-526d7c53d494",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:se:Mus01_A:32",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "تُعدّ الطبلة شكل من أشكال الآلات الموسيقية التي تصاحب الرقص.",
+          "en": "The drum as a musical instrument could be used to accompany dancing."
+        },
+        "names": {
+          "ar": "طبلة.",
+          "en": "Kettledrum.",
+          "fr": "Timbale de fauconnier",
+          "es": "Timbal."
+        },
+        "country_id": "swe",
+        "image": "https://inventory.metanull.eu/pub/a2864616-9a49-5461-89cb-12733a6d7a56.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/f0a22720-4486-5cd9-b830-526d7c53d494"
+      },
+      {
+        "id": "1db2b71c-1b13-500e-b0ba-c510c7396de5",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:3",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "تحمل اللوحتان العنصر الأنثوي والذي يعود أصله للفترة الأموية.",
+          "en": "Both works are fresco paintings of female figures from Umayyad palaces.",
+          "fr": "Les deux fresques représentent des figures féminines d’un palais omeyyade.",
+          "es": "Ambas obras son frescos representando figuras femeninas de palacios omeyas."
+        },
+        "url": null
+      },
+      {
+        "id": "ce544eac-b951-5657-9a7f-51c32a2f26c6",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:tr:Mus01:5",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "تُعدّ الطبلة شكل من أشكال الآلات الموسيقية التي تصاحب الرقص.",
+          "en": "The drum as a musical instrument could be used to accompany dancing.",
+          "fr": "Le tambour en tant qu’instrument de musique pouvait accompagner la danse.",
+          "es": "El tambor como instrumento musical se podía utilizar para acompañar la danza."
+        },
+        "names": {
+          "ar": "طبل.",
+          "en": "Drum.",
+          "fr": "Tambour.",
+          "es": "Tambor.",
+          "tr": "Davul."
+        },
+        "country_id": "tur",
+        "image": "https://inventory.metanull.eu/pub/9b5a5dd5-f527-53ff-ac38-94a06d6f7224.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/ce544eac-b951-5657-9a7f-51c32a2f26c6"
       }
     ],
     "gallery_references": [
@@ -2940,49 +2940,27 @@
     "media": [],
     "related_items": [
       {
-        "id": "e5089d3e-3231-5064-9958-45c0890fde1c",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:uk:Mus01:12",
+        "id": "4a195ed6-f6a1-5d77-b47a-6fcc6207735d",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:it:Mon01:1",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {
-          "ar": "تُصور القطعتان مشاهد للصيد.",
-          "en": "Both works depict hunting scenes.",
-          "fr": "Les deux œuvres décrivent des scènes de chasse",
-          "es": "Ambas obras representan escenas de caza."
+          "ar": "تحمل حوائط القصر الفسيفساء مشاهد تخص الصيد.",
+          "en": "The wall mosaics of this palace also depict hunting scenes.",
+          "fr": "Les mosaïques murales de ce palais décrivent aussi des scènes de chasse.",
+          "es": "Los mosaicos de la pared este palacio representan escenas de caza."
         },
         "names": {
-          "ar": "إبريق.",
-          "en": "Ewer.",
-          "fr": "Aiguière.",
-          "es": "Aguamanil."
+          "ar": "تزيزا",
+          "en": "Zisa",
+          "fr": "Zisa.",
+          "it": "Zisa.",
+          "es": "Zisa."
         },
-        "country_id": "gbr",
-        "image": "https://inventory.metanull.eu/pub/a6362295-7c8b-5dce-9ad9-040cac6f8542.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e5089d3e-3231-5064-9958-45c0890fde1c"
-      },
-      {
-        "id": "f4d8be9c-5207-5d6b-9a80-d65d6b7fa366",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:pt:Mus01:10",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تُصور القطعتان مشاهد للصيد.",
-          "en": "Both works depict hunting scenes.",
-          "fr": "Les deux œuvres décrivent des scènes de chasse.",
-          "es": "Ambas obras representan escenas de caza."
-        },
-        "names": {
-          "ar": "الطيفور (صحن مقعّر).",
-          "en": "Glazed bowl.",
-          "fr": "Ataifor (plat creux).",
-          "pt": "Tigela.",
-          "es": "Ataifor."
-        },
-        "country_id": "prt",
-        "image": "https://inventory.metanull.eu/pub/068300bf-e421-50b4-89ae-e85fb3ae0922.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/f4d8be9c-5207-5d6b-9a80-d65d6b7fa366"
+        "country_id": "ita",
+        "image": "https://inventory.metanull.eu/pub/c894a5c4-f355-5c93-95f4-4c13335ab89a.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4a195ed6-f6a1-5d77-b47a-6fcc6207735d"
       },
       {
         "id": "daf6de83-e39d-5737-9268-1b7c8b56066e",
@@ -3008,6 +2986,51 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/daf6de83-e39d-5737-9268-1b7c8b56066e"
       },
       {
+        "id": "e1497659-518a-54a8-b03c-6d046f84fa2f",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:4",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "تمّ العثور على هذه اللوحات بموقع ما داخل القصر.",
+          "en": "The fresco is found *in situ* in the palace.",
+          "fr": "La fresque se trouve *in situ* au palais.",
+          "es": "El fresco fue encontrado *in situ* en el palacio."
+        },
+        "names": {
+          "ar": "قصير عمرة.",
+          "en": "Qusayr ‘Amra.",
+          "fr": "Qousayr Amra.",
+          "es": "Qusayr Amra"
+        },
+        "country_id": "jor",
+        "image": "https://inventory.metanull.eu/pub/2021187c-f05f-5964-ae3d-e58f825c5bc9.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e1497659-518a-54a8-b03c-6d046f84fa2f"
+      },
+      {
+        "id": "f4d8be9c-5207-5d6b-9a80-d65d6b7fa366",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:pt:Mus01:10",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "تُصور القطعتان مشاهد للصيد.",
+          "en": "Both works depict hunting scenes.",
+          "fr": "Les deux œuvres décrivent des scènes de chasse.",
+          "es": "Ambas obras representan escenas de caza."
+        },
+        "names": {
+          "ar": "الطيفور (صحن مقعّر).",
+          "en": "Glazed bowl.",
+          "fr": "Ataifor (plat creux).",
+          "pt": "Tigela.",
+          "es": "Ataifor."
+        },
+        "country_id": "prt",
+        "image": "https://inventory.metanull.eu/pub/068300bf-e421-50b4-89ae-e85fb3ae0922.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/f4d8be9c-5207-5d6b-9a80-d65d6b7fa366"
+      },
+      {
         "id": "8d5bacd1-856d-5b16-8d3e-40994e3243e8",
         "type": "object",
         "backward_compatibility": "mwnf3:objects:ISL:tr:Mus01:9",
@@ -3031,49 +3054,26 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/8d5bacd1-856d-5b16-8d3e-40994e3243e8"
       },
       {
-        "id": "e1497659-518a-54a8-b03c-6d046f84fa2f",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:4",
+        "id": "e5089d3e-3231-5064-9958-45c0890fde1c",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:uk:Mus01:12",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {
-          "ar": "تمّ العثور على هذه اللوحات بموقع ما داخل القصر.",
-          "en": "The fresco is found *in situ* in the palace.",
-          "fr": "La fresque se trouve *in situ* au palais.",
-          "es": "El fresco fue encontrado *in situ* en el palacio."
+          "ar": "تُصور القطعتان مشاهد للصيد.",
+          "en": "Both works depict hunting scenes.",
+          "fr": "Les deux œuvres décrivent des scènes de chasse",
+          "es": "Ambas obras representan escenas de caza."
         },
         "names": {
-          "ar": "قصير عمرة.",
-          "en": "Qusayr ‘Amra.",
-          "fr": "Qousayr Amra.",
-          "es": "Qusayr Amra"
+          "ar": "إبريق.",
+          "en": "Ewer.",
+          "fr": "Aiguière.",
+          "es": "Aguamanil."
         },
-        "country_id": "jor",
-        "image": "https://inventory.metanull.eu/pub/2021187c-f05f-5964-ae3d-e58f825c5bc9.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e1497659-518a-54a8-b03c-6d046f84fa2f"
-      },
-      {
-        "id": "4a195ed6-f6a1-5d77-b47a-6fcc6207735d",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:it:Mon01:1",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "تحمل حوائط القصر الفسيفساء مشاهد تخص الصيد.",
-          "en": "The wall mosaics of this palace also depict hunting scenes.",
-          "fr": "Les mosaïques murales de ce palais décrivent aussi des scènes de chasse.",
-          "es": "Los mosaicos de la pared este palacio representan escenas de caza."
-        },
-        "names": {
-          "ar": "تزيزا",
-          "en": "Zisa",
-          "fr": "Zisa.",
-          "it": "Zisa.",
-          "es": "Zisa."
-        },
-        "country_id": "ita",
-        "image": "https://inventory.metanull.eu/pub/c894a5c4-f355-5c93-95f4-4c13335ab89a.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4a195ed6-f6a1-5d77-b47a-6fcc6207735d"
+        "country_id": "gbr",
+        "image": "https://inventory.metanull.eu/pub/a6362295-7c8b-5dce-9ad9-040cac6f8542.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e5089d3e-3231-5064-9958-45c0890fde1c"
       }
     ],
     "gallery_references": [
@@ -3305,74 +3305,6 @@
     "media": [],
     "related_items": [
       {
-        "id": "7c7c2cda-78e1-597a-b911-718576ff198a",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:it:Mon01:9",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "يُعدّ الأثر هذا حمام . كما تعود اللوحة هذه لإحدى حمامات القصر.",
-          "en": "This monument is a *hammam* (baths) and the fresco is from the baths of a palace.",
-          "fr": "Ce monument est un hammam et la fresque provient des bains d’un palais.",
-          "es": "Este monumento es un *hammam* (baños) y el fresco pertenece a los baños del palacio."
-        },
-        "names": {
-          "ar": "تشفالا ديانا.",
-          "en": "*Hammam* (Arab Baths).",
-          "fr": "*Hammam*.",
-          "it": "Bagni Arabi.",
-          "es": "Baños árabes."
-        },
-        "country_id": "ita",
-        "image": "https://inventory.metanull.eu/pub/bf2cc5f0-682e-5b49-9e62-cc85ff37bd24.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/7c7c2cda-78e1-597a-b911-718576ff198a"
-      },
-      {
-        "id": "fb0d852c-219c-5753-93b5-9648fdd94679",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:de:Mus01:17",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "كِلاهما قِباب مُزينة تخص القصر.",
-          "en": "Both works are decorated cupulas from a palace.",
-          "fr": "Les deux œuvres sont des coupoles décorées transférées depuis un palais.",
-          "es": "Ambas obras son cúpulas decoradas de un palacio."
-        },
-        "names": {
-          "ar": "قبة من الحمراء.",
-          "de": "Alhambra-Kuppel.",
-          "en": "Alhambra cupola.",
-          "fr": "Coupole de l’Alhambra.",
-          "es": "Cúpula de la Alhambra."
-        },
-        "country_id": "deu",
-        "image": "https://inventory.metanull.eu/pub/733fc460-167b-532f-8dc4-364e3688c78f.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/fb0d852c-219c-5753-93b5-9648fdd94679"
-      },
-      {
-        "id": "305f4585-8d17-53d5-a7d9-3ce3b3fa0f2c",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:es:Mus01:39",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "كِلاهما قِباب مُزينة تخص القصر.",
-          "en": "Both works are decorated cupulas from a palace.",
-          "fr": "Les deux œuvres sont des coupoles décorées transférées depuis un palais.",
-          "es": "Ambas obras son cúpulas decoradas de un palacio."
-        },
-        "names": {
-          "ar": "قبة طوريخوس.",
-          "en": "Cupola from Torrijos.",
-          "fr": "Coupole de Torrijos.",
-          "es": "Cúpula de Torrijos."
-        },
-        "country_id": "esp",
-        "image": "https://inventory.metanull.eu/pub/8a1b7e42-38ea-5d63-85de-505230b602af.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/305f4585-8d17-53d5-a7d9-3ce3b3fa0f2c"
-      },
-      {
         "id": "b186a1dd-c9a1-595e-887f-c136139c0a6d",
         "type": "monument",
         "backward_compatibility": "mwnf3:monuments:ISL:dz:Mon01:3",
@@ -3395,26 +3327,27 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/b186a1dd-c9a1-595e-887f-c136139c0a6d"
       },
       {
-        "id": "10e14593-faff-5437-b999-efaa138e0262",
+        "id": "7c7c2cda-78e1-597a-b911-718576ff198a",
         "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:13",
+        "backward_compatibility": "mwnf3:monuments:ISL:it:Mon01:9",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {
           "ar": "يُعدّ الأثر هذا حمام . كما تعود اللوحة هذه لإحدى حمامات القصر.",
-          "en": "This monument is a bathhouse and the fresco is from the baths of a palace.",
+          "en": "This monument is a *hammam* (baths) and the fresco is from the baths of a palace.",
           "fr": "Ce monument est un hammam et la fresque provient des bains d’un palais.",
-          "es": "Este monumento es una casa de baños y el fresco pertenece a los baños del palacio."
+          "es": "Este monumento es un *hammam* (baños) y el fresco pertenece a los baños del palacio."
         },
         "names": {
-          "ar": "حمام نور الدين.",
-          "en": "Hammam Nur al-Din",
-          "fr": "Hammam Nour al-Din.",
-          "es": "*Hammam* de Nur al-Din."
+          "ar": "تشفالا ديانا.",
+          "en": "*Hammam* (Arab Baths).",
+          "fr": "*Hammam*.",
+          "it": "Bagni Arabi.",
+          "es": "Baños árabes."
         },
-        "country_id": "syr",
-        "image": "https://inventory.metanull.eu/pub/d7effca6-123d-5c9b-816f-06ba76bbb9b5.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/10e14593-faff-5437-b999-efaa138e0262"
+        "country_id": "ita",
+        "image": "https://inventory.metanull.eu/pub/bf2cc5f0-682e-5b49-9e62-cc85ff37bd24.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/7c7c2cda-78e1-597a-b911-718576ff198a"
       },
       {
         "id": "17d6e18b-8628-5642-bf1b-3e753e6d63d6",
@@ -3460,6 +3393,73 @@
         "country_id": "jor",
         "image": "https://inventory.metanull.eu/pub/2021187c-f05f-5964-ae3d-e58f825c5bc9.jpg",
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e1497659-518a-54a8-b03c-6d046f84fa2f"
+      },
+      {
+        "id": "10e14593-faff-5437-b999-efaa138e0262",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:13",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "يُعدّ الأثر هذا حمام . كما تعود اللوحة هذه لإحدى حمامات القصر.",
+          "en": "This monument is a bathhouse and the fresco is from the baths of a palace.",
+          "fr": "Ce monument est un hammam et la fresque provient des bains d’un palais.",
+          "es": "Este monumento es una casa de baños y el fresco pertenece a los baños del palacio."
+        },
+        "names": {
+          "ar": "حمام نور الدين.",
+          "en": "Hammam Nur al-Din",
+          "fr": "Hammam Nour al-Din.",
+          "es": "*Hammam* de Nur al-Din."
+        },
+        "country_id": "syr",
+        "image": "https://inventory.metanull.eu/pub/d7effca6-123d-5c9b-816f-06ba76bbb9b5.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/10e14593-faff-5437-b999-efaa138e0262"
+      },
+      {
+        "id": "fb0d852c-219c-5753-93b5-9648fdd94679",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:de:Mus01:17",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "كِلاهما قِباب مُزينة تخص القصر.",
+          "en": "Both works are decorated cupulas from a palace.",
+          "fr": "Les deux œuvres sont des coupoles décorées transférées depuis un palais.",
+          "es": "Ambas obras son cúpulas decoradas de un palacio."
+        },
+        "names": {
+          "ar": "قبة من الحمراء.",
+          "de": "Alhambra-Kuppel.",
+          "en": "Alhambra cupola.",
+          "fr": "Coupole de l’Alhambra.",
+          "es": "Cúpula de la Alhambra."
+        },
+        "country_id": "deu",
+        "image": "https://inventory.metanull.eu/pub/733fc460-167b-532f-8dc4-364e3688c78f.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/fb0d852c-219c-5753-93b5-9648fdd94679"
+      },
+      {
+        "id": "305f4585-8d17-53d5-a7d9-3ce3b3fa0f2c",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:es:Mus01:39",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "كِلاهما قِباب مُزينة تخص القصر.",
+          "en": "Both works are decorated cupulas from a palace.",
+          "fr": "Les deux œuvres sont des coupoles décorées transférées depuis un palais.",
+          "es": "Ambas obras son cúpulas decoradas de un palacio."
+        },
+        "names": {
+          "ar": "قبة طوريخوس.",
+          "en": "Cupola from Torrijos.",
+          "fr": "Coupole de Torrijos.",
+          "es": "Cúpula de Torrijos."
+        },
+        "country_id": "esp",
+        "image": "https://inventory.metanull.eu/pub/8a1b7e42-38ea-5d63-85de-505230b602af.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/305f4585-8d17-53d5-a7d9-3ce3b3fa0f2c"
       }
     ],
     "gallery_references": [
@@ -3610,26 +3610,129 @@
     "media": [],
     "related_items": [
       {
-        "id": "702385a6-59dd-5149-9e14-fc7215434a3d",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:4",
+        "id": "daf6de83-e39d-5737-9268-1b7c8b56066e",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:it:Mon01:16",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {
-          "ar": "ساكف  الباب استخدم من قبل العلماء كأساس لتأريخ اللوحات في قصر الحير غربي في السنة 109/727",
-          "en": "The door lintel has been used by scholars as the basis for dating the paintings seen at Qasr al-Hayr al-Gharbi to the year 109/727.",
-          "fr": "Le linteau de la porte a servi à dater les peintures de Qasr al-Khayr al-Gharbi de 109 H / 727 J.-C.",
-          "es": "Los eruditos tomaron como base el dintel de la puerta para la datación de las pinturas observadas en Qasr al-hayr al-garbi en el año 109/727."
+          "ar": "الإطارات ذات الخرزات الدائرية حول هذه الأشكال المرسومة توضح استمرار الطراز بين فن الكاتدرائيات النورمانية و لوحات الفناء الإسلامية.",
+          "en": "The circular beaded frames around these painted figures, illustrates a continuation in style between the art of Norman cathedrals and Islamic court painting.",
+          "fr": "Les encadrements circulaires ornés de baguettes perlées de ces figures peintes illustrent un prolongement stylistique entre l’art des cathédrales normandes et la peinture de cour islamique.",
+          "es": "Los marcos circulares con cuentas alrededor de estas figuras pintadas, ilustra una continuidad en el estilo entre el arte de las catedrales normandas y la pintura islámica de la corte."
         },
         "names": {
-          "ar": "ساكف باب.",
-          "en": "Door Lintel.",
-          "fr": "Linteau de porte.",
-          "es": "Dintel de puerta."
+          "ar": "سقف خشبي ملون لكاتدرائية مدينة تشفالو.",
+          "en": "Painted wooden ceiling at Cefalù Cathedral.",
+          "fr": "Plafond en bois peint de la cathédrale de Cefalù.",
+          "it": "Soffitto ligneo dipinto della Cattedrale di Cefalù.",
+          "es": "Techumbre de madera pintada de la Catedral de Cefalù."
+        },
+        "country_id": "ita",
+        "image": "https://inventory.metanull.eu/pub/7ab54308-904d-5c43-8468-7036ab151796.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/daf6de83-e39d-5737-9268-1b7c8b56066e"
+      },
+      {
+        "id": "e1497659-518a-54a8-b03c-6d046f84fa2f",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:4",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "قصر عمرا هو قصر أموي مزين باللوحات من الطراز اليوناني – الروماني و تظهر بشكل خاص في شكل الراقصات من النساء و السباحين.",
+          "en": "Qusayr Amra is an Umayyad palace adorned with paintings in the Greco-Roman style, particularly apparent in the female dancers and bathers.",
+          "fr": "Qousayr Amra est un palais omeyyade décoré de peintures dans le style gréco-romain, qui est particulièrement évident dans les danseuses et les baigneuses.",
+          "es": "Quasyr-Amra es un palacio omeya adornado con pinturas de estilo grecorromano, especialmente evidente en las danzarinas y los bañistas."
+        },
+        "names": {
+          "ar": "قصير عمرة.",
+          "en": "Qusayr ‘Amra.",
+          "fr": "Qousayr Amra.",
+          "es": "Qusayr Amra"
+        },
+        "country_id": "jor",
+        "image": "https://inventory.metanull.eu/pub/2021187c-f05f-5964-ae3d-e58f825c5bc9.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e1497659-518a-54a8-b03c-6d046f84fa2f"
+      },
+      {
+        "id": "4cec7fd2-9c51-5d92-b223-cc2c061e7fc9",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:15",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "القصور الصحراوية الأموية لم تكن فقط تزين بصور مرسوم فيها أشخاص و لكن لفسيفساء تفصيلية بشكل فني كما يرى في خربة المفجر.",
+          "en": "Umayyad desert palaces were not only decorated with painted figurative images but also with expertly detailed mosaics, as seen at Khirbat al-Mafjar.",
+          "fr": "Les palais omeyyades du désert étaient non seulement décorés de peintures figuratives mais aussi de mosaïques finement détaillées, comme à Khirbat al-Mafjar.",
+          "es": "Los palacios omeyas del desierto no estaban decorados únicamente con imágenes figurativas pintadas, también con mosaicos detallados minuciosamente, como se observa en Jirbat al-Mafyar."
+        },
+        "names": {
+          "ar": "خربة المفجر.",
+          "en": "Khirbat al-Mafjar.",
+          "fr": "Khirbat al-Mafjar.",
+          "es": "Jirbat al-Mafyar."
+        },
+        "country_id": "pse",
+        "image": "https://inventory.metanull.eu/pub/4ac0cba0-2130-5cf5-94c4-dd7810661e2b.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4cec7fd2-9c51-5d92-b223-cc2c061e7fc9"
+      },
+      {
+        "id": "13951807-1976-5889-bda1-2525eb1918f4",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:28",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "قصر  الحير غربي الأموي هو الموقع الأصلي لهذه اللوحة الأرضية.",
+          "en": "The Umayyad palace of Qasr al-Hayr al-Gharbi is the original location of this floor painting.",
+          "es": "La localización original de este pavimento pintado es el palacio omeya de Qasr al-hayr al-garbi."
+        },
+        "names": {
+          "ar": "قصر الحير الغربي.",
+          "en": "Qasr al-Hayr al-Gharbi.",
+          "fr": "Qasr al-Khayr al-Gharbi.",
+          "es": "Qasr al-Hayr al-Garbi."
         },
         "country_id": "syr",
-        "image": "https://inventory.metanull.eu/pub/821763c3-07ea-5ee3-8d26-96a5f69e321c.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/702385a6-59dd-5149-9e14-fc7215434a3d"
+        "image": "https://inventory.metanull.eu/pub/41413784-4fa8-542b-b3d0-bf149cc986e8.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/13951807-1976-5889-bda1-2525eb1918f4"
+      },
+      {
+        "id": "0c3648d9-9762-55ae-85a2-34844ebd664f",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:de:Mus01:3",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "لوحة الفريسكو  هذه هي من قصر صحراوي أموي آخر ،قصير عمرا و تجسد شكل امرأة التي تظهر استمرارية للطراز بواسطة الفن المحلي قبل الإسلام.",
+          "en": "This Fresco from another Umayyad desert palace, Qusayr Amra, features a female figure that shows a continuity of style with local pre-Islamic art.",
+          "fr": "Cette fresque d’un autre palais du désert omeyyade, Qousayr Amra, représente une silhouette féminine en continuité stylistique avec l’art préislamique local.",
+          "es": "En este fresco procedente de otro palacio omeya del desierto, Quasyr Amra, se representa una figura femenina poniendo de relieve la continuidad del estilo con el arte preislámico local."
+        },
+        "url": null
+      },
+      {
+        "id": "952ab9d3-ae66-55d8-89bd-8e1f14d55203",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:47",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {
+          "ar": "إلهة الأرض جايا ( أو جيا ) يمكن أن تكون رمزا مجسدا في هذه اللوحة بينما المرأة شبه العارية ترى في قصبر عمرا يمكن أن تكون ترمز لأفروديت إلهة الحب.",
+          "en": "The earth Goddess Gaea may be symbolised in this painting, while the near-naked woman seen at Qusayr Amra may have symbolised Aphrodite, the goddess of love.",
+          "fr": "C’est peut-être la déesse de la Terre, Gaia, qui est symbolisée dans cette peinture, tandis que la femme presque nue vue à Qousayr Amra pourrait symboliser Aphrodite, la déesse de l’amour.",
+          "es": "Es posible que en esta pintura se haya representado a la diosa tierra Gaea, mientras que es posible que la mujer semidesnuda que se puede observar en Quasyr Amra represente a Afrodita, la diosa del amor."
+        },
+        "url": null
+      },
+      {
+        "id": "703bcca9-4c28-508b-8d25-b6f6138c138c",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:50",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {},
+        "url": null
       },
       {
         "id": "d861eea4-5eaf-5a74-81c8-1ecb64d9a358",
@@ -3660,63 +3763,26 @@
         "url": null
       },
       {
-        "id": "0c3648d9-9762-55ae-85a2-34844ebd664f",
+        "id": "702385a6-59dd-5149-9e14-fc7215434a3d",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:de:Mus01:3",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "لوحة الفريسكو  هذه هي من قصر صحراوي أموي آخر ،قصير عمرا و تجسد شكل امرأة التي تظهر استمرارية للطراز بواسطة الفن المحلي قبل الإسلام.",
-          "en": "This Fresco from another Umayyad desert palace, Qusayr Amra, features a female figure that shows a continuity of style with local pre-Islamic art.",
-          "fr": "Cette fresque d’un autre palais du désert omeyyade, Qousayr Amra, représente une silhouette féminine en continuité stylistique avec l’art préislamique local.",
-          "es": "En este fresco procedente de otro palacio omeya del desierto, Quasyr Amra, se representa una figura femenina poniendo de relieve la continuidad del estilo con el arte preislámico local."
-        },
-        "url": null
-      },
-      {
-        "id": "703bcca9-4c28-508b-8d25-b6f6138c138c",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:50",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {},
-        "url": null
-      },
-      {
-        "id": "952ab9d3-ae66-55d8-89bd-8e1f14d55203",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:47",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {
-          "ar": "إلهة الأرض جايا ( أو جيا ) يمكن أن تكون رمزا مجسدا في هذه اللوحة بينما المرأة شبه العارية ترى في قصبر عمرا يمكن أن تكون ترمز لأفروديت إلهة الحب.",
-          "en": "The earth Goddess Gaea may be symbolised in this painting, while the near-naked woman seen at Qusayr Amra may have symbolised Aphrodite, the goddess of love.",
-          "fr": "C’est peut-être la déesse de la Terre, Gaia, qui est symbolisée dans cette peinture, tandis que la femme presque nue vue à Qousayr Amra pourrait symboliser Aphrodite, la déesse de l’amour.",
-          "es": "Es posible que en esta pintura se haya representado a la diosa tierra Gaea, mientras que es posible que la mujer semidesnuda que se puede observar en Quasyr Amra represente a Afrodita, la diosa del amor."
-        },
-        "url": null
-      },
-      {
-        "id": "4cec7fd2-9c51-5d92-b223-cc2c061e7fc9",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:pa:Mon01:15",
+        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:4",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {
-          "ar": "القصور الصحراوية الأموية لم تكن فقط تزين بصور مرسوم فيها أشخاص و لكن لفسيفساء تفصيلية بشكل فني كما يرى في خربة المفجر.",
-          "en": "Umayyad desert palaces were not only decorated with painted figurative images but also with expertly detailed mosaics, as seen at Khirbat al-Mafjar.",
-          "fr": "Les palais omeyyades du désert étaient non seulement décorés de peintures figuratives mais aussi de mosaïques finement détaillées, comme à Khirbat al-Mafjar.",
-          "es": "Los palacios omeyas del desierto no estaban decorados únicamente con imágenes figurativas pintadas, también con mosaicos detallados minuciosamente, como se observa en Jirbat al-Mafyar."
+          "ar": "ساكف  الباب استخدم من قبل العلماء كأساس لتأريخ اللوحات في قصر الحير غربي في السنة 109/727",
+          "en": "The door lintel has been used by scholars as the basis for dating the paintings seen at Qasr al-Hayr al-Gharbi to the year 109/727.",
+          "fr": "Le linteau de la porte a servi à dater les peintures de Qasr al-Khayr al-Gharbi de 109 H / 727 J.-C.",
+          "es": "Los eruditos tomaron como base el dintel de la puerta para la datación de las pinturas observadas en Qasr al-hayr al-garbi en el año 109/727."
         },
         "names": {
-          "ar": "خربة المفجر.",
-          "en": "Khirbat al-Mafjar.",
-          "fr": "Khirbat al-Mafjar.",
-          "es": "Jirbat al-Mafyar."
+          "ar": "ساكف باب.",
+          "en": "Door Lintel.",
+          "fr": "Linteau de porte.",
+          "es": "Dintel de puerta."
         },
-        "country_id": "pse",
-        "image": "https://inventory.metanull.eu/pub/4ac0cba0-2130-5cf5-94c4-dd7810661e2b.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/4cec7fd2-9c51-5d92-b223-cc2c061e7fc9"
+        "country_id": "syr",
+        "image": "https://inventory.metanull.eu/pub/821763c3-07ea-5ee3-8d26-96a5f69e321c.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/702385a6-59dd-5149-9e14-fc7215434a3d"
       },
       {
         "id": "8473d6b1-ff39-54e8-aa27-a77f671d0068",
@@ -3734,72 +3800,6 @@
         "country_id": "syr",
         "image": "https://inventory.metanull.eu/pub/43baf1f9-498d-5776-8844-f509c630b641.jpg",
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/8473d6b1-ff39-54e8-aa27-a77f671d0068"
-      },
-      {
-        "id": "daf6de83-e39d-5737-9268-1b7c8b56066e",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:it:Mon01:16",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "الإطارات ذات الخرزات الدائرية حول هذه الأشكال المرسومة توضح استمرار الطراز بين فن الكاتدرائيات النورمانية و لوحات الفناء الإسلامية.",
-          "en": "The circular beaded frames around these painted figures, illustrates a continuation in style between the art of Norman cathedrals and Islamic court painting.",
-          "fr": "Les encadrements circulaires ornés de baguettes perlées de ces figures peintes illustrent un prolongement stylistique entre l’art des cathédrales normandes et la peinture de cour islamique.",
-          "es": "Los marcos circulares con cuentas alrededor de estas figuras pintadas, ilustra una continuidad en el estilo entre el arte de las catedrales normandas y la pintura islámica de la corte."
-        },
-        "names": {
-          "ar": "سقف خشبي ملون لكاتدرائية مدينة تشفالو.",
-          "en": "Painted wooden ceiling at Cefalù Cathedral.",
-          "fr": "Plafond en bois peint de la cathédrale de Cefalù.",
-          "it": "Soffitto ligneo dipinto della Cattedrale di Cefalù.",
-          "es": "Techumbre de madera pintada de la Catedral de Cefalù."
-        },
-        "country_id": "ita",
-        "image": "https://inventory.metanull.eu/pub/7ab54308-904d-5c43-8468-7036ab151796.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/daf6de83-e39d-5737-9268-1b7c8b56066e"
-      },
-      {
-        "id": "13951807-1976-5889-bda1-2525eb1918f4",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:28",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "قصر  الحير غربي الأموي هو الموقع الأصلي لهذه اللوحة الأرضية.",
-          "en": "The Umayyad palace of Qasr al-Hayr al-Gharbi is the original location of this floor painting.",
-          "es": "La localización original de este pavimento pintado es el palacio omeya de Qasr al-hayr al-garbi."
-        },
-        "names": {
-          "ar": "قصر الحير الغربي.",
-          "en": "Qasr al-Hayr al-Gharbi.",
-          "fr": "Qasr al-Khayr al-Gharbi.",
-          "es": "Qasr al-Hayr al-Garbi."
-        },
-        "country_id": "syr",
-        "image": "https://inventory.metanull.eu/pub/41413784-4fa8-542b-b3d0-bf149cc986e8.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/13951807-1976-5889-bda1-2525eb1918f4"
-      },
-      {
-        "id": "e1497659-518a-54a8-b03c-6d046f84fa2f",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:4",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "قصر عمرا هو قصر أموي مزين باللوحات من الطراز اليوناني – الروماني و تظهر بشكل خاص في شكل الراقصات من النساء و السباحين.",
-          "en": "Qusayr Amra is an Umayyad palace adorned with paintings in the Greco-Roman style, particularly apparent in the female dancers and bathers.",
-          "fr": "Qousayr Amra est un palais omeyyade décoré de peintures dans le style gréco-romain, qui est particulièrement évident dans les danseuses et les baigneuses.",
-          "es": "Quasyr-Amra es un palacio omeya adornado con pinturas de estilo grecorromano, especialmente evidente en las danzarinas y los bañistas."
-        },
-        "names": {
-          "ar": "قصير عمرة.",
-          "en": "Qusayr ‘Amra.",
-          "fr": "Qousayr Amra.",
-          "es": "Qusayr Amra"
-        },
-        "country_id": "jor",
-        "image": "https://inventory.metanull.eu/pub/2021187c-f05f-5964-ae3d-e58f825c5bc9.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e1497659-518a-54a8-b03c-6d046f84fa2f"
       }
     ],
     "gallery_references": [
@@ -3954,6 +3954,50 @@
     "media": [],
     "related_items": [
       {
+        "id": "e1497659-518a-54a8-b03c-6d046f84fa2f",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:4",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "لوجة من الفريسكو في فصر عمرا التي سماها العلماء \"عائلة الملوك\" تتضمن تمثيل للإمبراطور الساساني.",
+          "en": "A fresco panel in the Qusayr Amra which scholars have labelled the ‘Family of Kings’, it includes a representation of the Sassanian Emperor.",
+          "fr": "Ce panneau de fresque de Qousayr Amra, connu sous le nom de “famille de rois”, inclut une représentation de l’empereur sassanide.",
+          "es": "Un fresco de pared en Quasyr Amra que los eruditos han calificado como “Familia de Reyes” incluye una representación del emperador sasánida."
+        },
+        "names": {
+          "ar": "قصير عمرة.",
+          "en": "Qusayr ‘Amra.",
+          "fr": "Qousayr Amra.",
+          "es": "Qusayr Amra"
+        },
+        "country_id": "jor",
+        "image": "https://inventory.metanull.eu/pub/2021187c-f05f-5964-ae3d-e58f825c5bc9.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e1497659-518a-54a8-b03c-6d046f84fa2f"
+      },
+      {
+        "id": "13951807-1976-5889-bda1-2525eb1918f4",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:28",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "قصر  الحير غربي الأموي هو الموقع الأصلي لهذه اللوحة الأرضية.",
+          "en": "The Umayyad palace of Qasr al-Hayr al-Gharbi is the original location of this floor painting.",
+          "fr": "Le palais omeyyade de Qasr al-Khayr al-Gharbi est le lieu d’origine de cette peinture de sol.",
+          "es": "La localización original de este pavimento pintado es el palacio omeya de Qasr al-hayr al-garbi."
+        },
+        "names": {
+          "ar": "قصر الحير الغربي.",
+          "en": "Qasr al-Hayr al-Gharbi.",
+          "fr": "Qasr al-Khayr al-Gharbi.",
+          "es": "Qasr al-Hayr al-Garbi."
+        },
+        "country_id": "syr",
+        "image": "https://inventory.metanull.eu/pub/41413784-4fa8-542b-b3d0-bf149cc986e8.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/13951807-1976-5889-bda1-2525eb1918f4"
+      },
+      {
         "id": "01db1c07-82e0-567a-891f-8a16068181cd",
         "type": "object",
         "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_G:42",
@@ -3976,26 +4020,27 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/01db1c07-82e0-567a-891f-8a16068181cd"
       },
       {
-        "id": "702385a6-59dd-5149-9e14-fc7215434a3d",
+        "id": "4cd253cf-44cf-56c0-9d8c-9c6924980524",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:4",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:45",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
+        "in_package": true,
         "justifications": {
-          "ar": "أسكفة الباب استخدمت من قبل العلماء كأساس لتأريخ اللوحات في قصر الحير غربي في السنة 109/727",
-          "en": "The door lintel has been used by scholars as the basis for dating the paintings seen at Qasr al-Hayr al-Gharbi to the year 109/727.",
-          "fr": "Le linteau de la porte a servi à dater les peintures vues à Qasr al-Khayr al-Gharbi de 109 H / 727 J.-C.",
-          "es": "Los eruditos tomaron como base el dintel de la puerta para la datación de las pinturas observadas en Qasr al-hayr al-garbi en el año 109/727."
+          "ar": "بينما الرمزية الملكية الساسانية ممثلة في قصر الحير غربي فإن رسم عائلة الملوك على الفريسكو  يمثل الملك الساساني نفسه.",
+          "en": "While Sassanian royal symbolism is presented at Qasr al-Hayr al-Gharbi, the ‘Family of Kings’ fresco at Qusayr Amra presents the Sassanian king himself.",
+          "fr": "Alors que le symbolisme royal sassanide est représenté à Qasr al-Khayr al-Gharbi, la fresque de la “famille de rois” de Qousayr Amra représente le roi sassanide lui-même.",
+          "es": "Mientras que el simbolismo real sasánida está presente en Qasr al-hayr al-garbi, el fresco “Familia de reyes” de Quasyr Amra, presenta al mismo rey sasánida."
         },
-        "names": {
-          "ar": "ساكف باب.",
-          "en": "Door Lintel.",
-          "fr": "Linteau de porte.",
-          "es": "Dintel de puerta."
-        },
-        "country_id": "syr",
-        "image": "https://inventory.metanull.eu/pub/821763c3-07ea-5ee3-8d26-96a5f69e321c.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/702385a6-59dd-5149-9e14-fc7215434a3d"
+        "url": null
+      },
+      {
+        "id": "703bcca9-4c28-508b-8d25-b6f6138c138c",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:50",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": true,
+        "justifications": {},
+        "url": null
       },
       {
         "id": "5dcd5e36-d273-5b03-a8de-93f266c0b45c",
@@ -4021,27 +4066,26 @@
         "url": null
       },
       {
-        "id": "703bcca9-4c28-508b-8d25-b6f6138c138c",
+        "id": "702385a6-59dd-5149-9e14-fc7215434a3d",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:50",
+        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:4",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
-        "justifications": {},
-        "url": null
-      },
-      {
-        "id": "4cd253cf-44cf-56c0-9d8c-9c6924980524",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:jo:Mus01_H:45",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
+        "in_package": false,
         "justifications": {
-          "ar": "بينما الرمزية الملكية الساسانية ممثلة في قصر الحير غربي فإن رسم عائلة الملوك على الفريسكو  يمثل الملك الساساني نفسه.",
-          "en": "While Sassanian royal symbolism is presented at Qasr al-Hayr al-Gharbi, the ‘Family of Kings’ fresco at Qusayr Amra presents the Sassanian king himself.",
-          "fr": "Alors que le symbolisme royal sassanide est représenté à Qasr al-Khayr al-Gharbi, la fresque de la “famille de rois” de Qousayr Amra représente le roi sassanide lui-même.",
-          "es": "Mientras que el simbolismo real sasánida está presente en Qasr al-hayr al-garbi, el fresco “Familia de reyes” de Quasyr Amra, presenta al mismo rey sasánida."
+          "ar": "أسكفة الباب استخدمت من قبل العلماء كأساس لتأريخ اللوحات في قصر الحير غربي في السنة 109/727",
+          "en": "The door lintel has been used by scholars as the basis for dating the paintings seen at Qasr al-Hayr al-Gharbi to the year 109/727.",
+          "fr": "Le linteau de la porte a servi à dater les peintures vues à Qasr al-Khayr al-Gharbi de 109 H / 727 J.-C.",
+          "es": "Los eruditos tomaron como base el dintel de la puerta para la datación de las pinturas observadas en Qasr al-hayr al-garbi en el año 109/727."
         },
-        "url": null
+        "names": {
+          "ar": "ساكف باب.",
+          "en": "Door Lintel.",
+          "fr": "Linteau de porte.",
+          "es": "Dintel de puerta."
+        },
+        "country_id": "syr",
+        "image": "https://inventory.metanull.eu/pub/821763c3-07ea-5ee3-8d26-96a5f69e321c.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/702385a6-59dd-5149-9e14-fc7215434a3d"
       },
       {
         "id": "8473d6b1-ff39-54e8-aa27-a77f671d0068",
@@ -4059,50 +4103,6 @@
         "country_id": "syr",
         "image": "https://inventory.metanull.eu/pub/43baf1f9-498d-5776-8844-f509c630b641.jpg",
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/8473d6b1-ff39-54e8-aa27-a77f671d0068"
-      },
-      {
-        "id": "13951807-1976-5889-bda1-2525eb1918f4",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:28",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "قصر  الحير غربي الأموي هو الموقع الأصلي لهذه اللوحة الأرضية.",
-          "en": "The Umayyad palace of Qasr al-Hayr al-Gharbi is the original location of this floor painting.",
-          "fr": "Le palais omeyyade de Qasr al-Khayr al-Gharbi est le lieu d’origine de cette peinture de sol.",
-          "es": "La localización original de este pavimento pintado es el palacio omeya de Qasr al-hayr al-garbi."
-        },
-        "names": {
-          "ar": "قصر الحير الغربي.",
-          "en": "Qasr al-Hayr al-Gharbi.",
-          "fr": "Qasr al-Khayr al-Gharbi.",
-          "es": "Qasr al-Hayr al-Garbi."
-        },
-        "country_id": "syr",
-        "image": "https://inventory.metanull.eu/pub/41413784-4fa8-542b-b3d0-bf149cc986e8.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/13951807-1976-5889-bda1-2525eb1918f4"
-      },
-      {
-        "id": "e1497659-518a-54a8-b03c-6d046f84fa2f",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:4",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "لوجة من الفريسكو في فصر عمرا التي سماها العلماء \"عائلة الملوك\" تتضمن تمثيل للإمبراطور الساساني.",
-          "en": "A fresco panel in the Qusayr Amra which scholars have labelled the ‘Family of Kings’, it includes a representation of the Sassanian Emperor.",
-          "fr": "Ce panneau de fresque de Qousayr Amra, connu sous le nom de “famille de rois”, inclut une représentation de l’empereur sassanide.",
-          "es": "Un fresco de pared en Quasyr Amra que los eruditos han calificado como “Familia de Reyes” incluye una representación del emperador sasánida."
-        },
-        "names": {
-          "ar": "قصير عمرة.",
-          "en": "Qusayr ‘Amra.",
-          "fr": "Qousayr Amra.",
-          "es": "Qusayr Amra"
-        },
-        "country_id": "jor",
-        "image": "https://inventory.metanull.eu/pub/2021187c-f05f-5964-ae3d-e58f825c5bc9.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e1497659-518a-54a8-b03c-6d046f84fa2f"
       }
     ],
     "gallery_references": [
@@ -4251,26 +4251,48 @@
     "media": [],
     "related_items": [
       {
-        "id": "702385a6-59dd-5149-9e14-fc7215434a3d",
-        "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:4",
+        "id": "e1497659-518a-54a8-b03c-6d046f84fa2f",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:4",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
         "in_package": false,
         "justifications": {
-          "ar": "أسكفة الباب استخدمت من قبل العلماء كأساس لتأريخ اللوحات في السنة 109/727",
-          "en": "The door lintel has been used by scholars as the basis for dating these paintings to the year 109/727.",
-          "fr": "Le linteau de la porte a servi à dater les peintures de Qasr al-Khayr al-Gharbi de 109 H / 727 J.-C.",
-          "es": "Los eruditos tomaron como base el dintel de la puerta para la datación de las pinturas observadas en Qasr al-hayr al-garbi en el año 109/727."
+          "ar": "رسوم جدارية في قصر عمرا تظهر نساء و العديد منهن يظهرن وهن يرقصن في الفناء.",
+          "en": "Mural paintings at Qusayr Amra depict women, many of which appear to be dancing courtesans.",
+          "fr": "Les peintures murales de Qousayr Amra décrivent des femmes, nombre d’entre elles semblent des courtisanes en train de danser.",
+          "es": "Las pinturas murales de Quasyr Amra representan mujeres, muchas de las cuales parecen danzarinas cortesanas."
         },
         "names": {
-          "ar": "ساكف باب.",
-          "en": "Door Lintel.",
-          "fr": "Linteau de porte.",
-          "es": "Dintel de puerta."
+          "ar": "قصير عمرة.",
+          "en": "Qusayr ‘Amra.",
+          "fr": "Qousayr Amra.",
+          "es": "Qusayr Amra"
+        },
+        "country_id": "jor",
+        "image": "https://inventory.metanull.eu/pub/2021187c-f05f-5964-ae3d-e58f825c5bc9.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e1497659-518a-54a8-b03c-6d046f84fa2f"
+      },
+      {
+        "id": "13951807-1976-5889-bda1-2525eb1918f4",
+        "type": "monument",
+        "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:28",
+        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
+        "in_package": false,
+        "justifications": {
+          "ar": "هذا الرسم الجداري وجد على جدران القصر الأموي في الصحراء السورية و المسمى قصر الحير غربي.",
+          "en": "This mural painting was found on the walls of the Umayyad palace in the Syrian desert called Qasr al-Hayr al-Gharbi.",
+          "fr": "Cette peinture murale a été trouvée sur les murs de Qasr al-Khayr al-Gharbi, un palais omeyyade du désert syrien.",
+          "es": "Esta pintura mural fue hallada en las paredes del palacio omeya en el desierto sirio llamado Qasr al-hayr al-garbi."
+        },
+        "names": {
+          "ar": "قصر الحير الغربي.",
+          "en": "Qasr al-Hayr al-Gharbi.",
+          "fr": "Qasr al-Khayr al-Gharbi.",
+          "es": "Qasr al-Hayr al-Garbi."
         },
         "country_id": "syr",
-        "image": "https://inventory.metanull.eu/pub/821763c3-07ea-5ee3-8d26-96a5f69e321c.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/702385a6-59dd-5149-9e14-fc7215434a3d"
+        "image": "https://inventory.metanull.eu/pub/41413784-4fa8-542b-b3d0-bf149cc986e8.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/13951807-1976-5889-bda1-2525eb1918f4"
       },
       {
         "id": "5dcd5e36-d273-5b03-a8de-93f266c0b45c",
@@ -4296,18 +4318,26 @@
         "url": null
       },
       {
-        "id": "a821e620-0be1-566e-9efd-535d3a1c2fcd",
+        "id": "702385a6-59dd-5149-9e14-fc7215434a3d",
         "type": "object",
-        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:45",
+        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:4",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": true,
+        "in_package": false,
         "justifications": {
-          "ar": "لم تعش سوريا مثل هذا الغنى الفني في التعبير و الرسوم الجدارية الشكلية حتى تقريبا بعد 400 سنة من سقوط الدولة الأموية وخلال الفترة الأيوبية.",
-          "en": "Syria did not experience such a wealth of artistic expression and figurative wall painting until nearly 400 years after the fall of the Umayyads, during the Ayyubid period.",
-          "fr": "La Syrie n’a pas connu une telle richesse d’expression artistique et de peinture murale figurative jusqu’à la période ayyoubide, près de 400 ans après la chute des Omeyyades.",
-          "es": "Siria no experimentó tanta riqueza de expresión artística y pinturas figurativas en paredes hasta casi 400 años después de la caída de los omeyas, durante el periodo ayubí."
+          "ar": "أسكفة الباب استخدمت من قبل العلماء كأساس لتأريخ اللوحات في السنة 109/727",
+          "en": "The door lintel has been used by scholars as the basis for dating these paintings to the year 109/727.",
+          "fr": "Le linteau de la porte a servi à dater les peintures de Qasr al-Khayr al-Gharbi de 109 H / 727 J.-C.",
+          "es": "Los eruditos tomaron como base el dintel de la puerta para la datación de las pinturas observadas en Qasr al-hayr al-garbi en el año 109/727."
         },
-        "url": null
+        "names": {
+          "ar": "ساكف باب.",
+          "en": "Door Lintel.",
+          "fr": "Linteau de porte.",
+          "es": "Dintel de puerta."
+        },
+        "country_id": "syr",
+        "image": "https://inventory.metanull.eu/pub/821763c3-07ea-5ee3-8d26-96a5f69e321c.jpg",
+        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/702385a6-59dd-5149-9e14-fc7215434a3d"
       },
       {
         "id": "8473d6b1-ff39-54e8-aa27-a77f671d0068",
@@ -4327,48 +4357,18 @@
         "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/8473d6b1-ff39-54e8-aa27-a77f671d0068"
       },
       {
-        "id": "13951807-1976-5889-bda1-2525eb1918f4",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:sy:Mon01:28",
+        "id": "a821e620-0be1-566e-9efd-535d3a1c2fcd",
+        "type": "object",
+        "backward_compatibility": "mwnf3:objects:ISL:sy:Mus01:45",
         "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
+        "in_package": true,
         "justifications": {
-          "ar": "هذا الرسم الجداري وجد على جدران القصر الأموي في الصحراء السورية و المسمى قصر الحير غربي.",
-          "en": "This mural painting was found on the walls of the Umayyad palace in the Syrian desert called Qasr al-Hayr al-Gharbi.",
-          "fr": "Cette peinture murale a été trouvée sur les murs de Qasr al-Khayr al-Gharbi, un palais omeyyade du désert syrien.",
-          "es": "Esta pintura mural fue hallada en las paredes del palacio omeya en el desierto sirio llamado Qasr al-hayr al-garbi."
+          "ar": "لم تعش سوريا مثل هذا الغنى الفني في التعبير و الرسوم الجدارية الشكلية حتى تقريبا بعد 400 سنة من سقوط الدولة الأموية وخلال الفترة الأيوبية.",
+          "en": "Syria did not experience such a wealth of artistic expression and figurative wall painting until nearly 400 years after the fall of the Umayyads, during the Ayyubid period.",
+          "fr": "La Syrie n’a pas connu une telle richesse d’expression artistique et de peinture murale figurative jusqu’à la période ayyoubide, près de 400 ans après la chute des Omeyyades.",
+          "es": "Siria no experimentó tanta riqueza de expresión artística y pinturas figurativas en paredes hasta casi 400 años después de la caída de los omeyas, durante el periodo ayubí."
         },
-        "names": {
-          "ar": "قصر الحير الغربي.",
-          "en": "Qasr al-Hayr al-Gharbi.",
-          "fr": "Qasr al-Khayr al-Gharbi.",
-          "es": "Qasr al-Hayr al-Garbi."
-        },
-        "country_id": "syr",
-        "image": "https://inventory.metanull.eu/pub/41413784-4fa8-542b-b3d0-bf149cc986e8.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/13951807-1976-5889-bda1-2525eb1918f4"
-      },
-      {
-        "id": "e1497659-518a-54a8-b03c-6d046f84fa2f",
-        "type": "monument",
-        "backward_compatibility": "mwnf3:monuments:ISL:jo:Mon01:4",
-        "project_id": "61c122ac-ea86-5462-8bab-6b86138c49b2",
-        "in_package": false,
-        "justifications": {
-          "ar": "رسوم جدارية في قصر عمرا تظهر نساء و العديد منهن يظهرن وهن يرقصن في الفناء.",
-          "en": "Mural paintings at Qusayr Amra depict women, many of which appear to be dancing courtesans.",
-          "fr": "Les peintures murales de Qousayr Amra décrivent des femmes, nombre d’entre elles semblent des courtisanes en train de danser.",
-          "es": "Las pinturas murales de Quasyr Amra representan mujeres, muchas de las cuales parecen danzarinas cortesanas."
-        },
-        "names": {
-          "ar": "قصير عمرة.",
-          "en": "Qusayr ‘Amra.",
-          "fr": "Qousayr Amra.",
-          "es": "Qusayr Amra"
-        },
-        "country_id": "jor",
-        "image": "https://inventory.metanull.eu/pub/2021187c-f05f-5964-ae3d-e58f825c5bc9.jpg",
-        "url": "https://museumwithnofrontiers.github.io/islamicart/#/item/e1497659-518a-54a8-b03c-6d046f84fa2f"
+        "url": null
       }
     ],
     "gallery_references": [
