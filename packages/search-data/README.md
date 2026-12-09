@@ -21,6 +21,11 @@ its index; the search site reads `sites.json` from it.
   documents point to, with their names in each language and their counts.
 - `filters/tags-<language>-<category>.json`: the tags of one language and
   category, with their counts. The search component offers them as you type.
+- `lookup/<00-ff>.json`: the card of every item in the documents, split by
+  the first two characters of its id: its picture, the slug and route of each
+  site that shows it, and per language its name and a plain-text description
+  of at most 300 characters, both as plain text. My Collection reads it; a page's address is
+  rebuilt from `sites.json`.
 
 ```javascript
 import sites from '@museumwnf/search-data/sites.json' with { type: 'json' }
