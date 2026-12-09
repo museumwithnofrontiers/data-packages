@@ -22,9 +22,10 @@ const ALLOWED = /^(package\.json|README\.md|LICENSE\.md|[^/]+\.json|translations
 // The search payload (inventory-app M15, ADR 005) is the one package with
 // documents: one item per line, so a changed item is a one-line diff.
 const SEARCH_FOLDER = 'search-data'
-// The documents, and the filter labels the search component downloads as a visitor types: compact,
-// so they skip the layout check below; scripts/search-data.mjs checks their content.
-const SEARCH_ALLOWED = /^(documents\/[0-9a-f]\.ndjson|filters\/(entities|tags-[a-z]{2}-[a-z-]+)\.json)$/
+// The documents, the filter labels the search component downloads as a visitor types, and the
+// card lookup My Collection reads (search-data 2.1.0, inventory-app #2427) skip the layout check
+// below; scripts/search-data.mjs checks their content.
+const SEARCH_ALLOWED = /^(documents\/[0-9a-f]\.ndjson|filters\/(entities|tags-[a-z]{2}-[a-z-]+)\.json|lookup\/[0-9a-f]{2}\.json)$/
 // A release may not drop more than this share of the search documents
 // without the pull request label below: a broken export must not empty it.
 const SEARCH_MAX_DROP = 0.05
