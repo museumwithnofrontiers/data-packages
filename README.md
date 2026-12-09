@@ -84,13 +84,17 @@ npmjs instead, with `scripts/seed.mjs`, once its trusted publisher is set.
 
 `search-data` is the global search's payload (inventory-app M15, ADR 005), not
 a site's. Besides `manifest.json` and `sites.json` it holds
-`documents/<0-f>.ndjson`, one item per line; no other package may hold files
-outside the usual layout. On top of the usual checks, CI runs
+`documents/<0-f>.ndjson`, one item per line, `filters/`, and from 2.1.0 the
+card lookup `lookup/<00-ff>.json` that My Collection reads (inventory-app
+#2427); no other package may hold files outside the usual layout. On top of the usual checks, CI runs
 `scripts/search-data.mjs`, a copy of inventory-app's
 `scripts/exporters/search/schema/validate.mjs` (change both together):
 
-- every document matches `mwnf.search/1`, ids are unique and sorted, and every
+- every document matches `mwnf.search/2`, ids are unique and sorted, and every
   site a document names is in `sites.json`;
+- when the package has a lookup: all 256 files, one card for every document
+  and none for anything else, each site in `sites.json`, descriptions of at
+  most 300 characters;
 - every shard's SHA-256 and count match the manifest;
 - a pull request may not drop more than 5% of the documents of the base
   branch's version unless it carries the label `search-shrink-ok`, so a broken
