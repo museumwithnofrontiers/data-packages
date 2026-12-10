@@ -11,6 +11,7 @@ import {
   pretty, publishedVersions, readJson, repositoryFor, run,
 } from './lib.mjs'
 import { validatePackage } from './search-data.mjs'
+import { shortIdClashes } from './short-ids.mjs'
 
 const base = process.argv[2]
 const errors = []
@@ -142,6 +143,8 @@ for (const folder of folders) {
   const pkg = readJson(join(dir, 'package.json'))
   checkPackageJson(folder, pkg)
   checkLayout(folder, dir)
+  // A site names a record by its short id: two records of one entity may not share one (inventory-app ADR 009).
+  for (const message of shortIdClashes(dir)) fail(folder, message)
   if (folder === SEARCH_FOLDER) checkSearch(folder, dir)
   if (base) checkVersion(folder, pkg)
   if (!errors.some((e) => e.startsWith(`packages/${folder}:`))) console.log(`ok  ${pkg.name}@${pkg.version}`)
