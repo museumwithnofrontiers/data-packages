@@ -10,7 +10,6 @@ import {
   PACKAGES_DIR, SCOPE, ROOT, compareVersions, filesUnder, latestOf, packageFolders, parseVersion,
   pretty, publishedVersions, readJson, repositoryFor, run,
 } from './lib.mjs'
-import { validatePackage } from './search-data.mjs'
 import { shortIdClashes } from './short-ids.mjs'
 
 const base = process.argv[2]
@@ -20,17 +19,10 @@ const fail = (folder, message) => errors.push(`packages/${folder}: ${message}`)
 // The files npm would publish, plus the two every package carries. Anything
 // else — the exporters' .gz companions above all — has no place here.
 const ALLOWED = /^(package\.json|README\.md|LICENSE\.md|[^/]+\.json|translations\/[^/]+\.json)$/
-// The search payload (inventory-app M15, ADR 005) is the one package with
-// documents: one item per line, so a changed item is a one-line diff.
-const SEARCH_FOLDER = 'search-data'
-// The documents, the filter labels the search component downloads as a visitor types, and the
-// card lookup My Collection reads (search-data 2.1.0, inventory-app #2427) skip the layout check
-// below; scripts/search-data.mjs checks their content.
-const SEARCH_ALLOWED = /^(documents\/[0-9a-f]\.ndjson|filters\/(entities|tags-[a-z]{2}-[a-z-]+)\.json|lookup\/[0-9a-f]{2}\.json)$/
-// A release may not drop more than this share of the search documents
-// without the pull request label below: a broken export must not empty it.
-const SEARCH_MAX_DROP = 0.05
-const SEARCH_SHRINK_LABEL = 'search-shrink-ok'
+// Packages removed from this repository whose published versions are deprecated
+// on npmjs by hand. search-data: the global search's data stays on the inventory
+// server (inventory-app ADR 008).
+const RETIRED = new Set(['search-data'])
 
 function git(...args) {
   const result = run('git', args, { cwd: ROOT })
@@ -54,7 +46,6 @@ function checkLayout(folder, dir) {
     if (!files.includes(required)) fail(folder, `${required} is missing`)
   }
   for (const file of files) {
-    if (folder === SEARCH_FOLDER && SEARCH_ALLOWED.test(file)) continue
     if (!ALLOWED.test(file)) {
       fail(folder, `${file} does not belong in a package`)
       continue
@@ -113,25 +104,13 @@ function checkVersion(folder, pkg) {
   }
 }
 
-// The search payload against mwnf.search/1, and, on a pull request, its
-// document count against the base branch's.
-function checkSearch(folder, dir) {
-  const { errors: invalid, documents } = validatePackage(dir)
-  for (const message of invalid.slice(0, 50)) fail(folder, message)
-  if (invalid.length > 50) fail(folder, `… and ${invalid.length - 50} more mwnf.search/1 errors`)
-  if (!base) return
-  const before = run('git', ['show', `${base}:packages/${folder}/manifest.json`], { cwd: ROOT })
-  if (before.status !== 0) return
-  const previous = JSON.parse(before.stdout)?.counts?.documents ?? 0
-  if (previous > 0 && documents < previous * (1 - SEARCH_MAX_DROP) && process.env.SEARCH_SHRINK_OK !== 'true') {
-    fail(folder, `${documents} documents, down from ${previous} (more than ${SEARCH_MAX_DROP * 100}%); ` +
-      `if that is intended, label the pull request ${SEARCH_SHRINK_LABEL}`)
-  }
-}
-
 const folders = base ? changedFolders() : packageFolders()
 for (const folder of folders) {
   const dir = join(PACKAGES_DIR, folder)
+  if (!existsSync(dir) && RETIRED.has(folder)) {
+    console.log(`retired  ${folder}`)
+    continue
+  }
   if (!existsSync(dir)) {
     fail(folder, 'removing a package is not done here: deprecate it on npmjs by hand')
     continue
@@ -145,7 +124,6 @@ for (const folder of folders) {
   checkLayout(folder, dir)
   // A site names a record by its short id: two records of one entity may not share one (inventory-app ADR 009).
   for (const message of shortIdClashes(dir)) fail(folder, message)
-  if (folder === SEARCH_FOLDER) checkSearch(folder, dir)
   if (base) checkVersion(folder, pkg)
   if (!errors.some((e) => e.startsWith(`packages/${folder}:`))) console.log(`ok  ${pkg.name}@${pkg.version}`)
 }
