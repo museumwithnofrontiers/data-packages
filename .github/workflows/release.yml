@@ -24,6 +24,8 @@ jobs:
   publish:
     name: Publish new versions
     runs-on: ubuntu-latest
+    outputs:
+      published: ${{ steps.publish.outputs.published }}
     steps:
       # Full history without blobs: generatedAt is the time of the last
       # commit that changed each package.
@@ -40,4 +42,23 @@ jobs:
       - name: Install npm 11
         run: npm install -g npm@11
       - name: Publish every version the registry does not hold yet
+        id: publish
         run: node scripts/publish.mjs
+
+  # The versions just published go to the websites (inventory-app M20 Story 4):
+  # viewer-workflows' propagate.yml opens one pull request per website, with
+  # the propagation GitHub App (organisation secrets PROPAGATION_APP_ID and
+  # PROPAGATION_APP_KEY). Each family's pull requests merge on green or wait
+  # for review, as viewer-workflows decides. Versions that did publish are
+  # propagated even when another package's publish failed.
+  propagate:
+    name: Propagate to the websites
+    needs: publish
+    if: ${{ !cancelled() && needs.publish.outputs.published != '' }}
+    permissions:
+      contents: read
+    uses: museumwithnofrontiers/viewer-workflows/.github/workflows/propagate.yml@v1.16.0
+    with:
+      expect: ${{ needs.publish.outputs.published }}
+      tools_ref: v1.16.0
+    secrets: inherit

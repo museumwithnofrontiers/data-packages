@@ -8,12 +8,17 @@
 //
 //   node scripts/publish.mjs [--dry-run]
 //
+// In the release workflow (GITHUB_OUTPUT set), it writes the versions it has
+// published to the step output `published`, space-separated
+// (`@museumwnf/<folder>@<version>`): the release's next job propagates them to
+// the websites (inventory-app M20 Story 4).
+//
 // A package npmjs has never seen cannot be published by the workflow: trusted
 // publishing cannot create a package. Its first version is published by hand,
 // by someone logged in to npm, from a branch where the folder is committed:
 //
 //   node scripts/publish.mjs --first <folder> [--dry-run]
-import { cpSync, existsSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
+import { appendFileSync, cpSync, existsSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { PACKAGES_DIR, ROOT, compact, filesUnder, packageFolders, publishedVersions, readJson, run } from './lib.mjs'
@@ -26,6 +31,7 @@ if (firstIndex >= 0 && (!first || !existsSync(join(PACKAGES_DIR, first, 'package
   process.exit(2)
 }
 let failures = 0
+const publishedNow = []
 
 function committedAt(folder) {
   const result = run('git', ['log', '-1', '--format=%cI', '--', `packages/${folder}`], { cwd: ROOT })
@@ -74,10 +80,13 @@ for (const folder of first ? [first] : packageFolders()) {
     if (result.status !== 0) {
       console.log(`::error::npm publish failed for ${name}@${version}`)
       failures++
+    } else if (!dryRun) {
+      publishedNow.push(`${name}@${version}`)
     }
   } finally {
     rmSync(dir, { recursive: true, force: true })
   }
 }
 
+if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `published=${publishedNow.join(' ')}\n`)
 if (failures > 0) process.exit(1)

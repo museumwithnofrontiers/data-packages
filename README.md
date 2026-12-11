@@ -20,8 +20,11 @@ part of it.
 
 The packages are exported from the MWNF inventory by the exporters in
 [inventory-app](https://github.com/museumwithnofrontiers/inventory-app/tree/main/scripts/exporters).
-An export writes its package folder here and opens a pull request. Nothing in
-`packages/` is edited by hand.
+The export runs on the inventory server, from inventory-app's workflow
+**Export data packages** (inventory-app M20). It compares with `main` here,
+passes the parity gate, and opens one pull request on `chore/data-<export id>`
+with the changed package folders, through the data-packages GitHub App, which
+writes to this repository only. Nothing in `packages/` is edited by hand.
 
 The JSON is committed with two-space indentation, and the exporters write keys
 and records in a stable order, so a pull request shows exactly what changed in
@@ -36,9 +39,15 @@ the data.
    - `manifest.json` carries no `generatedAt`;
    - the version is new on npmjs;
    - the folder holds only what npm publishes.
-3. Merging to `main` runs the release workflow. It publishes every package
-   whose version npmjs does not hold yet, through npm trusted publishing. No
-   npm token is stored anywhere. Running it again publishes nothing new.
+3. A person reviews the diff and merges it. Merging to `main` runs the
+   release workflow. It publishes every package whose version npmjs does not
+   hold yet, through npm trusted publishing. No npm token is stored anywhere.
+   Running it again publishes nothing new.
+4. The release workflow then calls viewer-workflows' `propagate.yml` with the
+   versions it has just published: one pull request per website, with the
+   propagation GitHub App. Its secrets, `PROPAGATION_APP_ID` and
+   `PROPAGATION_APP_KEY`, are organisation secrets this repository can read.
+   Without them, the job prints a notice and propagates nothing.
 
 Each package is published in the layout the sites have always installed:
 compact JSON, and a `manifest.json` whose `generatedAt` is the time of the last
